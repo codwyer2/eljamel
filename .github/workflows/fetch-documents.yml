@@ -1,0 +1,45 @@
+name: Fetch inquiry documents
+
+on:
+  schedule:
+    - cron: "17 7 * * *"    # daily, 07:17 UTC
+    - cron: "23 18 * * *"   # daily, 18:23 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-documents
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install requests beautifulsoup4
+
+      - name: Crawl and download new files
+        run: python scripts/fetch_documents.py
+
+      - name: Commit new files
+        run: |
+          git config user.name "eljamel-archive-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A transcripts documents manifest.json 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "No new documents."
+          else
+            n=$(grep -c . .new_files.txt || true)
+            { echo "Add ${n} new inquiry document(s)"; echo; cat .new_files.txt; } > /tmp/msg
+            git commit -F /tmp/msg
+            git pull --rebase origin main
+            git push
+          fi
