@@ -7,6 +7,7 @@ Archive of public material from the [Eljamel Inquiry](https://www.eljamelinquiry
 | Path | Contents |
 |---|---|
 | `transcripts/` | Official hearing transcripts (PDF) published by the Inquiry |
+| `transcripts-text/` | Plain-text versions of the official transcripts, with `[p.N]` page markers (`scripts/clean_transcript.py`) |
 | `documents/` | Other published files, by site section: `hearings`, `key-documents`, `evidence-library`, `news`, `other` |
 | `summaries/YYYY-MM-DD.md` | Evening summary of each hearing day, generated from the YouTube auto-transcript |
 | `youtube-transcripts/YYYY-MM-DD-*.txt` | Raw YouTube auto-caption text used for each summary |
