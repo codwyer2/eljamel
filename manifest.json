@@ -1736,6 +1736,150 @@
     "sha256": "946e520306f1dabc40b723b083cd4272f905c8d798d9253351a0c425cf77b562",
     "source_page": "https://www.eljamelinquiry.scot/key-documents/section-2-hearings-attendee-expenses-factsheet"
   },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-02363%20-%20NHST%20-%20Patient%20Surgery%20Record%20-%20syringo-pleural%20shunt%20insertion%20-%2002_08_1996.pdf": {
+    "bytes": 172171,
+    "first_seen": "2026-12-02T04:33:23+00:00",
+    "last_modified": "Tue, 01 Dec 2026 16:27:35 GMT",
+    "link_text": "NHST-02363 - NHST - Patient Surgery Record - syringo-pleural shunt insertion - 02_08_1996",
+    "path": "documents/evidence-library/NHST-02363 - NHST - Patient Surgery Record - syringo-pleural shunt insertion - 02_08_1996.pdf",
+    "sha256": "ee4039886707b37e9fd53e920eba4e9d42e43b56fdc359a803abf44e34c6cc11",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-02363-nhst-patient-surgery-record-syringo-pleural-shunt-insertion-02081996"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0255-00001%20-%20Witness%20Statement%20of%20Alison%20Dunnin%20-%2005.10.2026.pdf": {
+    "bytes": 2682546,
+    "first_seen": "2026-12-02T04:33:24+00:00",
+    "last_modified": "Tue, 01 Dec 2026 15:07:10 GMT",
+    "link_text": "R0255-00001 - Witness Statement of Alison Dunnin - 05",
+    "path": "documents/evidence-library/R0255-00001 - Witness Statement of Alison Dunnin - 05.10.2026.pdf",
+    "sha256": "a749a17e759ba226b2e3f7c3e56e14f2e4dc350defcca89e16b9389fe43d7fcd",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0255-00001-witness-statement-alison-dunnin-05102026"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0255-00007%20-%20Letter%20from%20Mr%20Muftahs%20Eljamel%20to%20Dr%20A%20Dunbar%20regarding%20surgery%20and%20post-operative%20investigations%2C%20MRI%20scan%20-%2020_10_1995.pdf": {
+    "bytes": 631699,
+    "first_seen": "2026-12-02T04:33:25+00:00",
+    "last_modified": "Tue, 01 Dec 2026 16:15:50 GMT",
+    "link_text": "R0255-00007 - Letter from Mr Muftahs Eljamel to Dr A Dunbar regarding surgery and post-operative investigations, MRI scan - 20_10_1995",
+    "path": "documents/evidence-library/R0255-00007 - Letter from Mr Muftahs Eljamel to Dr A Dunbar regarding surgery and post-operative investigations, MRI scan - 20_10_1995.pdf",
+    "sha256": "62242818038f828af93395023c075f78f836829547f5d62748d506778cca5ff1",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0255-00007-letter-mr-muftahs-eljamel-consultant-neurosurgeon-nhs-tayside-dr-dunbar-gp"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0255-00013%20-%20Letter%20from%20Alison%20Dunnin%20to%20Dr%20Vincent%20%26%20Dr%20Dunbar%20regarding%20the%20worsening%20condition%20and%20concerns%20with%20Mr%20Eljamel%20-%20June%201996.pdf": {
+    "bytes": 1111689,
+    "first_seen": "2026-12-02T04:33:26+00:00",
+    "last_modified": "Tue, 01 Dec 2026 16:39:49 GMT",
+    "link_text": "R0255-00013 - Letter from Alison Dunnin to Dr Vincent & Dr Dunbar regarding the worsening condition and concerns with Mr Eljamel - June 1996",
+    "path": "documents/evidence-library/R0255-00013 - Letter from Alison Dunnin to Dr Vincent & Dr Dunbar regarding the worsening condition and concerns with Mr Eljamel - June 1996.pdf",
+    "sha256": "5cee3ad488100df91f96eed4d8fe39ad6a0354d4288f466749eff578166d84d9",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0255-00013-letter-alison-dunnin-patients-mother-dr-vincent-dr-dunbar-gps-downfield"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0255-00019%20-%20Letter%20from%20Dr%20Vincent%20to%20Graham%20Flint%20regarding%20patients%20diagnosis%2C%20medical%20history%20and%20request%20for%20appointment%20-%2027_05_1999.pdf": {
+    "bytes": 765612,
+    "first_seen": "2026-12-02T04:33:26+00:00",
+    "last_modified": "Tue, 01 Dec 2026 16:55:54 GMT",
+    "link_text": "R0255-00019 - Letter from Dr Vincent to Graham Flint regarding patients diagnosis, medical history and request for appointment - 27_05_1999",
+    "path": "documents/evidence-library/R0255-00019 - Letter from Dr Vincent to Graham Flint regarding patients diagnosis, medical history and request for appointment - 27_05_1999.pdf",
+    "sha256": "67e26bef7103498465b68d676a282aba886ff87dc807398e16da9ac9edb5a877",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0255-00019-letter-dr-vincent-gp-downfield-surgery-graham-flint-consultant-neurosurgeon"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0255-00020%20-%20Letter%20from%20Dr%20Vincent%20to%20Mr%20Eljamel%20regarding%20referral%20being%20made%20to%20Graham%20Flint%20and%20his%20subsequent%20request%20for%20patients%20records%20-%2010_06_1999.pdf": {
+    "bytes": 642156,
+    "first_seen": "2026-12-02T04:33:27+00:00",
+    "last_modified": "Tue, 01 Dec 2026 17:01:21 GMT",
+    "link_text": "R0255-00020 - Letter from Dr Vincent to Mr Eljamel regarding referral being made to Graham Flint and his subsequent request for patients records - 10_06_1999",
+    "path": "documents/evidence-library/R0255-00020 - Letter from Dr Vincent to Mr Eljamel regarding referral being made to Graham Flint and his subsequent request for patients records - 10_06_1999.pdf",
+    "sha256": "ce97d19eb37478983aab254b249850fcadfeef3c02d7272f9af1d6a5cab5e928",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0255-00020-letter-dr-vincent-gp-downfield-surgery-mr-eljamel-consultant-neurosurgeon-nhs"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0255-00021%20-%20Letter%20from%20Mr%20Muftah%20Eljamel%20to%20Dr%20Vincent%20with%20his%20consent%20for%20Graham%20Flint%20to%20assess%20patient%20-%2017_06_1999.pdf": {
+    "bytes": 578729,
+    "first_seen": "2026-12-02T04:33:27+00:00",
+    "last_modified": "Tue, 01 Dec 2026 17:06:28 GMT",
+    "link_text": "R0255-00021 - Letter from Mr Muftah Eljamel to Dr Vincent with his consent for Graham Flint to assess patient - 17_06_1999",
+    "path": "documents/evidence-library/R0255-00021 - Letter from Mr Muftah Eljamel to Dr Vincent with his consent for Graham Flint to assess patient - 17_06_1999.pdf",
+    "sha256": "95b0b1d0235f7c2478044493cc303650abf878a08b554af779c5d03a2580dcd8",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0255-00021-letter-mr-muftah-eljamel-consultant-neurosurgeon-nhs-tayside-dr-vincent-gp"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0255-00022%20-%20Letter%20from%20Graham%20Flint%20to%20Dr%20Vincent%20with%20his%20prognosis%20and%20need%20for%20further%20imagining%20and%20diagnosis%20-%2028_07_1999.pdf": {
+    "bytes": 1136151,
+    "first_seen": "2026-12-02T04:33:28+00:00",
+    "last_modified": "Tue, 01 Dec 2026 17:10:21 GMT",
+    "link_text": "R0255-00022 - Letter from Graham Flint to Dr Vincent with his prognosis and need for further imagining and diagnosis - 28_07_1999",
+    "path": "documents/evidence-library/R0255-00022 - Letter from Graham Flint to Dr Vincent with his prognosis and need for further imagining and diagnosis - 28_07_1999.pdf",
+    "sha256": "df1bf0aa25238a774ddcebd9fbd659b0d9992bf95d51a91ac8f07caeb8abdf67",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0255-00022-letter-graham-flint-consultant-neurosurgeon-queen-elizabeth-hospital-dr"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0255-00027%20-%20Letter%20from%20Dr%20McGeechan%20to%20Dr%20Vincent%20regarding%20improvement%20and%20deterioration%20of%20mobility%20-%2030_06_2000.pdf": {
+    "bytes": 630800,
+    "first_seen": "2026-12-02T04:33:29+00:00",
+    "last_modified": "Tue, 01 Dec 2026 17:21:39 GMT",
+    "link_text": "R0255-00027 - Letter from Dr McGeechan to Dr Vincent regarding improvement and deterioration of mobility - 30_06_2000",
+    "path": "documents/evidence-library/R0255-00027 - Letter from Dr McGeechan to Dr Vincent regarding improvement and deterioration of mobility - 30_06_2000.pdf",
+    "sha256": "4a7b7e7a8c2e4b7de3e8e5a11c3d74facb50790ceae751c47693459376558d30",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0255-00027-letter-dr-mcgeechan-nhs-tayside-dr-vincent-gp-downfield-surgery-regarding"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0255-00029%20-%20Letter%20from%20Mr%20Muftah%20Eljamel%20to%20Dr%20Vincent%20%20regarding%20update%20following%20review%20in%20clinic%20and%20recommendation%20for%20further%20MRI%20-%2007_06_2000.pdf": {
+    "bytes": 596709,
+    "first_seen": "2026-12-02T04:33:29+00:00",
+    "last_modified": "Tue, 01 Dec 2026 17:24:26 GMT",
+    "link_text": "R0255-00029 - Letter from Mr Muftah Eljamel to Dr Vincent  regarding update following review in clinic and recommendation for further MRI - 07_06_2000",
+    "path": "documents/evidence-library/R0255-00029 - Letter from Mr Muftah Eljamel to Dr Vincent regarding update following review in clinic and recommendation for further MRI - 07_06_2000.pdf",
+    "sha256": "68aa275d34bf8315bd702ef863fa570c1d2f7e43c134981d6aa6a103836cdf19",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0255-00029-letter-mr-muftah-eljamel-consultant-neurosurgeon-nhs-tayside-dr-vincent-gp"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0255-00040%20-%20Letter%20from%20Mr%20Kirkpatrick%20to%20Mr%20Eljamel%20regarding%20imaging%20from%20Edinburgh%20Radiologists%20showing%20no%20significant%20deterioration%20-%2001_02_2005_0.pdf": {
+    "bytes": 545389,
+    "first_seen": "2026-12-02T04:33:30+00:00",
+    "last_modified": "Tue, 01 Dec 2026 17:26:57 GMT",
+    "link_text": "R0255-00040 - Letter from Mr Kirkpatrick to Mr Eljamel regarding imaging from Edinburgh Radiologists showing no significant deterioration - 01_02_2005",
+    "path": "documents/evidence-library/R0255-00040 - Letter from Mr Kirkpatrick to Mr Eljamel regarding imaging from Edinburgh Radiologists showing no significant deterioration - 01_02_2005_0.pdf",
+    "sha256": "96bc53778e6ce0a75a52657e1a62cd5355741cd0035668f7383859e58250ed75",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0255-00040-letter-mr-kirkpatrick-consultant-paediatric-neurologist-mr-eljamel-regarding"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0255-00047%20-%20Letter%20from%20Mr%20Phang%20to%20Dr%20Vincent%20regarding%20emergency%20surgery%2C%20diagnosis%2C%20operation%20details%20and%20follow-up%20plan%20%E2%80%93%2023_10_2009.pdf": {
+    "bytes": 658816,
+    "first_seen": "2026-12-02T04:33:31+00:00",
+    "last_modified": "Tue, 01 Dec 2026 17:28:27 GMT",
+    "link_text": "R0255-00047 - Letter from Mr Phang to Dr Vincent regarding emergency surgery, diagnosis, operation details and follow-up plan – 23_10_2009",
+    "path": "documents/evidence-library/R0255-00047 - Letter from Mr Phang to Dr Vincent regarding emergency surgery, diagnosis, operation details and follow-up plan - 23_10_2009.pdf",
+    "sha256": "cd8c201ff49207c9b11ee7507875818ac12e0c1e69bde7070e5f1d65dfbe89be",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0255-00047-letter-mr-phang-specialist-trainee-neurosurgery-ninewells-hospital-dr-vincent"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0255-00058_0161%20-Letter%20from%20Mr%20Flint%2C%20Neurosurgeon%20to%20Patient%20Mother%20%E2%80%93%20reviewed%20MR%20study%20and%20believes%20Patient%20requires%20further%20surgery-%2008_09_1999%C2%A0_1.pdf": {
+    "bytes": 145365,
+    "first_seen": "2026-12-02T04:33:32+00:00",
+    "last_modified": "Tue, 01 Dec 2026 17:15:56 GMT",
+    "link_text": "R0255-00058_0161 -Letter from Mr Flint, Neurosurgeon to Patient Mother – reviewed MR study and believes Patient requires further surgery- 08_09_1999",
+    "path": "documents/evidence-library/R0255-00058_0161 -Letter from Mr Flint, Neurosurgeon to Patient Mother - reviewed MR study and believes Patient requires further surgery- 08_09_1999__1.pdf",
+    "sha256": "43c980bcf85f5401e4ccf94ae2c6a881d4deda623890317de7e0ddf47fdac267",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0255-000580161-letter-mr-flint-consultant-neurosurgeon-university-hospital-birmingham"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0255-00058_0174%20-%20Letter%20from%20Dr%20Court%2C%20Neurosurgery%20to%20Patient%20GP%20%E2%80%93%20Patient%20seen%20in%20clinic%20as%20walking%20deteriorating%20and%20placed%20on%20waiting%20list%20for%20further%20surgery%20-%2021_05_1999%C2%A0.pdf": {
+    "bytes": 133324,
+    "first_seen": "2026-12-02T04:33:33+00:00",
+    "last_modified": "Tue, 01 Dec 2026 16:48:47 GMT",
+    "link_text": "R0255-00058_0174 - Letter from Dr Court, Neurosurgery to Patient GP – Patient seen in clinic as walking deteriorating and placed on waiting list for further surgery - 21_05_1999",
+    "path": "documents/evidence-library/R0255-00058_0174 - Letter from Dr Court, Neurosurgery to Patient GP - Patient seen in clinic as walking deteriorating and placed on waiting list for further surgery - 21_05_1999_.pdf",
+    "sha256": "32455c854dd147419229d173d9bb3ceb97efe97e5fbeb6f416fa188b942a9a58",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0255-000580174-letter-dr-court-neurosurgery-nhs-tayside-dr-vincent-gp-downfield-surgery"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0255-00058_0215%20-%20Letter%20from%20Dr%20MacLeod%2C%20Neurosurgery%20to%20Patient%20GP%20%E2%80%93%20Patient%20seen%20in%20clinic%20and%20to%20undergo%20repeat%20MRI%20scan%20of%20cervical%20region%20-%2008_10_1997%C2%A0.pdf": {
+    "bytes": 137401,
+    "first_seen": "2026-12-02T04:33:33+00:00",
+    "last_modified": "Tue, 01 Dec 2026 16:36:30 GMT",
+    "link_text": "R0255-00058_0215 - Letter from Dr MacLeod, Neurosurgery to Patient GP – Patient seen in clinic and to undergo repeat MRI scan of cervical region - 08_10_1997",
+    "path": "documents/evidence-library/R0255-00058_0215 - Letter from Dr MacLeod, Neurosurgery to Patient GP - Patient seen in clinic and to undergo repeat MRI scan of cervical region - 08_10_1997_.pdf",
+    "sha256": "9090ef74573fbabc7d57ba2e90fd6efb2059b643ba40bd4bd72a30d398222e9d",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0255-000580215-letter-dr-macleod-neurosurgery-nhs-tayside-dr-vincent-gp-downfield-surgery"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0255-00058_0218%20-%20Letter%20from%20A%20Alijani%2C%20Neurosurgery%20to%20Patient%20GP%20-%20Patient%20reviewed%20in%20clinic%20and%20doing%20well.%20To%20be%20seen%20in%20six%20months%27%20time%20%E2%80%93%2017_02_1997%C2%A0.pdf": {
+    "bytes": 113665,
+    "first_seen": "2026-12-02T04:33:34+00:00",
+    "last_modified": "Tue, 01 Dec 2026 16:31:30 GMT",
+    "link_text": "R0255-00058_0218 - Letter from A Alijani, Neurosurgery to Patient GP - Patient reviewed in clinic and doing well",
+    "path": "documents/evidence-library/R0255-00058_0218 - Letter from A Alijani, Neurosurgery to Patient GP - Patient reviewed in clinic and doing well. To be seen in six months' time - 17_02_1997_.pdf",
+    "sha256": "394a49904b31c133905736ce975937f601e3155ca9db356fc78af501e3397551",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0255-000580218-letter-alijani-neurosurgery-nhs-tayside-dr-d-vincent-gp-downfield-surgery"
+  },
   "https://www.eljamelinquiry.scot/sites/default/files/my_files/RCSE-00011%20-%20RCSE%20-%20Email%20chain%20from%20Aoife%20O%27Sullivan%20%28RCSEd%29%20to%20Fiona%20Sinclair%20%28RCSEd%29%20-%20discussing%20timeline%20of%20Eljamel%27s%20involvement%20-%2020_05_2014%20to%2027_05_2014.pdf": {
     "bytes": 686005,
     "first_seen": "2026-11-30T20:46:49+00:00",
