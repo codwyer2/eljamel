@@ -1736,6 +1736,24 @@
     "sha256": "946e520306f1dabc40b723b083cd4272f905c8d798d9253351a0c425cf77b562",
     "source_page": "https://www.eljamelinquiry.scot/key-documents/section-2-hearings-attendee-expenses-factsheet"
   },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/ELJT-00021-%20Eljamel%20Inquiry%20-%20Transcript%20of%20Section%202%20Hearing%20Day%201%2001-12-2026.pdf": {
+    "bytes": 1496736,
+    "first_seen": "2026-12-03T19:49:30+00:00",
+    "last_modified": "Thu, 03 Dec 2026 16:49:36 GMT",
+    "link_text": "ELJT-00021 - Eljamel Inquiry - Transcript of Section 2 Hearing Day 1 - 01.12.2026 |",
+    "path": "transcripts/ELJT-00021- Eljamel Inquiry - Transcript of Section 2 Hearing Day 1 01-12-2026.pdf",
+    "sha256": "f15aff6f843903e9b33f19cb5a7b49922c23c383ad4eee3a2b35406b8f869fea",
+    "source_page": "https://www.eljamelinquiry.scot/hearings/section-2-evidential-hearings-01122026"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/ELJT-00022%20-%20Eljamel%20Inquiry%20-%20Transcript%20of%20Section%202%20Hearing%20Day%202%2002-12-2026.pdf": {
+    "bytes": 1283391,
+    "first_seen": "2026-12-03T19:49:31+00:00",
+    "last_modified": "Thu, 03 Dec 2026 16:51:18 GMT",
+    "link_text": "ELJT-00022 - Eljamel Inquiry - Transcript of Section 2 Hearing Day 2 - 02.12.2026 |",
+    "path": "transcripts/ELJT-00022 - Eljamel Inquiry - Transcript of Section 2 Hearing Day 2 02-12-2026.pdf",
+    "sha256": "524b03d47808ec8dbf0866e49759f217d975a0e667429921f1f44feaf8169de7",
+    "source_page": "https://www.eljamelinquiry.scot/hearings/section-2-evidential-hearings-02122026"
+  },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00258%20-%20Patient%20Surgery%20Records%20-%2026_08_1999.pdf": {
     "bytes": 167805,
     "first_seen": "2026-12-03T09:07:11+00:00",
