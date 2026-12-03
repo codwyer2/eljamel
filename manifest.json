@@ -1736,6 +1736,15 @@
     "sha256": "946e520306f1dabc40b723b083cd4272f905c8d798d9253351a0c425cf77b562",
     "source_page": "https://www.eljamelinquiry.scot/key-documents/section-2-hearings-attendee-expenses-factsheet"
   },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00258%20-%20Patient%20Surgery%20Records%20-%2026_08_1999.pdf": {
+    "bytes": 167805,
+    "first_seen": "2026-12-03T09:07:11+00:00",
+    "last_modified": "Wed, 02 Dec 2026 16:55:48 GMT",
+    "link_text": "NHST-00258 - Patient Surgery Records - 26_08_1999",
+    "path": "documents/evidence-library/NHST-00258 - Patient Surgery Records - 26_08_1999.pdf",
+    "sha256": "58754a88c3b98dd5e52bd8bd84b03a2b0742a0ad0431e01b23fcd6ab51a36311",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-002580001-and-nhst-002580002-mr-patient-surgery-records-26081999"
+  },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-02363%20-%20NHST%20-%20Patient%20Surgery%20Record%20-%20syringo-pleural%20shunt%20insertion%20-%2002_08_1996.pdf": {
     "bytes": 172171,
     "first_seen": "2026-12-02T04:33:23+00:00",
@@ -1879,6 +1888,15 @@
     "path": "documents/evidence-library/R0255-00058_0218 - Letter from A Alijani, Neurosurgery to Patient GP - Patient reviewed in clinic and doing well. To be seen in six months' time - 17_02_1997_.pdf",
     "sha256": "394a49904b31c133905736ce975937f601e3155ca9db356fc78af501e3397551",
     "source_page": "https://www.eljamelinquiry.scot/evidence/r0255-000580218-letter-alijani-neurosurgery-nhs-tayside-dr-d-vincent-gp-downfield-surgery"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/Z0011-00013%20-%20Witness%20Statement%20of%20Mr%20A%20-%2016_04_2026.pdf": {
+    "bytes": 1645858,
+    "first_seen": "2026-12-03T09:07:12+00:00",
+    "last_modified": "Wed, 02 Dec 2026 16:51:12 GMT",
+    "link_text": "Z0011-00013 - Witness Statement of Mr A - 16_04_2026",
+    "path": "documents/evidence-library/Z0011-00013 - Witness Statement of Mr A - 16_04_2026.pdf",
+    "sha256": "f1c70ce24010a614ed2a155314dfb6cb323fd7a707a613fa935ded74e2915abb",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/z0011-00013-witness-statement-mr-16042026"
   },
   "https://www.eljamelinquiry.scot/sites/default/files/my_files/RCSE-00011%20-%20RCSE%20-%20Email%20chain%20from%20Aoife%20O%27Sullivan%20%28RCSEd%29%20to%20Fiona%20Sinclair%20%28RCSEd%29%20-%20discussing%20timeline%20of%20Eljamel%27s%20involvement%20-%2020_05_2014%20to%2027_05_2014.pdf": {
     "bytes": 686005,
