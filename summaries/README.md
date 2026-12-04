@@ -23,11 +23,11 @@ One file per hearing day. Section 1 summaries (8 September – 2 October 2026) a
 | [Thu 1 Oct](2026-10-01.md) | 15 | Healthcare Administration Expert Group: Prof Anne-Maree Farrell, Prof Kieran Walshe, Dr Fay Gilder |
 | [Fri 2 Oct](2026-10-02.md) | 16 | Healthcare Administration Expert Group (continued); Sandra MacLeod (former interim deputy chief executive, NHS Tayside) |
 
-## Section 2 — patient evidence (provisional, from YouTube auto-captions)
+## Section 2 — patient evidence
 
 | Date | Day | Witnesses |
 |---|---|---|
-| [Tue 1 Dec](2026-12-01.md) | 1 | Chair's remarks; opening address of Jamie Dawson KC; Alison Dunnin (for Graeme Dunnin) |
+| [Tue 1 Dec](2026-12-01.md) | 1 | Chair's remarks; opening address of Jamie Dawson KC; Alison Dunnin (mother of the late Graeme Dunnin) |
 
 ## Section 1 — principal themes
 
