@@ -1,6 +1,6 @@
 # Hearing summaries
 
-One file per hearing day. Section 1 summaries (8 September – 2 October 2026) are written from the official transcripts. Page references `[p.N]` are to the official transcript, available as PDF in `transcripts/` and as text in `transcripts-text/`. Section 2 summaries (from 1 December 2026) are written each evening from the YouTube auto-captions and are provisional until the official transcript is published. Auto-captions mis-transcribe names and can mishear numbers: on 2 October "six to eight" was captioned as "sixty-eight".
+One file per hearing day. Section 1 summaries (8 September – 2 October 2026) are written from the official transcripts. Page references `[p.N]` are to the official transcript, available as PDF in `transcripts/` and as text in `transcripts-text/`. Section 2 summaries are written from the official transcripts, which the Inquiry has been publishing about a day after each hearing; the 1 December summary was first written from YouTube auto-captions and is replaced once the official version is done. `summaries/emailed.txt` records which days have been emailed. Auto-captions mis-transcribe names and can mishear numbers: on 2 October "six to eight" was captioned as "sixty-eight".
 
 ## Section 1 — institutional, regulatory and expert evidence
 

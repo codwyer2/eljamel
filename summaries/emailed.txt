@@ -1,0 +1,3 @@
+# Hearing dates whose summary has been emailed to the distribution list (one per line).
+# Used by the scheduled task to avoid duplicate emails.
+2026-12-01 caption-based
