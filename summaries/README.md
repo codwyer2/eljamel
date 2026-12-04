@@ -28,6 +28,7 @@ One file per hearing day. Section 1 summaries (8 September – 2 October 2026) a
 | Date | Day | Witnesses |
 |---|---|---|
 | [Tue 1 Dec](2026-12-01.md) | 1 | Chair's remarks; opening address of Jamie Dawson KC; Alison Dunnin (mother of the late Graeme Dunnin) |
+| [Wed 2 Dec](2026-12-02.md) | 2 | Ms B (former patient, anonymous); Mr A (former patient, anonymous, by video link) |
 
 ## Section 1 — principal themes
 
