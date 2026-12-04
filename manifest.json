@@ -1754,6 +1754,60 @@
     "sha256": "524b03d47808ec8dbf0866e49759f217d975a0e667429921f1f44feaf8169de7",
     "source_page": "https://www.eljamelinquiry.scot/hearings/section-2-evidential-hearings-02122026"
   },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/ELJT-00023%20-%20Eljamel%20Inquiry%20-%20Transcript%20of%20Section%202%20Hearing%20Day%203%2003-12-2026.pdf": {
+    "bytes": 4900631,
+    "first_seen": "2026-12-04T16:01:43+00:00",
+    "last_modified": "Fri, 04 Dec 2026 15:22:49 GMT",
+    "link_text": "ELTJ-00023 - Eljamel Inquiry - Transcript of Section 2 Hearing Day 3 - 03.12.2026 |",
+    "path": "transcripts/ELJT-00023 - Eljamel Inquiry - Transcript of Section 2 Hearing Day 3 03-12-2026.pdf",
+    "sha256": "425f281f7ee3ca4a8b36e842457026d0abcfabbc84607c3275092c38d2a4abd9",
+    "source_page": "https://www.eljamelinquiry.scot/hearings/section-2-evidential-hearings-03122026"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-000085_0046%20-%20Patient%20handwritten%20hospital%20neurosurgical%20notes%20-%20%2003_09_1999%20-%2004_09_1999.pdf": {
+    "bytes": 285980,
+    "first_seen": "2026-12-04T16:01:44+00:00",
+    "last_modified": "Thu, 03 Dec 2026 17:38:10 GMT",
+    "link_text": "NHST-000085_0046 - Patient handwritten hospital neurosurgical notes -  03_09_1999 - 04_09_1999",
+    "path": "documents/evidence-library/NHST-000085_0046 - Patient handwritten hospital neurosurgical notes - 03_09_1999 - 04_09_1999.pdf",
+    "sha256": "d0b1d21f921b1bc0069a58be619bb102c9602232ad00f8dc1097c72a79af8ab6",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-000850046-patient-handwritten-hospital-neurosurgical-notes-03091999-04101999"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00085_0048%20-%20Extract%20of%20Medical%20Notes%20-%20Patient%20Handwritten%20Hospital%20Neurosurgical%20Notes%20-%2005_09_1999%20to%2022_09_1999.pdf": {
+    "bytes": 257751,
+    "first_seen": "2026-12-04T16:01:44+00:00",
+    "last_modified": "Fri, 04 Dec 2026 11:24:42 GMT",
+    "link_text": "NHST-00085_0048 - Extract of Medical Notes - Patient Handwritten Hospital Neurosurgical Notes - 05_09_1999 to 22_09_1999",
+    "path": "documents/evidence-library/NHST-00085_0048 - Extract of Medical Notes - Patient Handwritten Hospital Neurosurgical Notes - 05_09_1999 to 22_09_1999.pdf",
+    "sha256": "4798a60a0c8630baf0a54fe08bf366b3bf92c24b73e78523d713a0f14bb425ef",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-000850048-extract-medical-notes-patient-handwritten-hospital-neurosurgical-notes"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00085_0049%20-%20Extract%20of%20Medical%20Notes%20-%20Patient%20Handwritten%20Hospital%20Neurosurgical%20Notes%20-%2008_10_1999.pdf": {
+    "bytes": 283767,
+    "first_seen": "2026-12-04T16:01:45+00:00",
+    "last_modified": "Fri, 04 Dec 2026 11:15:50 GMT",
+    "link_text": "NHST-00085_0049 - Extract of Medical Notes - Patient Handwritten Hospital Neurosurgical Notes - 08_10_1999",
+    "path": "documents/evidence-library/NHST-00085_0049 - Extract of Medical Notes - Patient Handwritten Hospital Neurosurgical Notes - 08_10_1999.pdf",
+    "sha256": "030170c5b328b3e313194d6f68edb5b74535720645f5cdc1a48f06ec6754f76f",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-000850049-extract-medical-notes-patient-handwritten-hospital-neurosurgical-notes"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00123_0001-%20Operation%20Note%20-%20repositioning%20of%20spinal%20cord%20simulator%20%E2%80%93%2008_10_1999.pdf": {
+    "bytes": 92867,
+    "first_seen": "2026-12-04T16:01:45+00:00",
+    "last_modified": "Fri, 04 Dec 2026 11:32:08 GMT",
+    "link_text": "NHST-00123_0001- Operation Note - repositioning of spinal cord simulator – 08_10_1999",
+    "path": "documents/evidence-library/NHST-00123_0001- Operation Note - repositioning of spinal cord simulator - 08_10_1999.pdf",
+    "sha256": "b981582ed44ec9dad7d0aaca7c4d9265fe73d1f51599fbdd55ec559387218388",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-001230001-operation-note-repositioning-spinal-cord-simulator-08101999"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00123_0002%20-%20Operation%20Note%20-%20revision%20of%20spinal%20cord%20simulator%20%E2%80%93%2003_09_1999.pdf": {
+    "bytes": 81261,
+    "first_seen": "2026-12-04T16:01:46+00:00",
+    "last_modified": "Fri, 04 Dec 2026 11:33:51 GMT",
+    "link_text": "NHST-00123_0002 - Operation Note - revision of spinal cord simulator – 03_09_1999",
+    "path": "documents/evidence-library/NHST-00123_0002 - Operation Note - revision of spinal cord simulator - 03_09_1999.pdf",
+    "sha256": "d15268027745558cdfacd634f924d9ba2f9ef54a4173a9cc89a8d88456b019cb",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-001230002-operation-note-revision-spinal-cord-simulator-03091999"
+  },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00258%20-%20Patient%20Surgery%20Records%20-%2026_08_1999.pdf": {
     "bytes": 167805,
     "first_seen": "2026-12-03T09:07:11+00:00",
@@ -1763,6 +1817,15 @@
     "sha256": "58754a88c3b98dd5e52bd8bd84b03a2b0742a0ad0431e01b23fcd6ab51a36311",
     "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-002580001-and-nhst-002580002-mr-patient-surgery-records-26081999"
   },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00445_0370-%20NHST%20-%20%20Letter%20from%20Mr%20Eljamel%20to%20Dr%20Macrae%2C%20Consultant%20Anaesthetist%20-%20regarding%20patient%20%5BR0478%5D%20visit%20-%2023_11_1999.pdf": {
+    "bytes": 85135,
+    "first_seen": "2026-12-04T16:01:47+00:00",
+    "last_modified": "Thu, 03 Dec 2026 17:24:14 GMT",
+    "link_text": "NHST-00445_0370- NHST -  Letter from Mr Eljamel to Dr Macrae, Consultant Anaesthetist - regarding patient [R0478] visit - 23_11_1999",
+    "path": "documents/evidence-library/NHST-00445_0370- NHST - Letter from Mr Eljamel to Dr Macrae, Consultant Anaesthetist - regarding patient _R0478_ visit - 23_11_1999.pdf",
+    "sha256": "6e555ce8825eb99d830d0052226af4d097702d10085449b867c488ac5a620002",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-004450370-letter-mr-eljamel-consultant-neurosurgeon-nhs-tayside-dr-macrae-consultant"
+  },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-02363%20-%20NHST%20-%20Patient%20Surgery%20Record%20-%20syringo-pleural%20shunt%20insertion%20-%2002_08_1996.pdf": {
     "bytes": 172171,
     "first_seen": "2026-12-02T04:33:23+00:00",
@@ -1771,6 +1834,33 @@
     "path": "documents/evidence-library/NHST-02363 - NHST - Patient Surgery Record - syringo-pleural shunt insertion - 02_08_1996.pdf",
     "sha256": "ee4039886707b37e9fd53e920eba4e9d42e43b56fdc359a803abf44e34c6cc11",
     "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-02363-nhst-patient-surgery-record-syringo-pleural-shunt-insertion-02081996"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-05303_0055%20-%20Letter%20from%20Mr%20Mowle%2C%20Neurosurgery%20to%20Dr%20MacRae%2C%20Anaesthetist%20%E2%80%93%20regarding%20further%20possible%20surgery%20and%20balanced%20decision%20to%20be%20made%20%20%E2%80%93%2010_08_2006.pdf": {
+    "bytes": 135086,
+    "first_seen": "2026-12-04T16:01:48+00:00",
+    "last_modified": "Thu, 03 Dec 2026 16:40:31 GMT",
+    "link_text": "NHST-05303_0055 - Letter from Mr Mowle, Neurosurgery to Dr MacRae, Anaesthetist – regarding further possible surgery and balanced decision to be made  – 10_08_2006",
+    "path": "documents/evidence-library/NHST-05303_0055 - Letter from Mr Mowle, Neurosurgery to Dr MacRae, Anaesthetist - regarding further possible surgery and balanced decision to be made - 10_08_2006.pdf",
+    "sha256": "7beeb74b4c162ea3b8e717da4b1814bf9d4752d1bb6cc23fc34fab14d0fc9701",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-053030055-letter-mr-mowle-neurosurgery-nhs-tayside-dr-macrae-anaesthetist-nhs-tayside"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-05303_1161%20-%20Surgery%20Consent%20form%20%E2%80%93%20lumbar%20decompression%20%E2%80%93%2011_12_1997_0.pdf": {
+    "bytes": 155794,
+    "first_seen": "2026-12-04T16:01:48+00:00",
+    "last_modified": "Thu, 03 Dec 2026 16:37:48 GMT",
+    "link_text": "NHST-05303_1161 - Surgery Consent form – lumbar decompression – 11_12_1997",
+    "path": "documents/evidence-library/NHST-05303_1161 - Surgery Consent form - lumbar decompression - 11_12_1997_0.pdf",
+    "sha256": "6075c286c98a9b039c1184ed20e0e25333ef75323cf4ceb226c0127e893c7fef",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-053031161-surgery-consent-form-lumbar-decompression-11121997"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-05303_1177%20-%20%20Letter%20from%20Patient%20to%20Mr%20Eljamel-%20confirming%20would%20like%20to%20proceed%20with%20back%20surgery%20-%2031_10_1997.pdf": {
+    "bytes": 58378,
+    "first_seen": "2026-12-04T16:01:49+00:00",
+    "last_modified": "Thu, 03 Dec 2026 16:34:11 GMT",
+    "link_text": "NHST-05303_1177 -  Letter from Patient to Mr Eljamel- confirming would like to proceed with back surgery - 31_10_1997",
+    "path": "documents/evidence-library/NHST-05303_1177 - Letter from Patient to Mr Eljamel- confirming would like to proceed with back surgery - 31_10_1997.pdf",
+    "sha256": "1400378077a0f3cbe4581cde96ca456bca4736aacc066d8886ac326ba1fb1d12",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-053031177-letter-patient-r0530-mr-eljamel-consultant-neurosurgeon-nhs-tayside"
   },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0255-00001%20-%20Witness%20Statement%20of%20Alison%20Dunnin%20-%2005.10.2026.pdf": {
     "bytes": 2682546,
@@ -1906,6 +1996,231 @@
     "path": "documents/evidence-library/R0255-00058_0218 - Letter from A Alijani, Neurosurgery to Patient GP - Patient reviewed in clinic and doing well. To be seen in six months' time - 17_02_1997_.pdf",
     "sha256": "394a49904b31c133905736ce975937f601e3155ca9db356fc78af501e3397551",
     "source_page": "https://www.eljamelinquiry.scot/evidence/r0255-000580218-letter-alijani-neurosurgery-nhs-tayside-dr-d-vincent-gp-downfield-surgery"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0478-00002_00029%20-%20Extract%20of%20GP%20Records%20-%20Clinical%20Notes%20-%2027_05_99%20to%2030_09_99.pdf": {
+    "bytes": 2421677,
+    "first_seen": "2026-12-04T16:01:50+00:00",
+    "last_modified": "Fri, 04 Dec 2026 10:52:28 GMT",
+    "link_text": "R0478-00002_00029 - Extract of GP Records - Clinical Notes - 27_05_99 to 30_09_99",
+    "path": "documents/evidence-library/R0478-00002_00029 - Extract of GP Records - Clinical Notes - 27_05_99 to 30_09_99.pdf",
+    "sha256": "909ab82321d124b5f66b41a58df03a0133cbfc032542d180aebbb553c36b8a12",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0478-0000200029-extract-gp-records-clinical-notes-27051999-30091999"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0478-00002_0030%20-%20Patient%20Clinical%20Note%20Extract%20-%2001_10_1999-15_10_1999.pdf": {
+    "bytes": 147216,
+    "first_seen": "2026-12-04T16:01:51+00:00",
+    "last_modified": "Thu, 03 Dec 2026 17:15:05 GMT",
+    "link_text": "R0478-00002_0030 - Patient Clinical Note Extract - 01_10_1999-15_10_1999",
+    "path": "documents/evidence-library/R0478-00002_0030 - Patient Clinical Note Extract - 01_10_1999-15_10_1999.pdf",
+    "sha256": "9d5f40e65c221548beb5bd7897319753953378d40a1ede16a8757d22bf48a4c5",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0478-000020030-patient-clinical-note-extract-01101999-15101999"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0478-00008%20-%20Applicant%20Statement%20of%20Gillian%20Davidson%20%5BR0478%5D%20-%2012_06_2026.pdf": {
+    "bytes": 1493591,
+    "first_seen": "2026-12-04T16:01:51+00:00",
+    "last_modified": "Thu, 03 Dec 2026 16:58:38 GMT",
+    "link_text": "R0478-00008 - Applicant Statement of Gillian Davidson [R0478] - 12_06_2026",
+    "path": "documents/evidence-library/R0478-00008 - Applicant Statement of Gillian Davidson _R0478_ - 12_06_2026.pdf",
+    "sha256": "379e56f6eb0995257f02441a1017caf67f4201cc771ec3508408e3bccefdeab8",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0478-00008-applicant-statement-gillian-davidson-r0478-12062026"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0478-00009%20-%20Witness%20Statement%20of%20Gillian%20Davidson%20%5BR0478%5D%20-%2008_10_2026.pdf": {
+    "bytes": 480659,
+    "first_seen": "2026-12-04T16:01:52+00:00",
+    "last_modified": "Thu, 03 Dec 2026 16:56:33 GMT",
+    "link_text": "R0478-00009 - Witness Statement of Gillian Davidson [R0478] - 08_10_2026",
+    "path": "documents/evidence-library/R0478-00009 - Witness Statement of Gillian Davidson _R0478_ - 08_10_2026.pdf",
+    "sha256": "9d615351d064ffd771ad65ca1e5a7f07e5c76bd541bafd471d30c9e95ea0e61d",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0478-00009-witness-statement-gillian-davidson-r0478-08102026"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0478-00013%20-%20Letter%20from%20Dr%20Macrae%20to%20Dr%20C%20Peterkin%20regarding%20follow-up%20from%20pain%20clinic%20-%2030_01_2001.pdf": {
+    "bytes": 129637,
+    "first_seen": "2026-12-04T16:01:53+00:00",
+    "last_modified": "Thu, 03 Dec 2026 17:27:43 GMT",
+    "link_text": "R0478-00013 - Letter from Dr Macrae to Dr C Peterkin regarding follow-up from pain clinic - 30_01_2001",
+    "path": "documents/evidence-library/R0478-00013 - Letter from Dr Macrae to Dr C Peterkin regarding follow-up from pain clinic - 30_01_2001.pdf",
+    "sha256": "5b705446d04c0d5e80dce590dcd13ec5eb3a0475f37c5f2f915dd16b780b2b6b",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0478-00013-letter-dr-macrae-consultant-anaesthetist-ninewells-hospital-dr-c-peterkin-gp"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0478-00014%20-%20Post-op%20note%20from%20Mr%20Eljamel%20to%20Dr%20Peterkin%20regarding%20%5BR0478%5D%27s%20intubation%20prior%20to%20laminotomy%20-%2003_09_1999.pdf": {
+    "bytes": 95493,
+    "first_seen": "2026-12-04T16:01:53+00:00",
+    "last_modified": "Thu, 03 Dec 2026 17:10:30 GMT",
+    "link_text": "R0478-00014 - Post-op note from Mr Eljamel to Dr Peterkin regarding [R0478]'s intubation prior to laminotomy - 03_09_1999",
+    "path": "documents/evidence-library/R0478-00014 - Post-op note from Mr Eljamel to Dr Peterkin regarding _R0478_'s intubation prior to laminotomy - 03_09_1999.pdf",
+    "sha256": "6294665bee184691a9590b085a55c4454be1c6586f295751d821a729cda0fd5e",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0478-00014-post-op-note-mr-eljamel-consultant-neurosurgeon-ninewells-hospital-dr-peterkin"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0478-00015%20-%20Theatre%20care%20form%20for%20%5BR0478%5D%20regarding%20pre-operative%20assessment%20-%20undated.pdf": {
+    "bytes": 800559,
+    "first_seen": "2026-12-04T16:01:54+00:00",
+    "last_modified": "Thu, 03 Dec 2026 17:06:54 GMT",
+    "link_text": "R0478-00015 - Theatre care form for [R0478] regarding pre-operative assessment - undated",
+    "path": "documents/evidence-library/R0478-00015 - Theatre care form for _R0478_ regarding pre-operative assessment - undated.pdf",
+    "sha256": "b2f92c71e8331f226a04ad33222c15808ee0d3c1748194c3934c46643e3de5ae",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0478-00015-theatre-care-form-r0478-regarding-pre-operative-assessment-undated"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0478-00016%20-%20Theatre%20care%20form%20for%20%5BR0478%5D%20regarding%20post-operative%20assessment%20-%2003_09_1999.pdf": {
+    "bytes": 120730,
+    "first_seen": "2026-12-04T16:01:55+00:00",
+    "last_modified": "Thu, 03 Dec 2026 17:08:16 GMT",
+    "link_text": "R0478-00016 - Theatre care form for [R0478] regarding post-operative assessment - 03_09_1999",
+    "path": "documents/evidence-library/R0478-00016 - Theatre care form for _R0478_ regarding post-operative assessment - 03_09_1999.pdf",
+    "sha256": "3b1c47d974368f366246d9b6900fecdf9044c95bc20ba28cdf77be5bb3ec3484",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0478-00016-theatre-care-form-r0478-regarding-post-operative-assessment-03091999"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0478-00022%20-%20Consent%20form%20for%20further%20operation%20or%20investigation%20for%20%5BR0478%5D%20-%2002_09_1999.pdf": {
+    "bytes": 151070,
+    "first_seen": "2026-12-04T16:01:55+00:00",
+    "last_modified": "Thu, 03 Dec 2026 17:04:57 GMT",
+    "link_text": "R0478-00022 - Consent form for further operation or investigation for [R0478] - 02_09_1999",
+    "path": "documents/evidence-library/R0478-00022 - Consent form for further operation or investigation for _R0478_ - 02_09_1999.pdf",
+    "sha256": "edd1bb7298e4d8921f230d75bbccded7480c0cf6c299d03b5e10a83f904cee15",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0478-00022-consent-form-further-operation-or-investigation-r0478-02091999"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0478-00023%20-%20Consent%20Form%20for%20further%20operation%20or%20investigation%20for%20%5BR0478%5D%20-%2008_10_1999.pdf": {
+    "bytes": 121055,
+    "first_seen": "2026-12-04T16:01:56+00:00",
+    "last_modified": "Thu, 03 Dec 2026 17:19:29 GMT",
+    "link_text": "R0478-00023 - Consent Form for further operation or investigation for [R0478] - 08_10_1999",
+    "path": "documents/evidence-library/R0478-00023 - Consent Form for further operation or investigation for _R0478_ - 08_10_1999.pdf",
+    "sha256": "db7a89cbe3cb265221c95ebcae02a611de2cd00e7b6d61da64a8a6b604362401",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0478-00023-consent-form-further-operation-or-investigation-r0478-08101999"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0478-00024%20-%20Letter%20from%20Dr%20Eric%20Ballantyne%20to%20%5BR0478%5D%20discussing%20surgical%20care%20-%2027_06_2001.pdf": {
+    "bytes": 56685,
+    "first_seen": "2026-12-04T16:01:57+00:00",
+    "last_modified": "Fri, 04 Dec 2026 10:41:52 GMT",
+    "link_text": "R0478-00024 - Letter from Dr Eric Ballantyne to [R0478] discussing surgical care - 27_06_2001",
+    "path": "documents/evidence-library/R0478-00024 - Letter from Dr Eric Ballantyne to _R0478_ discussing surgical care - 27_06_2001.pdf",
+    "sha256": "ba2ca3f7125279ef2f042d66a872ddfcdb2a11d5126c112538acfb17129ee604",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0478-00024-letter-dr-eric-ballantyne-consultant-neurosurgeon-r0478-discussing-surgical"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0478-00025%20-%20Letter%20from%20Dr%20Eric%20Ballantyne%20to%20Dr%20Peterkin%20regarding%20pre-operative%20progress%20-%2017_05_2001.pdf": {
+    "bytes": 69322,
+    "first_seen": "2026-12-04T16:01:57+00:00",
+    "last_modified": "Fri, 04 Dec 2026 10:38:10 GMT",
+    "link_text": "R0478-00025 - Letter from Dr Eric Ballantyne to Dr Peterkin regarding pre-operative progress - 17_05_2001",
+    "path": "documents/evidence-library/R0478-00025 - Letter from Dr Eric Ballantyne to Dr Peterkin regarding pre-operative progress - 17_05_2001.pdf",
+    "sha256": "d0a584e497e1e94438ddc33e8341f86243969f14054ae767b47afaa33d331838",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0478-00025-letter-dr-eric-ballantyne-consultant-neurosurgeon-dr-peterkin-gp-group"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0478-00027%20-%20Letter%20from%20Mr%20Caussy%20to%20Dr%20Peterkin%20regarding%20a%20scar%20on%20%5BR0478%5D%27s%20back%20-%2023_09_1999.pdf": {
+    "bytes": 80865,
+    "first_seen": "2026-12-04T16:01:58+00:00",
+    "last_modified": "Thu, 03 Dec 2026 17:17:29 GMT",
+    "link_text": "R0478-00027 - Letter from Mr Caussy to Dr Peterkin regarding a scar on [R0478]'s back - 23_09_1999",
+    "path": "documents/evidence-library/R0478-00027 - Letter from Mr Caussy to Dr Peterkin regarding a scar on _R0478_'s back - 23_09_1999.pdf",
+    "sha256": "7d9c73147bea1391c06c844a9c7b26c90c80cf25441fb8445f4f7287961eaa5b",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0478-00027-letter-mr-caussy-consultant-neurosurgeon-ninewells-hospital-dr-peterkin-gp"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0478-00029%20-%20Letter%20from%20Mr%20Eljamel%20to%20Dr%20C%20Peterkin%20regarding%20interview%20with%20%5BR0478%5D%20-%2019_05_1999.pdf": {
+    "bytes": 77926,
+    "first_seen": "2026-12-04T16:01:59+00:00",
+    "last_modified": "Thu, 03 Dec 2026 17:02:20 GMT",
+    "link_text": "R0478-00029 - Letter from Mr Eljamel to Dr C Peterkin regarding interview with [R0478] - 19_05_1999",
+    "path": "documents/evidence-library/R0478-00029 - Letter from Mr Eljamel to Dr C Peterkin regarding interview with _R0478_ - 19_05_1999.pdf",
+    "sha256": "33414776631a7da75b6a70c20d6bc115e70a7eea858b5d5b810130f23a143b2a",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0478-00029-letter-mr-eljamel-consultant-neurosurgeon-ninewells-hospital-dr-c-peterkin-gp"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0478-00030%20-%20Letter%20from%20Mr%20Macrae%20to%20Dr%20C%20Peterkin%20regarding%20meeting%20at%20pain%20clinic%20-%2023_04_1999.pdf": {
+    "bytes": 201834,
+    "first_seen": "2026-12-04T16:02:00+00:00",
+    "last_modified": "Thu, 03 Dec 2026 17:00:42 GMT",
+    "link_text": "R0478-00030 - Letter from Mr Macrae to Dr C Peterkin regarding meeting at pain clinic - 23_04_1999",
+    "path": "documents/evidence-library/R0478-00030 - Letter from Mr Macrae to Dr C Peterkin regarding meeting at pain clinic - 23_04_1999.pdf",
+    "sha256": "e4bdf3b639f1ae784fd7cdff6b4398a0e75f3af7720a8cfcf95b6a223cfba030",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0478-00030-letter-mr-macrae-consultant-anaesthetist-ninewells-hospital-dr-c-peterkin-gp"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0530-00001%20-%20Witness%20Statement%20of%20Tracey%20Whyte%20-%2003_10_2026.pdf": {
+    "bytes": 300216,
+    "first_seen": "2026-12-04T16:02:00+00:00",
+    "last_modified": "Thu, 03 Dec 2026 16:01:20 GMT",
+    "link_text": "R0530-00001 - Witness Statement of Tracey Whyte - 03_10_2026",
+    "path": "documents/evidence-library/R0530-00001 - Witness Statement of Tracey Whyte - 03_10_2026.pdf",
+    "sha256": "1597c2745630c0c216962eb182be5cd45c2429146b19ded9a60d1963343b975e",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0530-00001-witness-statement-tracey-whyte-03102026"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0530-00002%20-%20Letter%20from%20Mr%20Eljamel%20to%20Dr%20F%20McGrory%20regarding%20neck%20and%20lower%20back%20pains%20-%2030_05_1997.pdf": {
+    "bytes": 208528,
+    "first_seen": "2026-12-04T16:02:01+00:00",
+    "last_modified": "Thu, 03 Dec 2026 16:04:07 GMT",
+    "link_text": "R0530-00002 - Letter from Mr Eljamel to Dr F McGrory regarding neck and lower back pains - 30_05_1997",
+    "path": "documents/evidence-library/R0530-00002 - Letter from Mr Eljamel to Dr F McGrory regarding neck and lower back pains - 30_05_1997.pdf",
+    "sha256": "fe8544ab990edabd0bbfa6de991c5a5773cd4a749b0b4dcfa750c94154f0f8de",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0530-00002-letter-mr-eljamel-consultant-neurosurgeon-ninewells-hospital-dr-f-mcgrory-gp"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0530-00004%20-%20Letter%20from%20Dr%20John%20Parratt%20to%20Dr%20R%20Andersen%20%20regarding%20%5BR0530%5D%27s%20out-clinic%20visit%20to%20review%20left%20leg%20and%20lumbar%20spine%20pain%20-%2003_11_1997.pdf": {
+    "bytes": 190351,
+    "first_seen": "2026-12-04T16:02:02+00:00",
+    "last_modified": "Thu, 03 Dec 2026 16:10:47 GMT",
+    "link_text": "R0530-00004 - Letter from Dr John Parratt to Dr R Andersen  regarding [R0530]'s out-clinic visit to review left leg and lumbar spine pain - 03_11_1997",
+    "path": "documents/evidence-library/R0530-00004 - Letter from Dr John Parratt to Dr R Andersen regarding _R0530_'s out-clinic visit to review left leg and lumbar spine pain - 03_11_1997.pdf",
+    "sha256": "19a16cedbc7f3754ea584fdc98152bf67d0538dd9c05aa15c649fd58cee7ea21",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0530-00004-letter-dr-john-parratt-senior-house-officer-ninewells-hospital-dr-r-andersen"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0530-00005%20-%20Letter%20from%20Mr%20Eljamel%20to%20Dr%20R%20Anderson%20regarding%20%5BR0530%5D%27s%20final%20diagnoses%20and%20treatment%20options%20-%2024_12_1997.pdf": {
+    "bytes": 151172,
+    "first_seen": "2026-12-04T16:02:03+00:00",
+    "last_modified": "Thu, 03 Dec 2026 16:13:41 GMT",
+    "link_text": "R0530-00005 - Letter from Mr Eljamel to Dr R Anderson regarding [R0530]'s final diagnoses and treatment options - 24_12_1997",
+    "path": "documents/evidence-library/R0530-00005 - Letter from Mr Eljamel to Dr R Anderson regarding _R0530_'s final diagnoses and treatment options - 24_12_1997.pdf",
+    "sha256": "02f3cba05a13626339d929e59ae46388b4bd491840c092274d4b7b7cb9d9b57e",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0530-00005-letter-mr-eljamel-consultant-neurosurgeon-ninewells-hospital-dr-r-anderson-gp"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0530-00006%20-%20Letter%20from%20Dr%20John%20Parratt%20to%20Dr%20R%20Andersen%20regarding%20%5BR0530%5D%27s%20returning%20pain%20due%20to%20physiotherapy%20-%2023_01_1998.pdf": {
+    "bytes": 205094,
+    "first_seen": "2026-12-04T16:02:03+00:00",
+    "last_modified": "Thu, 03 Dec 2026 16:16:50 GMT",
+    "link_text": "R0530-00006 - Letter from Dr John Parratt to Dr R Andersen regarding [R0530]'s returning pain due to physiotherapy - 23_01_1998",
+    "path": "documents/evidence-library/R0530-00006 - Letter from Dr John Parratt to Dr R Andersen regarding _R0530_'s returning pain due to physiotherapy - 23_01_1998.pdf",
+    "sha256": "3fa29d951983ab48ebe5be36a5aa6a8bab31652371e50fb91ecf00002bf5dd76",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0530-00006-letter-dr-john-parratt-senior-house-officer-ninewells-hospital-dr-r-andersen"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0530-00007%20-%20R0530-00007%20-%20Letter%20from%20S%20K%20Kang%20to%20Dr%20R%20Anderson%20regarding%20the%20development%20of%20a%20new%20pain%20in%20%5BR0530%5D%27s%20left%20knee%20-%2013_04_1998.pdf": {
+    "bytes": 221260,
+    "first_seen": "2026-12-04T16:02:04+00:00",
+    "last_modified": "Thu, 03 Dec 2026 16:23:09 GMT",
+    "link_text": "R0530-00007 - R0530-00007 - Letter from S K Kang to Dr R Anderson regarding the development of a new pain in [R0530]'s left knee - 13_04_1998",
+    "path": "documents/evidence-library/R0530-00007 - R0530-00007 - Letter from S K Kang to Dr R Anderson regarding the development of a new pain in _R0530_'s left knee - 13_04_1998.pdf",
+    "sha256": "0e25d134ed8750978396e2023ef9a1e9eec96e82b2d3f348de6ab58df8ced5b4",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0530-00007-letter-s-k-kang-senior-house-officer-neurosurgery-ninewells-hospital-dr-r"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0530-00009%20-%20Letter%20from%20Dr%20A%20J%20Montgomery%20to%20Mr%20E%20F%20Wheelwright%20regarding%20%5BR0530%5D%27s%20background%20in%20preparation%20of%20a%20private%20consultation%20-%2005_01_1999.pdf": {
+    "bytes": 628137,
+    "first_seen": "2026-12-04T16:02:05+00:00",
+    "last_modified": "Thu, 03 Dec 2026 16:25:28 GMT",
+    "link_text": "R0530-00009 - Letter from Dr A J Montgomery to Mr E F Wheelwright regarding [R0530]'s background in preparation of a private consultation - 05_01_1999",
+    "path": "documents/evidence-library/R0530-00009 - Letter from Dr A J Montgomery to Mr E F Wheelwright regarding _R0530_'s background in preparation of a private consultation - 05_01_1999.pdf",
+    "sha256": "ed5269a0aa3dec88c422bbca13c4ce59f2ceaf0ba202d775048767dc4c743ced",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0530-00009-letter-dr-j-montgomery-gp-tay-court-surgery-mr-e-f-wheelwright-consultant"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0530-00010%20-%20Letter%20from%20Mr%20Wheelwright%20to%20Dr%20A%20J%20Montgomery%20regarding%20transferring%20patients%20notes%20and%20arranging%20further%20consultation%20-%2002_03_1999.pdf": {
+    "bytes": 556602,
+    "first_seen": "2026-12-04T16:02:06+00:00",
+    "last_modified": "Thu, 03 Dec 2026 16:27:45 GMT",
+    "link_text": "R0530-00010 - Letter from Mr Wheelwright to Dr A J Montgomery regarding transferring patients notes and arranging further consultation - 02_03_1999",
+    "path": "documents/evidence-library/R0530-00010 - Letter from Mr Wheelwright to Dr A J Montgomery regarding transferring patients notes and arranging further consultation - 02_03_1999.pdf",
+    "sha256": "82a92afbf36530071a5034412ce5b275293f3a055df5795824293bd4c02ee8c4",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0530-00010-letter-mr-wheelwright-consultant-orthopaedic-surgeon-nuffield-hospital-dr-j"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0530-00013%20-%20Letter%20from%20Mr%20Valentine%20to%20Dr%20Wilmshurst%20regarding%20results%20and%20recommendations%20arising%20from%20their%20consultations%20-%2020_12_2000.pdf": {
+    "bytes": 191630,
+    "first_seen": "2026-12-04T16:02:06+00:00",
+    "last_modified": "Thu, 03 Dec 2026 16:29:16 GMT",
+    "link_text": "R0530-00013 - Letter from Mr Valentine to Dr Wilmshurst regarding results and recommendations arising from their consultations - 20_12_2000",
+    "path": "documents/evidence-library/R0530-00013 - Letter from Mr Valentine to Dr Wilmshurst regarding results and recommendations arising from their consultations - 20_12_2000.pdf",
+    "sha256": "ae0c7c7bf2bd3ff54bb9f378113a4cd97008095bef9bf03be6072016bde4ab43",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0530-00013-letter-mr-valentine-consultant-orthopaedic-surgeon-ninewells-hospital-dr"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0530-00016%20-%20Letter%20from%20Mr%20James%20Simpson%20to%20Dr%20C%20Carney%20regarding%20post%20op%20status%20of%20%5BR0530%5D%20-%2031_10_2008.pdf": {
+    "bytes": 83699,
+    "first_seen": "2026-12-04T16:02:07+00:00",
+    "last_modified": "Thu, 03 Dec 2026 16:30:49 GMT",
+    "link_text": "R0530-00016 - Letter from Mr James Simpson to Dr C Carney regarding post op status of [R0530] - 31_10_2008",
+    "path": "documents/evidence-library/R0530-00016 - Letter from Mr James Simpson to Dr C Carney regarding post op status of _R0530_ - 31_10_2008.pdf",
+    "sha256": "4bc64eb1766704fc5b9ab22648e019f55b8f4e0d6687ab0fbb345e6480106935",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0530-00016-letter-mr-james-simpson-specialist-registrar-orthopaedics-woodend-hospital-dr"
   },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/Z0011-00013%20-%20Witness%20Statement%20of%20Mr%20A%20-%2016_04_2026.pdf": {
     "bytes": 1645858,
