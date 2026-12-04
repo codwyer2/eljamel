@@ -1736,6 +1736,15 @@
     "sha256": "946e520306f1dabc40b723b083cd4272f905c8d798d9253351a0c425cf77b562",
     "source_page": "https://www.eljamelinquiry.scot/key-documents/section-2-hearings-attendee-expenses-factsheet"
   },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/ELJ-00554%20-%20Eljamel%20Inquiry%20-%20Scottish%20Information%20Commissioner%20-%20Tayside%20Health%20Board%20Decision%20Notice%20200_2026%20-%2003_08_2026%20%5BPublicly%20Available%5D.pdf": {
+    "bytes": 1881071,
+    "first_seen": "2026-12-04T18:53:16+00:00",
+    "last_modified": "Fri, 04 Dec 2026 17:15:27 GMT",
+    "link_text": "ELJ-00554 - Eljamel Inquiry - Scottish Information Commissioner - Tayside Health Board Decision Notice 200_2026 - 03_08_2026 [Publicly Available]",
+    "path": "documents/evidence-library/ELJ-00554 - Eljamel Inquiry - Scottish Information Commissioner - Tayside Health Board Decision Notice 200_2026 - 03_08_2026 _Publicly Available_.pdf",
+    "sha256": "302fd4186d2737337a73276a57c4680a27163e435ee8dd9ccd15ec9d4e163976",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/elj-00554-scottish-information-commissioner-tayside-health-board-decision-notice-2002026"
+  },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/ELJT-00021-%20Eljamel%20Inquiry%20-%20Transcript%20of%20Section%202%20Hearing%20Day%201%2001-12-2026.pdf": {
     "bytes": 1496736,
     "first_seen": "2026-12-03T19:49:30+00:00",
@@ -1861,6 +1870,96 @@
     "path": "documents/evidence-library/NHST-05303_1177 - Letter from Patient to Mr Eljamel- confirming would like to proceed with back surgery - 31_10_1997.pdf",
     "sha256": "1400378077a0f3cbe4581cde96ca456bca4736aacc066d8886ac326ba1fb1d12",
     "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-053031177-letter-patient-r0530-mr-eljamel-consultant-neurosurgeon-nhs-tayside"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0216-00012%20-%20Applicant%20Statement%20of%20Alan%20Ogilvie%20-%2027_10_2026.pdf": {
+    "bytes": 1208216,
+    "first_seen": "2026-12-04T18:53:17+00:00",
+    "last_modified": "Fri, 04 Dec 2026 13:10:39 GMT",
+    "link_text": "R0216-00012 - Applicant Statement of Alan Ogilvie - 27_10_2026",
+    "path": "documents/evidence-library/R0216-00012 - Applicant Statement of Alan Ogilvie - 27_10_2026.pdf",
+    "sha256": "d6892003b300785e3bf3cf290ed41d5747879648152acf6bb68c9b52199aaf85",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0216-00012-applicant-statement-alan-ogilvie-27102026"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0216-00013%20-%20Pre-operative%20note%20-%20right%20suboccipital%20craniotomy%20and%20excision%20of%20cerebellar%20cyst%20-%2018_12_1995.pdf": {
+    "bytes": 1037384,
+    "first_seen": "2026-12-04T18:53:17+00:00",
+    "last_modified": "Fri, 04 Dec 2026 13:12:57 GMT",
+    "link_text": "R0216-00013 - Pre-operative note - right suboccipital craniotomy and excision of cerebellar cyst - 18_12_1995",
+    "path": "documents/evidence-library/R0216-00013 - Pre-operative note - right suboccipital craniotomy and excision of cerebellar cyst - 18_12_1995.pdf",
+    "sha256": "ea2ea06b22b717238c5ea6c6bc3bb9d4ad774119802984bf2be048960d1ad487",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0216-00013-pre-operative-note-right-suboccipital-craniotomy-and-excision-cerebellar-cyst"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0216-00014%20-%20Letter%20from%20Mr%20Eljamel%20to%20%5BR0216%5D%27s%20GP%20-%20regarding%20MRI%20carried%20out%20and%20right%20cerebellar%20cyst%20has%20refilled%20-14_03_1996.pdf": {
+    "bytes": 110466,
+    "first_seen": "2026-12-04T18:53:18+00:00",
+    "last_modified": "Fri, 04 Dec 2026 13:14:59 GMT",
+    "link_text": "R0216-00014 - Letter from Mr Eljamel to [R0216]'s GP - regarding MRI carried out and right cerebellar cyst has refilled -14_03_1996",
+    "path": "documents/evidence-library/R0216-00014 - Letter from Mr Eljamel to _R0216_'s GP - regarding MRI carried out and right cerebellar cyst has refilled -14_03_1996.pdf",
+    "sha256": "2915a054f0945a6bd12733899b891ebde7ede77a8630005b2e37f553ebe390d7",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0216-00014-letter-mr-eljamel-consultant-neurosurgeon-nhs-tayside-r0216s-gp-regarding-mri"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0216-00015%20-%20%5BR0216%5D%27s%20Surgery%20Discharge%20Note%20-Benign%20posterior%20cranial%20fossa%20cyst%20hemangioblastoma%20-%2008_04_1996.pdf": {
+    "bytes": 108395,
+    "first_seen": "2026-12-04T18:53:18+00:00",
+    "last_modified": "Fri, 04 Dec 2026 14:37:12 GMT",
+    "link_text": "R0216-00015 - [R0216]'s Surgery Discharge Note -Benign posterior cranial fossa cyst hemangioblastoma - 08_04_1996",
+    "path": "documents/evidence-library/R0216-00015 - _R0216_'s Surgery Discharge Note -Benign posterior cranial fossa cyst hemangioblastoma - 08_04_1996.pdf",
+    "sha256": "185c8c77fbfa2f41eafa9c13a8c956a04d3d2643fa6b492703c7185c23589cdb",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0216-00015-r0216s-surgery-discharge-note-benign-posterior-cranial-fossa-cyst"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0216-00020%20-%20Letter%20from%20Mr%20Eljamel%20to%20%5BR0216%5D%27s%20GP%20-%20regarding%20further%20investigations%20required%20to%20ensure%20no%20further%20cysts-%2003_06_1996.pdf": {
+    "bytes": 117821,
+    "first_seen": "2026-12-04T18:53:19+00:00",
+    "last_modified": "Fri, 04 Dec 2026 13:17:43 GMT",
+    "link_text": "R0216-00020 - Letter from Mr Eljamel to [R0216]'s GP - regarding further investigations required to ensure no further cysts- 03_06_1996",
+    "path": "documents/evidence-library/R0216-00020 - Letter from Mr Eljamel to _R0216_'s GP - regarding further investigations required to ensure no further cysts- 03_06_1996.pdf",
+    "sha256": "af4edf9be7428411bcb355bf2b11d9cde9dd3781a5b613ae6b9c04292b4ed57e",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0216-00020-letter-mr-eljamel-consultant-neurosurgeon-nhs-tayside-r0216s-gp-regarding"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0216-00021%20-%20Letter%20from%20Mr%20Eljamel%20to%20Mr%20Kitchen%2C%20%28Neurosurgeon%29-%20regarding%20following%20up%20with%20%5BR0216%5D%20and%20MRI%20-%2009_02_2000.pdf": {
+    "bytes": 94837,
+    "first_seen": "2026-12-04T18:53:20+00:00",
+    "last_modified": "Fri, 04 Dec 2026 13:20:42 GMT",
+    "link_text": "R0216-00021 - Letter from Mr Eljamel to Mr Kitchen, (Neurosurgeon)- regarding following up with [R0216] and MRI - 09_02_2000",
+    "path": "documents/evidence-library/R0216-00021 - Letter from Mr Eljamel to Mr Kitchen, (Neurosurgeon)- regarding following up with _R0216_ and MRI - 09_02_2000.pdf",
+    "sha256": "92a89f9cdef5afc77edda5f2a1b438045093d5b38824e2b2b655e248ddd9cfe1",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0216-00021-letter-mr-eljamel-consultant-neurosurgeon-nhs-tayside-mr-kitchen-consultant"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0216-00029%20-%20Email%20to%20%5BR0216%5D%20from%20ICO%20-%20regarding%20outcome%20of%20complaint%20-%2001_03_2024.pdf": {
+    "bytes": 996303,
+    "first_seen": "2026-12-04T18:53:21+00:00",
+    "last_modified": "Fri, 04 Dec 2026 14:44:47 GMT",
+    "link_text": "R0216-00029 - Email to [R0216] from ICO - regarding outcome of complaint - 01_03_2024",
+    "path": "documents/evidence-library/R0216-00029 - Email to _R0216_ from ICO - regarding outcome of complaint - 01_03_2024.pdf",
+    "sha256": "577d951577f4fe15f0098fc7d205ad2e3a8e0fe30d395a99110d64260b6d6e17",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0216-00029-email-r0216-ico-regarding-outcome-complaint-01032024"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0216-00030_0002%20-%20Letter%20from%20NHS%20Tayside%20to%20%5BR0216%5D%20-%20regarding%20destruction%20of%20medical%20records%20-%2024_11_2023.pdf": {
+    "bytes": 200850,
+    "first_seen": "2026-12-04T18:53:21+00:00",
+    "last_modified": "Fri, 04 Dec 2026 17:01:29 GMT",
+    "link_text": "R0216-00030_0002 - Letter from NHS Tayside to [R0216] - regarding destruction of medical records - 24_11_2023",
+    "path": "documents/evidence-library/R0216-00030_0002 - Letter from NHS Tayside to _R0216_ - regarding destruction of medical records - 24_11_2023.pdf",
+    "sha256": "27d369ddad7fd0fdb4a1d87e559cf402757723db41e49c9b7cad7d0ca9034ab1",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0216-000300002-letter-nhs-tayside-r0216-regarding-destruction-medical-records-24112023"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0216-00031%20-%20Rule%208%20Statement%20of%20Alan%20Ogilvie%20-%2023_10_2026.pdf": {
+    "bytes": 1637368,
+    "first_seen": "2026-12-04T18:53:22+00:00",
+    "last_modified": "Fri, 04 Dec 2026 13:09:04 GMT",
+    "link_text": "R0216-00031 - Rule 8 Statement of Alan Ogilvie - 23_10_2026",
+    "path": "documents/evidence-library/R0216-00031 - Rule 8 Statement of Alan Ogilvie - 23_10_2026.pdf",
+    "sha256": "bedad6ed4624540591c4e4d44f8b2107aa73496e73a8ec26a3febc7e06cb85b8",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0216-00031-witness-statement-alan-ogilvie-23102026"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0216-00037_0002%20to%200004%20-%20Letter%20from%20Margaret%20Dunning%20%28NHS%20Tayside%29%20to%20R0216%20-%20regarding%20data%20breach%20-%2027_01_2025.pdf": {
+    "bytes": 502548,
+    "first_seen": "2026-12-04T18:53:23+00:00",
+    "last_modified": "Fri, 04 Dec 2026 16:59:55 GMT",
+    "link_text": "R0216-00037_0002 to 0004 - Letter from Margaret Dunning (NHS Tayside) to R0216 - regarding data breach - 27_01_2025",
+    "path": "documents/evidence-library/R0216-00037_0002 to 0004 - Letter from Margaret Dunning (NHS Tayside) to R0216 - regarding data breach - 27_01_2025.pdf",
+    "sha256": "ea000a150a51ae56704606d9f6158e097657e75f121496f3c1f7796379b6f428",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0216-00037-letter-margaret-dunning-nhs-tayside-r0216-regarding-data-breach-27012025"
   },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0255-00001%20-%20Witness%20Statement%20of%20Alison%20Dunnin%20-%2005.10.2026.pdf": {
     "bytes": 2682546,
