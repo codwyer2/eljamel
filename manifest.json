@@ -1772,6 +1772,15 @@
     "sha256": "425f281f7ee3ca4a8b36e842457026d0abcfabbc84607c3275092c38d2a4abd9",
     "source_page": "https://www.eljamelinquiry.scot/hearings/section-2-evidential-hearings-03122026"
   },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/ELJT-00024%20-%20Eljamel%20Inquiry%20-%20Transcript%20of%20Section%202%20Hearing%20Day%204%20%2004-12-2026.pdf": {
+    "bytes": 1503724,
+    "first_seen": "2026-12-08T18:53:23+00:00",
+    "last_modified": "Tue, 08 Dec 2026 15:56:00 GMT",
+    "link_text": "ELJT-00024 - Eljamel Inquiry - Transcript of Section 2 Hearing Day 4 - 04-12-2026 |",
+    "path": "transcripts/ELJT-00024 - Eljamel Inquiry - Transcript of Section 2 Hearing Day 4 04-12-2026.pdf",
+    "sha256": "da8e630ad1ee6cc9b12a8bc1d07a508b1f14f5f5647fd0624bd87a0824844c29",
+    "source_page": "https://www.eljamelinquiry.scot/hearings/section-2-evidential-hearings-04122026"
+  },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-000085_0046%20-%20Patient%20handwritten%20hospital%20neurosurgical%20notes%20-%20%2003_09_1999%20-%2004_09_1999.pdf": {
     "bytes": 285980,
     "first_seen": "2026-12-04T16:01:44+00:00",
@@ -1826,6 +1835,78 @@
     "sha256": "58754a88c3b98dd5e52bd8bd84b03a2b0742a0ad0431e01b23fcd6ab51a36311",
     "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-002580001-and-nhst-002580002-mr-patient-surgery-records-26081999"
   },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00336_0005%20-%20NHS%20Tayside%20%E2%80%93%20%5BR0413%5D%20Complaint%20file%20-%2007_05_2015.pdf": {
+    "bytes": 969420,
+    "first_seen": "2026-12-08T18:53:24+00:00",
+    "last_modified": "Tue, 08 Dec 2026 16:43:06 GMT",
+    "link_text": "NHST-00336_0005 - NHS Tayside – [R0413] Complaint file - 07_05_2015",
+    "path": "documents/evidence-library/NHST-00336_0005 - NHS Tayside - _R0413_ Complaint file - 07_05_2015.pdf",
+    "sha256": "08522e4f5683eaa44d8fc766fce5a8b7dfae5b15c7e76eaee1d5e4e68b029d08",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-003360005-nhs-tayside-r0413-complaint-file-07052015"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00336_0007%20-%20NHS%20Tayside%20%E2%80%93%20%5BR0413%5D%20Complaint%20file%20-%20undated.pdf": {
+    "bytes": 942338,
+    "first_seen": "2026-12-08T18:53:25+00:00",
+    "last_modified": "Tue, 08 Dec 2026 16:44:20 GMT",
+    "link_text": "NHST-00336_0007 - NHS Tayside – [R0413] Complaint file - undated",
+    "path": "documents/evidence-library/NHST-00336_0007 - NHS Tayside - _R0413_ Complaint file - undated.pdf",
+    "sha256": "48c8f51a4e129040cb749fcdc974c36f3319885761a49db1f5dacf9c7c26a4b8",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-003360007-nhs-tayside-r0413-complaint-file-09032015"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00336_0013%20-%20NHS%20Tayside%20%E2%80%93%20%5BR0413%5D%20Complaint%20file%20-%2003_04_2015.pdf": {
+    "bytes": 922286,
+    "first_seen": "2026-12-08T18:53:25+00:00",
+    "last_modified": "Tue, 08 Dec 2026 16:45:20 GMT",
+    "link_text": "NHST-00336_0013 - NHS Tayside – [R0413] Complaint file - 03_04_2015",
+    "path": "documents/evidence-library/NHST-00336_0013 - NHS Tayside - _R0413_ Complaint file - 03_04_2015.pdf",
+    "sha256": "b658def4b6d49e36b7ea4e45e9be10577f0e8648c60738e1e4e28e9379d3957c",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-003360013-nhs-tayside-r0413-complaint-file-03042015"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00336_0014%20-%20NHS%20Tayside%20%E2%80%93%20%5BR0413%5D%20Complaint%20file%20-%2009032015.pdf": {
+    "bytes": 703452,
+    "first_seen": "2026-12-08T18:53:26+00:00",
+    "last_modified": "Tue, 08 Dec 2026 16:49:01 GMT",
+    "link_text": "NHST-00336_0014 - NHS Tayside – [R0413] Complaint file - 09032015",
+    "path": "documents/evidence-library/NHST-00336_0014 - NHS Tayside - _R0413_ Complaint file - 09032015.pdf",
+    "sha256": "9992a864aac6ea2737574052850a2279ab85de4adadf18ce71408c99ba6eb9ed",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-003360014-nhs-tayside-r0413-complaint-file-09032015"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00336_0017%20-%20NHS%20Tayside%20%E2%80%93%20%5BR0413%5D%20Complaint%20file%20-%2009032015.pdf": {
+    "bytes": 579015,
+    "first_seen": "2026-12-08T18:53:26+00:00",
+    "last_modified": "Tue, 08 Dec 2026 16:50:21 GMT",
+    "link_text": "NHST-00336_0017 - NHS Tayside – [R0413] Complaint file - 09032015",
+    "path": "documents/evidence-library/NHST-00336_0017 - NHS Tayside - _R0413_ Complaint file - 09032015.pdf",
+    "sha256": "83e45490ca35763026cf1f379d8e475efa9651e008748953e7a4df169efd2130",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-003360017-nhs-tayside-r0413-complaint-file-09032015"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00336_0018%20-%20NHS%20Tayside%20%E2%80%93%20%5BR0413%5D%20Complaint%20file%20-%2009_03_2015.pdf": {
+    "bytes": 690203,
+    "first_seen": "2026-12-08T18:53:27+00:00",
+    "last_modified": "Tue, 08 Dec 2026 16:51:35 GMT",
+    "link_text": "NHST-00336_0018 - NHS Tayside – [R0413] Complaint file - 09_03_2015",
+    "path": "documents/evidence-library/NHST-00336_0018 - NHS Tayside - _R0413_ Complaint file - 09_03_2015.pdf",
+    "sha256": "599d49b8a4715d46ab6df11efcff0551b371257c84fb572dda66e239a04065a9",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-003360018-nhs-tayside-r0413-complaint-file-09032015"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00336_0019%20-%20NHS%20Tayside%20%E2%80%93%20%5BR0413%5D%20Complaint%20file%20-%2009_03_2015_0.pdf": {
+    "bytes": 745717,
+    "first_seen": "2026-12-08T18:53:28+00:00",
+    "last_modified": "Tue, 08 Dec 2026 16:54:04 GMT",
+    "link_text": "NHST-00336_0019 - NHS Tayside – [R0413] Complaint file - 09_03_2015",
+    "path": "documents/evidence-library/NHST-00336_0019 - NHS Tayside - _R0413_ Complaint file - 09_03_2015_0.pdf",
+    "sha256": "92d20898a770cdbf3dd8055d116d50d46374a246294cd3357e7487df4cbc3780",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-003360019-nhs-tayside-r0413-complaint-file-09032015"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00336_0020%20-%20NHS%20Tayside%20%E2%80%93%20%5BR0413%5D%20Complaint%20file%20-%2009_03_2015.pdf": {
+    "bytes": 492034,
+    "first_seen": "2026-12-08T18:53:29+00:00",
+    "last_modified": "Tue, 08 Dec 2026 16:55:58 GMT",
+    "link_text": "NHST-00336_0020 - NHS Tayside – [R0413] Complaint file - 09_03_2015",
+    "path": "documents/evidence-library/NHST-00336_0020 - NHS Tayside - _R0413_ Complaint file - 09_03_2015.pdf",
+    "sha256": "f9a5a2b067c91379a179e37b82b060d1d4a2a1947c1ab3ad245340e83eaee2f5",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-003360020-nhs-tayside-r0413-complaint-file-09032015"
+  },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00445_0370-%20NHST%20-%20%20Letter%20from%20Mr%20Eljamel%20to%20Dr%20Macrae%2C%20Consultant%20Anaesthetist%20-%20regarding%20patient%20%5BR0478%5D%20visit%20-%2023_11_1999.pdf": {
     "bytes": 85135,
     "first_seen": "2026-12-04T16:01:47+00:00",
@@ -1834,6 +1915,15 @@
     "path": "documents/evidence-library/NHST-00445_0370- NHST - Letter from Mr Eljamel to Dr Macrae, Consultant Anaesthetist - regarding patient _R0478_ visit - 23_11_1999.pdf",
     "sha256": "6e555ce8825eb99d830d0052226af4d097702d10085449b867c488ac5a620002",
     "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-004450370-letter-mr-eljamel-consultant-neurosurgeon-nhs-tayside-dr-macrae-consultant"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00759_0054%20-%20%20Letter%20from%20Mr%20Mowle%20%28Neurosurgeon%29%20to%20Mr%20Vile%20-%2015_08_2017.pdf": {
+    "bytes": 260274,
+    "first_seen": "2026-12-08T18:53:29+00:00",
+    "last_modified": "Tue, 08 Dec 2026 15:15:16 GMT",
+    "link_text": "NHST-00759_0054 -  Letter from Mr Mowle (Neurosurgeon) to Mr Vile - 15_08_2017",
+    "path": "documents/evidence-library/NHST-00759_0054 - Letter from Mr Mowle (Neurosurgeon) to Mr Vile - 15_08_2017.pdf",
+    "sha256": "8f1ebf1864bbe355b1bc170e157fabeb9d8c62eba36e1ee745b6505f5d9b072f",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-007590054-letter-mr-mowle-neurosurgeon-nhs-tayside-mr-vile-r0413-15082017"
   },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-02363%20-%20NHST%20-%20Patient%20Surgery%20Record%20-%20syringo-pleural%20shunt%20insertion%20-%2002_08_1996.pdf": {
     "bytes": 172171,
@@ -2095,6 +2185,96 @@
     "path": "documents/evidence-library/R0255-00058_0218 - Letter from A Alijani, Neurosurgery to Patient GP - Patient reviewed in clinic and doing well. To be seen in six months' time - 17_02_1997_.pdf",
     "sha256": "394a49904b31c133905736ce975937f601e3155ca9db356fc78af501e3397551",
     "source_page": "https://www.eljamelinquiry.scot/evidence/r0255-000580218-letter-alijani-neurosurgery-nhs-tayside-dr-d-vincent-gp-downfield-surgery"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0413-00029%20-%20Letter%20from%20Mr%20Iqbal%20%28NHS%20Tayside%29%20to%20Dr%20Farquhar%20%28Kirriemuir%20Health%20Centre%29%20-%20regarding%20David%20Vile%20waitlist%20for%20surgery%20-%2020_09_2007.pdf": {
+    "bytes": 1206255,
+    "first_seen": "2026-12-08T18:53:30+00:00",
+    "last_modified": "Tue, 08 Dec 2026 12:31:09 GMT",
+    "link_text": "R0413-00029 - Letter from Mr Iqbal (NHS Tayside) to Dr Farquhar (Kirriemuir Health Centre) - regarding David Vile waitlist for surgery - 20_09_2007",
+    "path": "documents/evidence-library/R0413-00029 - Letter from Mr Iqbal (NHS Tayside) to Dr Farquhar (Kirriemuir Health Centre) - regarding David Vile waitlist for surgery - 20_09_2007.pdf",
+    "sha256": "819d53eeac0dff6489ae79ad90c1dcfdd1476623f0de7189509c72971c8f1059",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0413-00029-letter-mr-iqbal-neurosurgery-nhs-tayside-dr-farquhar-gp-kirriemuir-health"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0413-00031%20-%20Letter%20from%20Mr%20Eljamel%20%28NHS%20Tayside%29%20to%20Dr%20Hartmann%20%28NHS%20Tayside%29%20-%20requesting%20review%20of%20David%20Vile%20-%2007_02_2008.pdf": {
+    "bytes": 1302784,
+    "first_seen": "2026-12-08T18:53:31+00:00",
+    "last_modified": "Tue, 08 Dec 2026 12:34:05 GMT",
+    "link_text": "R0413-00031 - Letter from Mr Eljamel (NHS Tayside) to Dr Hartmann (NHS Tayside) - requesting review of David Vile - 07_02_2008",
+    "path": "documents/evidence-library/R0413-00031 - Letter from Mr Eljamel (NHS Tayside) to Dr Hartmann (NHS Tayside) - requesting review of David Vile - 07_02_2008.pdf",
+    "sha256": "dfcac43cb33779580a870e4a3b47754659d0a07c209ef19d6df34cc20ea82511",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0413-00031-letter-mr-eljamel-consultant-neurosurgeon-nhs-tayside-dr-hartmann-consultant"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0413-00033%20-%20Letter%20from%20Mr%20Eljamel%2C%20Mr%20Otoni%20%28NHS%20Tayside%29%20to%20Dr%20Farquhar%20%28Kirriemuir%20Health%20Centre%29%20-%20regarding%20the%20need%20for%20Mr%20Vile%20to%20undergo%20a%20repeat%20MRI%20scan%20-%2025_03_2009.pdf": {
+    "bytes": 1372550,
+    "first_seen": "2026-12-08T18:53:31+00:00",
+    "last_modified": "Tue, 08 Dec 2026 12:59:31 GMT",
+    "link_text": "R0413-00033 - Letter from Mr Eljamel, Mr Otoni (NHS Tayside) to Dr Farquhar (Kirriemuir Health Centre) - regarding the need for Mr Vile to undergo a repeat MRI scan - 25_03_2009",
+    "path": "documents/evidence-library/R0413-00033 - Letter from Mr Eljamel, Mr Otoni (NHS Tayside) to Dr Farquhar (Kirriemuir Health Centre) - regarding the need for Mr Vile to undergo a repeat MRI scan - 25_03_2009.pdf",
+    "sha256": "4004306f1f879ebd10b2c6b4fbc7d14c04bfe461087cf6a7d028607266802ff2",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0413-00033-letter-mr-eljamel-neurosurgeon-consultant-nhs-tayside-mr-otoni-neurosurgery"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0413-00034%20-%20Letter%20from%20Mr%20Eljamel%20%28NHS%20Tayside%29%20to%20David%20Vile%20%28Patient%29%20-%20discussing%20outcome%20of%20MRI%20scan%20and%20recommendation%20for%20further%20surgery%20-%2019_05_2009.pdf": {
+    "bytes": 1443770,
+    "first_seen": "2026-12-08T18:53:32+00:00",
+    "last_modified": "Tue, 08 Dec 2026 15:03:43 GMT",
+    "link_text": "R0413-00034 - Letter from Mr Eljamel (NHS Tayside) to David Vile (Patient) - discussing outcome of MRI scan and recommendation for further surgery - 19_05_2009",
+    "path": "documents/evidence-library/R0413-00034 - Letter from Mr Eljamel (NHS Tayside) to David Vile (Patient) - discussing outcome of MRI scan and recommendation for further surgery - 19_05_2009.pdf",
+    "sha256": "4af8cdf564e8672f68a6e632342cb680b8ba39d09799a4d40f6af7a7af6c78e0",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0413-00034-letter-mr-eljamel-consultant-neurosurgeon-nhs-tayside-david-vile-r0413"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0413-00036%20-%20Letter%20from%20Mr%20Phang%20%28NHS%20Tayside%29%20to%20Dr%20Farquhar%20%28Kirriemuir%20Health%20Centre%29%20-%20regarding%20Mr%20Vile%27s%20outpatient%20review%20stating%20no%20further%20examination%20required%20in%20Neurosurgical%20Clinic%20as%20no%20sign%20of%20ner.pdf": {
+    "bytes": 1436322,
+    "first_seen": "2026-12-08T18:53:33+00:00",
+    "last_modified": "Tue, 08 Dec 2026 14:26:45 GMT",
+    "link_text": "R0413-00036 - Letter from Mr Phang (NHS Tayside) to Dr Farquhar (Kirriemuir Health Centre) - regarding Mr Vile's outpatient review stating no further examination required in Neurosurgical Clinic as no sign of ner",
+    "path": "documents/evidence-library/R0413-00036 - Letter from Mr Phang (NHS Tayside) to Dr Farquhar (Kirriemuir Health Centre) - regarding Mr Vile's outpatient review stating no further examination required in Neurosurgical Clinic as no sign of ner.pdf",
+    "sha256": "eb9dee0d5b13b3e4dd3cdb0d3a7e6fcbc0eb4c054eacfdb3665c8b860dccc488",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0413-00036-letter-mr-phang-nhs-tayside-dr-farquhar-gp-kirriemuir-health-centre-regarding"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0413-00037%20-%20Letter%20from%20Mr%20Kemp%20%28NHS%20Tayside%29%20to%20Dr%20Farquhar%20%28Kirriemuir%20Health%20Centre%29%20-%20discussing%20outcome%20of%20referral%20of%20Mr%20Vile%20noted%20reduced%20flexion%20and%20the%20request%20for%20MRI%20scan%20-%2001_11_2010.pdf": {
+    "bytes": 1553983,
+    "first_seen": "2026-12-08T18:53:34+00:00",
+    "last_modified": "Tue, 08 Dec 2026 14:37:01 GMT",
+    "link_text": "R0413-00037 - Letter from Mr Kemp (NHS Tayside) to Dr Farquhar (Kirriemuir Health Centre) - discussing outcome of referral of Mr Vile noted reduced flexion and the request for MRI scan - 01_11_2010",
+    "path": "documents/evidence-library/R0413-00037 - Letter from Mr Kemp (NHS Tayside) to Dr Farquhar (Kirriemuir Health Centre) - discussing outcome of referral of Mr Vile noted reduced flexion and the request for MRI scan - 01_11_2010.pdf",
+    "sha256": "0ee498be8c973437381c44d3aeb190ea4da663fb2661d196ea8b1c39ac53910d",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0413-00037-letter-mr-kemp-nhs-tayside-dr-farquhar-gp-kirriemuir-health-centre-discussing"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0413-00038%20-%20Letter%20from%20Mr%20Eljamel%20%28NHS%20Tayside%29%20to%20Mr%20Vile%20%28Patient%29%20-%20regarding%20outcome%20of%20further%20MRI%20showing%20disc%20degeneration%20%26%20advising%20against%20further%20surgery%20-%2013_01_2011_0.pdf": {
+    "bytes": 1204629,
+    "first_seen": "2026-12-08T18:53:34+00:00",
+    "last_modified": "Tue, 08 Dec 2026 14:40:31 GMT",
+    "link_text": "R0413-00038 - Letter from Mr Eljamel (NHS Tayside) to Mr Vile (Patient) - regarding outcome of further MRI showing disc degeneration & advising against further surgery - 13_01_2011",
+    "path": "documents/evidence-library/R0413-00038 - Letter from Mr Eljamel (NHS Tayside) to Mr Vile (Patient) - regarding outcome of further MRI showing disc degeneration & advising against further surgery - 13_01_2011_0.pdf",
+    "sha256": "93825b57ea72628b5692cb2c303b9d6d5b37f89e51798c4e4c3068057eafa337",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0413-00038-letter-mr-eljamel-nhs-tayside-mr-vile-r0413-regarding-outcome-further-mri"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0413-00039%20-%20Letter%20from%20Mr%20Liaquat%20%28NHS%20Tayside%29%20to%20Dr%20Farquhar%20%28Kirriemuir%20Health%20Centre%29%20-%20regarding%20arrangement%20of%20further%20MRI%20scan%20for%20Mr%20Vile%20-%2024_05_2007.pdf": {
+    "bytes": 1378966,
+    "first_seen": "2026-12-08T18:53:35+00:00",
+    "last_modified": "Tue, 08 Dec 2026 12:28:08 GMT",
+    "link_text": "R0413-00039 - Letter from Mr Liaquat (NHS Tayside) to Dr Farquhar (Kirriemuir Health Centre) - regarding arrangement of further MRI scan for Mr Vile - 24_05_2007",
+    "path": "documents/evidence-library/R0413-00039 - Letter from Mr Liaquat (NHS Tayside) to Dr Farquhar (Kirriemuir Health Centre) - regarding arrangement of further MRI scan for Mr Vile - 24_05_2007.pdf",
+    "sha256": "383413e2647f9d8346cd8edc7a1880d1e44fc0b55059763d5a56421eede78070",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0413-00039-letter-mr-liaquat-neurosurgery-nhs-tayside-dr-farquhar-gp-kirriemuir-health"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0413-00047%20-%20Letter%20from%20Denise%20Marshall%20%28NHS%20Tayside%29%20to%20Mr%20Vile%20%28Patient%29%20-%20regarding%20acknowledgement%20of%20complaint%20-%2011_03_2015.pdf": {
+    "bytes": 1138592,
+    "first_seen": "2026-12-08T18:53:36+00:00",
+    "last_modified": "Tue, 08 Dec 2026 14:59:10 GMT",
+    "link_text": "R0413-00047 - Letter from Denise Marshall (NHS Tayside) to Mr Vile (Patient) - regarding acknowledgement of complaint - 11_03_2015",
+    "path": "documents/evidence-library/R0413-00047 - Letter from Denise Marshall (NHS Tayside) to Mr Vile (Patient) - regarding acknowledgement of complaint - 11_03_2015.pdf",
+    "sha256": "1b542adb25492d609a21037ea72886915cb6b7e3e7a3208716f3c9d71d821ac8",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0413-00047-letter-denise-marshall-nhs-tayside-mr-vile-r0413-regarding-acknowledgement"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0413-00054%20-%20Patient%20NHS%20Tayside%20Spreadsheet%20-%20regarding%20issues%20experienced%20-%2015_02_2024.pdf": {
+    "bytes": 482169,
+    "first_seen": "2026-12-08T18:53:36+00:00",
+    "last_modified": "Tue, 08 Dec 2026 15:23:43 GMT",
+    "link_text": "R0413-00054 - Patient NHS Tayside Spreadsheet - regarding issues experienced - 15_02_2024",
+    "path": "documents/evidence-library/R0413-00054 - Patient NHS Tayside Spreadsheet - regarding issues experienced - 15_02_2024.pdf",
+    "sha256": "49de30970153b11f3fa7cd8cef4e34054625e9bc459e6468a503da3ef625dbc5",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0413-00054-nhs-tayside-spreadsheet-entry-relating-data-breach-15022024"
   },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0478-00002_00029%20-%20Extract%20of%20GP%20Records%20-%20Clinical%20Notes%20-%2027_05_99%20to%2030_09_99.pdf": {
     "bytes": 2421677,
