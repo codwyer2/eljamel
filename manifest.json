@@ -1835,6 +1835,51 @@
     "sha256": "58754a88c3b98dd5e52bd8bd84b03a2b0742a0ad0431e01b23fcd6ab51a36311",
     "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-002580001-and-nhst-002580002-mr-patient-surgery-records-26081999"
   },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00332_0020_0001%20-%20William%20Murray%20%5BR0016%5D%20Combined%20Complaint%20File.pdf": {
+    "bytes": 501087,
+    "first_seen": "2026-12-09T18:53:43+00:00",
+    "last_modified": "Wed, 09 Dec 2026 17:03:37 GMT",
+    "link_text": "NHST-00332_0020_0001 - William Murray [R0016] Combined Complaint File",
+    "path": "documents/evidence-library/NHST-00332_0020_0001 - William Murray _R0016_ Combined Complaint File.pdf",
+    "sha256": "f64ddb88db190263fe96c38c55cf4ede3549d304af5dc88246d2d18d0f33a52c",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-0033200200001-william-murray-r0016-combined-complaint-file"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00332_0020_0003%20-%20William%20Murray%20%5BR0016%5D%20Combined%20Complaint%20File.pdf": {
+    "bytes": 882746,
+    "first_seen": "2026-12-09T18:53:44+00:00",
+    "last_modified": "Wed, 09 Dec 2026 17:04:29 GMT",
+    "link_text": "NHST-00332_0020_0003 - William Murray [R0016] Combined Complaint File",
+    "path": "documents/evidence-library/NHST-00332_0020_0003 - William Murray _R0016_ Combined Complaint File.pdf",
+    "sha256": "fb410666bf093ba227077f693f7554e8a5ae9db1875f3f50c2e4764f2fedf452",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-0033200200003-william-murray-r0016-combined-complaint-file"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00332_0020_0017%20-%20William%20Murray%20%5BR0016%5D%20Combined%20Complaint%20File.pdf": {
+    "bytes": 868175,
+    "first_seen": "2026-12-09T18:53:45+00:00",
+    "last_modified": "Wed, 09 Dec 2026 17:05:14 GMT",
+    "link_text": "NHST-00332_0020_0017 - William Murray [R0016] Combined Complaint File",
+    "path": "documents/evidence-library/NHST-00332_0020_0017 - William Murray _R0016_ Combined Complaint File.pdf",
+    "sha256": "e9fa1793b1039874dc3cd518a4c0575ff4d6fd6d4b06f03be27afc0a07528e81",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-0033200200017-william-murray-r0016-combined-complaint-file"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00332_0020_0020%20-%20William%20Murray%20%5BR0016%5D%20Combined%20Complaint%20File_0.pdf": {
+    "bytes": 803749,
+    "first_seen": "2026-12-09T18:53:45+00:00",
+    "last_modified": "Wed, 09 Dec 2026 17:07:01 GMT",
+    "link_text": "NHST-00332_0020_0020 - William Murray [R0016] Combined Complaint File",
+    "path": "documents/evidence-library/NHST-00332_0020_0020 - William Murray _R0016_ Combined Complaint File_0.pdf",
+    "sha256": "85f955d22bd098020addfae9e95a718719fd53dcb8edaffb79b6eb6a96458d7a",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-0033200200020-william-murray-r0016-combined-complaint-file"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00332_0020_0024%20-%20William%20Murray%20%5BR0016%5D%20Combined%20Complaint%20File_0.pdf": {
+    "bytes": 512455,
+    "first_seen": "2026-12-09T18:53:46+00:00",
+    "last_modified": "Wed, 09 Dec 2026 17:06:07 GMT",
+    "link_text": "NHST-00332_0020_0024 - William Murray [R0016] Combined Complaint File",
+    "path": "documents/evidence-library/NHST-00332_0020_0024 - William Murray _R0016_ Combined Complaint File_0.pdf",
+    "sha256": "c891bb0b6d55c24d4ca31c3c1663ca19e94f8b7d26a3a8ec3922d6dcf95a7c62",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-0033200200024-william-murray-r0016-combined-complaint-file"
+  },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00336_0005%20-%20NHS%20Tayside%20%E2%80%93%20%5BR0413%5D%20Complaint%20file%20-%2007_05_2015.pdf": {
     "bytes": 969420,
     "first_seen": "2026-12-08T18:53:24+00:00",
@@ -1925,6 +1970,42 @@
     "sha256": "8f1ebf1864bbe355b1bc170e157fabeb9d8c62eba36e1ee745b6505f5d9b072f",
     "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-007590054-letter-mr-mowle-neurosurgeon-nhs-tayside-mr-vile-r0413-15082017"
   },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00950_0015-%20Letter%20from%20Mr%20Eljamel%20to%20patient-%20have%20reviewed%20MRI%20scan%20and%20no%20further%20surgeries%20required%20to%20his%20neck%20at%20this%20time%20-%2021_07_2009.pdf": {
+    "bytes": 123885,
+    "first_seen": "2026-12-09T18:53:47+00:00",
+    "last_modified": "Wed, 09 Dec 2026 16:45:04 GMT",
+    "link_text": "NHST-00950_0015- Letter from Mr Eljamel to patient- have reviewed MRI scan and no further surgeries required to his neck at this time - 21_07_2009",
+    "path": "documents/evidence-library/NHST-00950_0015- Letter from Mr Eljamel to patient- have reviewed MRI scan and no further surgeries required to his neck at this time - 21_07_2009.pdf",
+    "sha256": "84b6a845a7ab8c6233d1068eeb64634f0159293fe2f4e9bdb47bdf19c9e21125",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-009500015-letter-mr-eljamel-consultant-neurosurgeon-nhs-tayside-mr-murray-reviewed"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00950_0067-%20Letter%20from%20Mr%20Eljamel%20to%20patient%20GP%20%E2%80%93%20patient%20reviewed%20in%20clinic%20with%20persisting%20symptoms%20and%20awaiting%20test%20results%20from%20Dr%20Garton%20-%2030_10_2008.pdf": {
+    "bytes": 92769,
+    "first_seen": "2026-12-09T18:53:47+00:00",
+    "last_modified": "Wed, 09 Dec 2026 16:24:09 GMT",
+    "link_text": "NHST-00950_0067- Letter from Mr Eljamel to patient GP – patient reviewed in clinic with persisting symptoms and awaiting test results from Dr Garton - 30_10_2008",
+    "path": "documents/evidence-library/NHST-00950_0067- Letter from Mr Eljamel to patient GP - patient reviewed in clinic with persisting symptoms and awaiting test results from Dr Garton - 30_10_2008.pdf",
+    "sha256": "218da99aac64fdd8ea2b852d263fadf3a6741e2cbb0cb8eb710f26940d180d52",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-009500067-letter-mr-eljamel-consultant-neurosurgeon-nhs-tayside-dr-j-dickson-gp-st"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00950_0088-0089%20-%20Patient%20consent%20form%20%E2%80%93%20anterior%20cervical%20disectomy%20and%20fusion%20-%2018_06_2008_0.pdf": {
+    "bytes": 317776,
+    "first_seen": "2026-12-09T18:53:48+00:00",
+    "last_modified": "Wed, 09 Dec 2026 16:16:13 GMT",
+    "link_text": "NHST-00950_0088-0089 - Patient consent form – anterior cervical disectomy and fusion - 18_06_2008",
+    "path": "documents/evidence-library/NHST-00950_0088-0089 - Patient consent form - anterior cervical disectomy and fusion - 18_06_2008_0.pdf",
+    "sha256": "3c8000929306bee7c2a9ff3067fe379006e87da476e231d1fbbe05bf3d84bd69",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhs-009500088-0089-patient-consent-form-anterior-cervical-discectomy-and-fusion-18062008"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00950_0249-%20Intraoperative%20summary%20sheet%20%E2%80%93%20C4_5%20anterior%20cervical%20disectomy%20and%20fusion%20and%20solis%20cage%20%E2%80%93%20undated_0.pdf": {
+    "bytes": 84139,
+    "first_seen": "2026-12-09T18:53:49+00:00",
+    "last_modified": "Wed, 09 Dec 2026 16:18:21 GMT",
+    "link_text": "NHST-00950_0249- Intraoperative summary sheet – C4_5 anterior cervical disectomy and fusion and solis cage – undated",
+    "path": "documents/evidence-library/NHST-00950_0249- Intraoperative summary sheet - C4_5 anterior cervical disectomy and fusion and solis cage - undated_0.pdf",
+    "sha256": "5df125d2af39e664d41c9609ac23ea7fee9a309101fb47735c006652b780e39c",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhs-0095000249-intraoperative-summary-sheet-c45-anterior-cervical-disectomy-and-fusion-and"
+  },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-02363%20-%20NHST%20-%20Patient%20Surgery%20Record%20-%20syringo-pleural%20shunt%20insertion%20-%2002_08_1996.pdf": {
     "bytes": 172171,
     "first_seen": "2026-12-02T04:33:23+00:00",
@@ -1960,6 +2041,177 @@
     "path": "documents/evidence-library/NHST-05303_1177 - Letter from Patient to Mr Eljamel- confirming would like to proceed with back surgery - 31_10_1997.pdf",
     "sha256": "1400378077a0f3cbe4581cde96ca456bca4736aacc066d8886ac326ba1fb1d12",
     "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-053031177-letter-patient-r0530-mr-eljamel-consultant-neurosurgeon-nhs-tayside"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0016-00002_0041%20-%20Letter%20from%20Mr%20Eljamel%20to%20Patient%20GP-%20patient%20reviewed%20in%20clinic%20and%20discharging%20from%20neurosurgery%20perspective%20%E2%80%93%2016_10_2009%C2%A0.pdf": {
+    "bytes": 110497,
+    "first_seen": "2026-12-09T18:53:49+00:00",
+    "last_modified": "Wed, 09 Dec 2026 16:48:32 GMT",
+    "link_text": "R0016-00002_0041 - Letter from Mr Eljamel to Patient GP- patient reviewed in clinic and discharging from neurosurgery perspective – 16_10_2009",
+    "path": "documents/evidence-library/R0016-00002_0041 - Letter from Mr Eljamel to Patient GP- patient reviewed in clinic and discharging from neurosurgery perspective - 16_10_2009_.pdf",
+    "sha256": "fa8f0ac561173a4927f28f079d29de66c99a7975042d2297c6d348e9d0444541",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0016-000020041-letter-mr-eljamel-consultant-neurosurgeon-nhs-tayside-dr-s-wylie-gp-st"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0016-00002_0147%20-%20Letter%20from%20Mr%20Eljamel%20to%20Patient%20GP%20-%20Patient%20seen%20in%20clinic%20and%20pain%20is%20worsening%2C%20further%20surgery%20suggested%20-%2002_04_2008.pdf": {
+    "bytes": 124036,
+    "first_seen": "2026-12-09T18:53:50+00:00",
+    "last_modified": "Wed, 09 Dec 2026 16:13:35 GMT",
+    "link_text": "R0016-00002_0147 - Letter from Mr Eljamel to Patient GP - Patient seen in clinic and pain is worsening, further surgery suggested - 02_04_2008",
+    "path": "documents/evidence-library/R0016-00002_0147 - Letter from Mr Eljamel to Patient GP - Patient seen in clinic and pain is worsening, further surgery suggested - 02_04_2008.pdf",
+    "sha256": "5f77860f112c6f3dba6b2c72073f39b80f5d865d5499305be61abbf730587dc3",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0016-000020147-letter-mr-eljamel-consultant-neurosurgeon-nhs-tayside-dr-sue-wiley-gp-st"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0016-00003%20-%20Applicant%20Statement%20of%20William%20Murray%20-%2007_07_2026.pdf": {
+    "bytes": 2388523,
+    "first_seen": "2026-12-09T18:53:51+00:00",
+    "last_modified": "Wed, 09 Dec 2026 16:10:32 GMT",
+    "link_text": "R0016-00003 - Applicant Statement of William Murray - 07_07_2026",
+    "path": "documents/evidence-library/R0016-00003 - Applicant Statement of William Murray - 07_07_2026.pdf",
+    "sha256": "27ed5fc2a3ed833acb39e229609c9f09ac8235e0dad6f5bc6fab2edd386fc008",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0016-00003-applicant-statement-william-murray-07072026"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0016-00007_00005%20-%20List%20of%20Questions%20by%20Mr%20Murray%20%28Patient%29%20for%20Mr%20Eljamel%20%28NHS%20Tayside%29%20-%20regarding%20consequences%20of%20operations%20and%20lack%20of%20information%20-%20Undated.pdf": {
+    "bytes": 1176389,
+    "first_seen": "2026-12-09T18:53:52+00:00",
+    "last_modified": "Wed, 09 Dec 2026 16:58:18 GMT",
+    "link_text": "R0016-00007_00005 - List of Questions by Mr Murray (Patient) for Mr Eljamel (NHS Tayside) - regarding consequences of operations and lack of information - Undated",
+    "path": "documents/evidence-library/R0016-00007_00005 - List of Questions by Mr Murray (Patient) for Mr Eljamel (NHS Tayside) - regarding consequences of operations and lack of information - Undated.pdf",
+    "sha256": "219e17ee4400ee8c7bdaa9ac2c8353423793de3b1538c2bf83473acf9630340c",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0016-0001700005-r0016-0001700001-list-questions-mr-murray-patient-mr-eljamel-nhs-tayside"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0016-00008_0001%20-%20Operation%20Notes%20from%20Dr%20De%20Praetere%20%28Belgian%20Neurosurgeon%29%20-%20confirming%20patient%20history%20and%20operation%20details%20and%20scans%20of%20spine%20-%2027_10_2008.pdf": {
+    "bytes": 553514,
+    "first_seen": "2026-12-09T18:53:52+00:00",
+    "last_modified": "Wed, 09 Dec 2026 17:12:07 GMT",
+    "link_text": "R0016-00008_0001 - Operation Notes from Dr De Praetere (Belgian Neurosurgeon) - confirming patient history and operation details and scans of spine - 27_10_2008",
+    "path": "documents/evidence-library/R0016-00008_0001 - Operation Notes from Dr De Praetere (Belgian Neurosurgeon) - confirming patient history and operation details and scans of spine - 27_10_2008.pdf",
+    "sha256": "5ec78aed17aa590a7981646d89e113d7b0f691f0d3fe08d7b8013ef3397bc613",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0016-000080001-operation-notes-dr-de-praetere-belgian-neurosurgeon-confirming-patient"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0016-00008_0004%20-%20Operation%20Notes%20from%20Dr%20De%20Praetere%20%28Belgian%20Neurosurgeon%29%20-%20confirming%20patient%20history%20and%20operation%20details%20and%20scans%20of%20spine%20-%2007_11_2008.pdf": {
+    "bytes": 391901,
+    "first_seen": "2026-12-09T18:53:53+00:00",
+    "last_modified": "Wed, 09 Dec 2026 17:13:14 GMT",
+    "link_text": "R0016-00008_0004 - Operation Notes from Dr De Praetere (Belgian Neurosurgeon) - confirming patient history and operation details and scans of spine - 07_11_2008",
+    "path": "documents/evidence-library/R0016-00008_0004 - Operation Notes from Dr De Praetere (Belgian Neurosurgeon) - confirming patient history and operation details and scans of spine - 07_11_2008.pdf",
+    "sha256": "d4935f1c2f34088b83ca41c15be03ed961e019e21b8b43874146a4116469389d",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0016-000080004-operation-notes-dr-de-praetere-belgian-neurosurgeon-confirming-patient"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0016-00010_00001%20and%2000002%20-%20Letter%20from%20Dr%20Main%20%28Radiology%2C%20NHS%20Tayside%29%20to%20Mr%20Murray%20-%20regarding%20request%20for%20results%20to%20be%20explained%20in%20writing%2C%20scan%20results%20and%20post-operative%20changes%20-%2020_04_2009.pdf": {
+    "bytes": 1802292,
+    "first_seen": "2026-12-09T18:53:54+00:00",
+    "last_modified": "Wed, 09 Dec 2026 16:42:01 GMT",
+    "link_text": "R0016-00010_00001 and 00002 - Letter from Dr Main (Radiology, NHS Tayside) to Mr Murray - regarding request for results to be explained in writing, scan results and post-operative changes - 20_04_2009",
+    "path": "documents/evidence-library/R0016-00010_00001 and 00002 - Letter from Dr Main (Radiology, NHS Tayside) to Mr Murray - regarding request for results to be explained in writing, scan results and post-operative changes - 20_04_2009.pdf",
+    "sha256": "fbd83201fad53536e4377f5b5c27a9994c964516f4015ce8c1f81237373c383d",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0016-00010-letter-dr-main-radiology-nhs-tayside-mr-murray-regarding-request-results-be"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0016-00011%20-%20Letter%20from%20Philip%20McLoughlin%20%28NHS%20Tayside%29%20to%20Mr%20Murray%20-%20response%20to%20complaint%20stating%20care%20received%20under%20Eljamel%20was%20appropriate%20and%20reasonable%20given%20symptoms%20presented%20-%2026_05_2015.pdf": {
+    "bytes": 1606191,
+    "first_seen": "2026-12-09T18:53:54+00:00",
+    "last_modified": "Wed, 09 Dec 2026 16:52:29 GMT",
+    "link_text": "R0016-00011 - Letter from Philip McLoughlin (NHS Tayside) to Mr Murray - response to complaint stating care received under Eljamel was appropriate and reasonable given symptoms presented - 26_05_2015",
+    "path": "documents/evidence-library/R0016-00011 - Letter from Philip McLoughlin (NHS Tayside) to Mr Murray - response to complaint stating care received under Eljamel was appropriate and reasonable given symptoms presented - 26_05_2015.pdf",
+    "sha256": "d43430de80afb48ecf7079c4e618452affcebf11262267cc1bf073f0f66bd4aa",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0016-00011-letter-philip-mcloughlin-nhs-tayside-mr-murray-response-complaint-stating-care"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0016-00017_00001%20-%20List%20of%20Questions%20by%20Mr%20Murray%20%28Patient%29%20for%20Mr%20Eljamel%20%28NHS%20Tayside%29%20-%20regarding%20consequences%20of%20operations%20and%20lack%20of%20information%20-%20Undated.pdf": {
+    "bytes": 1875234,
+    "first_seen": "2026-12-09T18:53:55+00:00",
+    "last_modified": "Wed, 09 Dec 2026 16:56:43 GMT",
+    "link_text": "R0016-00017_00001 - List of Questions by Mr Murray (Patient) for Mr Eljamel (NHS Tayside) - regarding consequences of operations and lack of information - Undated",
+    "path": "documents/evidence-library/R0016-00017_00001 - List of Questions by Mr Murray (Patient) for Mr Eljamel (NHS Tayside) - regarding consequences of operations and lack of information - Undated.pdf",
+    "sha256": "97ee1f9614198870f58e5cb5fa1c0561c6d682e09aa01f20dce0a8646c78de2e",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r00016-000170001-list-questions-mr-murray-mr-eljamel-consultant-neurosurgeon-nhs-tayside"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0016_00016_0001%20-%20Correspondence%20between%20Mr%20Murray%20%28Patient%29%20and%20Mr%20Eljamel%20%28NHS%20Tayside%29%20-%20regarding%20further%20questions%20and%20request%20for%20clarification%20of%20surgeries%20performed%20-24_03_2009.pdf": {
+    "bytes": 766520,
+    "first_seen": "2026-12-09T18:53:56+00:00",
+    "last_modified": "Wed, 09 Dec 2026 17:20:42 GMT",
+    "link_text": "R0016_00016_0001 - Correspondence between Mr Murray (Patient) and Mr Eljamel (NHS Tayside) - regarding further questions and request for clarification of surgeries performed -24_03_2009",
+    "path": "documents/evidence-library/R0016_00016_0001 - Correspondence between Mr Murray (Patient) and Mr Eljamel (NHS Tayside) - regarding further questions and request for clarification of surgeries performed -24_03_2009.pdf",
+    "sha256": "61d67966031359cfef1c421850944f358e3bff0e589af82956df3574eaec0a5f",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0016-000160001-correspondence-between-mr-murray-r0016-and-mr-eljamel-consultant"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0019-00001%20-%20Applicant%20Statement%20of%20Mark%20Street%20-%2015_07_2026.pdf": {
+    "bytes": 878208,
+    "first_seen": "2026-12-09T18:53:57+00:00",
+    "last_modified": "Wed, 09 Dec 2026 11:11:34 GMT",
+    "link_text": "R0019-00001 - Applicant Statement of Mark Street - 15_07_2026",
+    "path": "documents/evidence-library/R0019-00001 - Applicant Statement of Mark Street - 15_07_2026.pdf",
+    "sha256": "32242c955f9b7394b5391ae19896bce9991654b73081b6aaeb980036835aa0eb",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0019-00001-applicant-statement-mark-street-15072026"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0019-00002%20-Letter%20from%20Dr%20White%20%28Consultant%20Neurosurgeon%29%20to%20Mr%20Mowle%20%28Consultant%20Neurosurgeon%20NHS%20Tayside%29%20-%20Discussing%20Mr%20Street%27s%20intermittent%20pain%20in%20legs%20and%20difficulty%20with%20walking%2C%20prospective%20surgery%20-%2026-02-2003.pdf": {
+    "bytes": 601556,
+    "first_seen": "2026-12-09T18:53:57+00:00",
+    "last_modified": "Wed, 09 Dec 2026 11:18:47 GMT",
+    "link_text": "R0019-00002 -Letter from Dr White (Consultant Neurosurgeon) to Mr Mowle (Consultant Neurosurgeon NHS Tayside) - Discussing Mr Street's intermittent pain in legs and difficulty with walking, prospective surgery - 26-02-2003",
+    "path": "documents/evidence-library/R0019-00002 -Letter from Dr White (Consultant Neurosurgeon) to Mr Mowle (Consultant Neurosurgeon NHS Tayside) - Discussing Mr Street's intermittent pain in legs and difficulty with walking, prospective surgery - 26-02-2003.pdf",
+    "sha256": "08d4bb2c460c9e3e9cc5c22583c766410b12425f71e880dfe707471cb3c9bdd4",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0019-00002-letter-dr-white-consultant-neurosurgeon-nhs-tayside-mr-mowle-consultant"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0019-00004_0021%20-%20Patient%20GP%20records%20extract%20-%20Disgraced%20Neurosurgeon%20comment%20-%2022-04-2022.pdf": {
+    "bytes": 171615,
+    "first_seen": "2026-12-09T18:53:58+00:00",
+    "last_modified": "Wed, 09 Dec 2026 11:47:32 GMT",
+    "link_text": "R0019-00004_0021 - Patient GP records extract - Disgraced Neurosurgeon comment - 22-04-2022",
+    "path": "documents/evidence-library/R0019-00004_0021 - Patient GP records extract - Disgraced Neurosurgeon comment - 22-04-2022.pdf",
+    "sha256": "579406a6ae05de19eb9bd210f73b2a76477f0d23a016f196b14d8ce456c98724",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0019-000040021-patient-gp-records-extract-disgraced-neurosurgeon-comment-22042022"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0019-00004_0186%20Clinical%20Radiology%20Report%20comment%20from%20GP%20-%2005-08-2015.pdf": {
+    "bytes": 636912,
+    "first_seen": "2026-12-09T18:53:58+00:00",
+    "last_modified": "Wed, 09 Dec 2026 11:46:04 GMT",
+    "link_text": "R0019-00004_0186 Clinical Radiology Report comment from GP - 05-08-2015",
+    "path": "documents/evidence-library/R0019-00004_0186 Clinical Radiology Report comment from GP - 05-08-2015.pdf",
+    "sha256": "b513d2e0d73d375df31f36c0c4017328fa4846fc5b305acc55a30085a9b5afcb",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0019-000040186-nhs-tayside-clinical-radiology-report-comment-dr-fagan-gp-05082015"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0019-00004_0291-%20Discharge%20letter%20from%20Mr%20Eljamel%20%28%20Consultant%20Neurosurgeon%29%20%20to%20GP%20%28Arbroath%20Medical%20Centre%29%20-%20following%20second%20surgery%203%20November%202004%20-%2007-11-2003.pdf": {
+    "bytes": 118020,
+    "first_seen": "2026-12-09T18:53:59+00:00",
+    "last_modified": "Wed, 09 Dec 2026 11:27:35 GMT",
+    "link_text": "R0019-00004_0291- Discharge letter from Mr Eljamel ( Consultant Neurosurgeon)  to GP (Arbroath Medical Centre) - following second surgery 3 November 2004 - 07-11-2003",
+    "path": "documents/evidence-library/R0019-00004_0291- Discharge letter from Mr Eljamel ( Consultant Neurosurgeon) to GP (Arbroath Medical Centre) - following second surgery 3 November 2004 - 07-11-2003.pdf",
+    "sha256": "fb76ac7029844c2d04ab171a29d062c64d70e2524e049b45934564ba7a8853a1",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0019-000040291-discharge-letter-mr-eljamel-consultant-neurosurgeon-gp-arbroath-medical"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0019-00004_0293%20-%20%20Letter%20from%20Mr%20EljamelConsultant%20Neurosurgeon%29%20to%20GP%20%28%20Arbroath%20Medical%20Centre%20%29%20-%20arranging%20second%20surgery%20noting%20some%20apparent%20discussion%20of%20risks%20associated%20with%20surgery%20-%2015-10-2003.pdf": {
+    "bytes": 102134,
+    "first_seen": "2026-12-09T18:54:00+00:00",
+    "last_modified": "Wed, 09 Dec 2026 11:30:38 GMT",
+    "link_text": "R0019-00004_0293 -  Letter from Mr EljamelConsultant Neurosurgeon) to GP ( Arbroath Medical Centre ) - arranging second surgery noting some apparent discussion of risks associated with surgery - 15-10-2003",
+    "path": "documents/evidence-library/R0019-00004_0293 - Letter from Mr EljamelConsultant Neurosurgeon) to GP ( Arbroath Medical Centre ) - arranging second surgery noting some apparent discussion of risks associated with surgery - 15-10-2003.pdf",
+    "sha256": "0fef6d345069fcad9d0c6af37e4584e709298c2e5675db4dc390a8ec988b30d7",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0019-000040293-letter-mr-eljamel-consultant-neurosurgeonnhs-tayside-dr-mackay-gp-arbroath"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0019-00004_0302%20-%20Review%20letter%20from%20Mr%20Eljamel%20%20to%20GP%20%28%20Arbroath%20Medical%20Centre%20%29%20-%20reporting%20that%20the%20wound%20infection%20is%20%E2%80%9Csuperficial%E2%80%9D%20and%20arranging%20for%20further%20consultation%20to%20review%20progress%2012-05-2003.pdf": {
+    "bytes": 113642,
+    "first_seen": "2026-12-09T18:54:00+00:00",
+    "last_modified": "Wed, 09 Dec 2026 11:33:24 GMT",
+    "link_text": "R0019-00004_0302 - Review letter from Mr Eljamel  to GP ( Arbroath Medical Centre ) - reporting that the wound infection is “superficial” and arranging for further consultation to review progress 12-05-2003",
+    "path": "documents/evidence-library/R0019-00004_0302 - Review letter from Mr Eljamel to GP ( Arbroath Medical Centre ) - reporting that the wound infection is _superficial_ and arranging for further consultation to review progress 12-05-2003.pdf",
+    "sha256": "cd4d9100136fe2d82ad4d3df25fc0e436ab1d5de3e03c61275ce75d23243be18",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0019-000040302-review-letter-mr-eljamel-consultant-neurosurgeonnhs-tayside-dr-mckay-gp"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0019-00004_0304-%20Discharge%20letter%20from%20Mr%20Eljamel%28Consultant%20Neurosurgeon%29%20%20to%20GP%20%28%20Arbroath%20Medical%20Centre%20%29%20following%20first%20procedure%20-%20reporting%20on%20patient%20recovery%20-%2022-04-2003.pdf": {
+    "bytes": 119747,
+    "first_seen": "2026-12-09T18:54:01+00:00",
+    "last_modified": "Wed, 09 Dec 2026 11:35:23 GMT",
+    "link_text": "R0019-00004_0304- Discharge letter from Mr Eljamel(Consultant Neurosurgeon)  to GP ( Arbroath Medical Centre ) following first procedure - reporting on patient recovery - 22-04-2003",
+    "path": "documents/evidence-library/R0019-00004_0304- Discharge letter from Mr Eljamel(Consultant Neurosurgeon) to GP ( Arbroath Medical Centre ) following first procedure - reporting on patient recovery - 22-04-2003.pdf",
+    "sha256": "a1d67b812409aa79cf5f02f62269bbee33aa90963851f0bba800cb0ef44d2177",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0019-000040304-discharge-letter-mr-eljamelconsultant-neurosurgeonnhs-tayside-dr-mckay-gp"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0019-00004_0305%20Letter%20from%20Mr%20Eljamel%20%28Consultant%20Neurosurgeon%29%20to%20GP%20%28%20Arbroath%20Medical%20Centre%20%29%20%20prior%20to%20first%20surgery%20-%2003-04-2003.pdf": {
+    "bytes": 152501,
+    "first_seen": "2026-12-09T18:54:02+00:00",
+    "last_modified": "Wed, 09 Dec 2026 11:37:24 GMT",
+    "link_text": "R0019-00004_0305 Letter from Mr Eljamel (Consultant Neurosurgeon) to GP ( Arbroath Medical Centre )  prior to first surgery - 03-04-2003",
+    "path": "documents/evidence-library/R0019-00004_0305 Letter from Mr Eljamel (Consultant Neurosurgeon) to GP ( Arbroath Medical Centre ) prior to first surgery - 03-04-2003.pdf",
+    "sha256": "1b30381f796a9ce7fb6017e08ba933d5f3c12e7299f970b5816d7114736529ff",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0019-000040305-letter-mr-eljamel-consultant-neurosurgeon-dr-mckay-gp-arbroath-medical"
   },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0216-00012%20-%20Applicant%20Statement%20of%20Alan%20Ogilvie%20-%2027_10_2026.pdf": {
     "bytes": 1208216,
@@ -2186,6 +2438,15 @@
     "sha256": "394a49904b31c133905736ce975937f601e3155ca9db356fc78af501e3397551",
     "source_page": "https://www.eljamelinquiry.scot/evidence/r0255-000580218-letter-alijani-neurosurgery-nhs-tayside-dr-d-vincent-gp-downfield-surgery"
   },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0413-00027%20-%20Applicant%20Statement%20of%20David%20Vile%20%5BR0413%5D%20-%2017_07_2026.pdf": {
+    "bytes": 2176108,
+    "first_seen": "2026-12-09T18:54:03+00:00",
+    "last_modified": "Tue, 08 Dec 2026 12:25:35 GMT",
+    "link_text": "R0413-00027 - Applicant Statement of David Vile [R0413] - 17_07_2026",
+    "path": "documents/evidence-library/R0413-00027 - Applicant Statement of David Vile _R0413_ - 17_07_2026.pdf",
+    "sha256": "3cda590421a19ee9b000b04610df048e89c564a7851e7d20f4854912ddda5998",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0413-00027-witness-statement-david-vile-r0413-17072026"
+  },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0413-00029%20-%20Letter%20from%20Mr%20Iqbal%20%28NHS%20Tayside%29%20to%20Dr%20Farquhar%20%28Kirriemuir%20Health%20Centre%29%20-%20regarding%20David%20Vile%20waitlist%20for%20surgery%20-%2020_09_2007.pdf": {
     "bytes": 1206255,
     "first_seen": "2026-12-08T18:53:30+00:00",
@@ -2204,6 +2465,15 @@
     "sha256": "dfcac43cb33779580a870e4a3b47754659d0a07c209ef19d6df34cc20ea82511",
     "source_page": "https://www.eljamelinquiry.scot/evidence/r0413-00031-letter-mr-eljamel-consultant-neurosurgeon-nhs-tayside-dr-hartmann-consultant"
   },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0413-00032%20-%20Letter%20from%20Dr%20Neil%20%28NHS%20Tayside%29%20to%20Mr%20Eljamel%20%28NHS%20Tayside%29%20-%20discussing%20examination%20decreased%20range%20of%20movement%20of%20lumbar%20spine%20and%20recommendation%20for%20medication%20change%20-%2017_04_2008.pdf": {
+    "bytes": 1743176,
+    "first_seen": "2026-12-09T18:54:04+00:00",
+    "last_modified": "Tue, 08 Dec 2026 12:39:58 GMT",
+    "link_text": "R0413-00032 - Letter from Dr Neil (NHS Tayside) to Mr Eljamel (NHS Tayside) - discussing examination decreased range of movement of lumbar spine and recommendation for medication change - 17_04_2008",
+    "path": "documents/evidence-library/R0413-00032 - Letter from Dr Neil (NHS Tayside) to Mr Eljamel (NHS Tayside) - discussing examination decreased range of movement of lumbar spine and recommendation for medication change - 17_04_2008.pdf",
+    "sha256": "11a946a1f43185cfce93d26bec189a8d084d472cf5410868f7991b2196473ce7",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0413-00032-letter-dr-neil-pain-fellow-nhs-tayside-mr-eljamel-consultant-neurosurgeon-nhs"
+  },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0413-00033%20-%20Letter%20from%20Mr%20Eljamel%2C%20Mr%20Otoni%20%28NHS%20Tayside%29%20to%20Dr%20Farquhar%20%28Kirriemuir%20Health%20Centre%29%20-%20regarding%20the%20need%20for%20Mr%20Vile%20to%20undergo%20a%20repeat%20MRI%20scan%20-%2025_03_2009.pdf": {
     "bytes": 1372550,
     "first_seen": "2026-12-08T18:53:31+00:00",
@@ -2221,6 +2491,15 @@
     "path": "documents/evidence-library/R0413-00034 - Letter from Mr Eljamel (NHS Tayside) to David Vile (Patient) - discussing outcome of MRI scan and recommendation for further surgery - 19_05_2009.pdf",
     "sha256": "4af8cdf564e8672f68a6e632342cb680b8ba39d09799a4d40f6af7a7af6c78e0",
     "source_page": "https://www.eljamelinquiry.scot/evidence/r0413-00034-letter-mr-eljamel-consultant-neurosurgeon-nhs-tayside-david-vile-r0413"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0413-00035%20-%20Letter%20from%20Mr%20Phang%2C%20Mr%20Eljamel%20%28NHS%20Tayside%29%20to%20Dr%20Farquhar%20%28Kirriemuir%20Health%20Centre%29%20-%20regarding%20Mr%20Vile%27s%20surgery%20discharge%20note%20-%2018_08_2009.pdf": {
+    "bytes": 1388257,
+    "first_seen": "2026-12-09T18:54:04+00:00",
+    "last_modified": "Tue, 08 Dec 2026 13:04:48 GMT",
+    "link_text": "R0413-00035 - Letter from Mr Phang, Mr Eljamel (NHS Tayside) to Dr Farquhar (Kirriemuir Health Centre) - regarding Mr Vile's surgery discharge note - 18_08_2009",
+    "path": "documents/evidence-library/R0413-00035 - Letter from Mr Phang, Mr Eljamel (NHS Tayside) to Dr Farquhar (Kirriemuir Health Centre) - regarding Mr Vile's surgery discharge note - 18_08_2009.pdf",
+    "sha256": "0ba896cc2f12f7c42abd3c9221d0ded48a35740ef338df161144fc100ca3dc11",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0413-00035-letter-mr-phang-neurosurgery-nhs-tayside-mr-eljamel-consultant-neurosurgeon"
   },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0413-00036%20-%20Letter%20from%20Mr%20Phang%20%28NHS%20Tayside%29%20to%20Dr%20Farquhar%20%28Kirriemuir%20Health%20Centre%29%20-%20regarding%20Mr%20Vile%27s%20outpatient%20review%20stating%20no%20further%20examination%20required%20in%20Neurosurgical%20Clinic%20as%20no%20sign%20of%20ner.pdf": {
     "bytes": 1436322,
