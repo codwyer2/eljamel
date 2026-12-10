@@ -1835,6 +1835,24 @@
     "sha256": "58754a88c3b98dd5e52bd8bd84b03a2b0742a0ad0431e01b23fcd6ab51a36311",
     "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-002580001-and-nhst-002580002-mr-patient-surgery-records-26081999"
   },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00309_0188%20-%20Letter%20from%20Mr%20Eljamel%20to%20patient%20GP%20%E2%80%93%20recommending%20intensive%20physiotherapy%20for%20patient%20and%20not%20suitable%20for%20further%20surgery%20as%20his%20surgery%20carried%20out%20under%20local%20anaesthesia%20%E2%80%93%2011_05_2009.pdf": {
+    "bytes": 109140,
+    "first_seen": "2026-12-10T18:58:23+00:00",
+    "last_modified": "Thu, 10 Dec 2026 14:59:17 GMT",
+    "link_text": "NHST-00309_0188 - Letter from Mr Eljamel to patient GP – recommending intensive physiotherapy for patient and not suitable for further surgery as his surgery carried out under local anaesthesia – 11_05_2009",
+    "path": "documents/evidence-library/NHST-00309_0188 - Letter from Mr Eljamel to patient GP - recommending intensive physiotherapy for patient and not suitable for further surgery as his surgery carried out under local anaesthesia - 11_05_2009.pdf",
+    "sha256": "76759148450824429ac3653c7a9e7e99b3ae5c0140e8eacfaaad62d0f00c0674",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/z0017-003090188-letter-mr-eljamel-consultant-neurosurgeon-nhs-tayside-dr-ian-arthur-gp"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00309_0635%20-%20Patient%20Operation%20Note%20%E2%80%93%20Insertion%20of%20Interspinous%20Distraction%20Device%20%E2%80%9323_03_2009.pdf": {
+    "bytes": 81589,
+    "first_seen": "2026-12-10T18:58:23+00:00",
+    "last_modified": "Thu, 10 Dec 2026 14:55:30 GMT",
+    "link_text": "NHST-00309_0635 - Patient Operation Note – Insertion of Interspinous Distraction Device –23_03_2009",
+    "path": "documents/evidence-library/NHST-00309_0635 - Patient Operation Note - Insertion of Interspinous Distraction Device -23_03_2009.pdf",
+    "sha256": "cc453725f5998b84fae7300ba30a755143104cf5f081ca995660c444a2986d92",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/z0017-003090635-patient-operation-note-insertion-interspinous-distraction-device-23032009"
+  },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00332_0020_0001%20-%20William%20Murray%20%5BR0016%5D%20Combined%20Complaint%20File.pdf": {
     "bytes": 501087,
     "first_seen": "2026-12-09T18:53:43+00:00",
@@ -2149,6 +2167,15 @@
     "path": "documents/evidence-library/R0019-00002 -Letter from Dr White (Consultant Neurosurgeon) to Mr Mowle (Consultant Neurosurgeon NHS Tayside) - Discussing Mr Street's intermittent pain in legs and difficulty with walking, prospective surgery - 26-02-2003.pdf",
     "sha256": "08d4bb2c460c9e3e9cc5c22583c766410b12425f71e880dfe707471cb3c9bdd4",
     "source_page": "https://www.eljamelinquiry.scot/evidence/r0019-00002-letter-dr-white-consultant-neurosurgeon-nhs-tayside-mr-mowle-consultant"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0019-00003%20-%20Letter%20from%20Dr%20Brink%20%28Arbroath%20Medical%20Centre%29%20to%20Mr%20Eljamel%20-%20requesting%20examination%20due%20to%20concerns%20of%20progression%20of%20symptoms%20and%20loss%20of%20sensation%20-%2019_09_2006.pdf": {
+    "bytes": 676935,
+    "first_seen": "2026-12-10T18:58:24+00:00",
+    "last_modified": "Wed, 09 Dec 2026 11:25:24 GMT",
+    "link_text": "R0019-00003 - Letter from Dr Brink (Arbroath Medical Centre) to Mr Eljamel - requesting examination due to concerns of progression of symptoms and loss of sensation - 19_09_2006",
+    "path": "documents/evidence-library/R0019-00003 - Letter from Dr Brink (Arbroath Medical Centre) to Mr Eljamel - requesting examination due to concerns of progression of symptoms and loss of sensation - 19_09_2006.pdf",
+    "sha256": "eaca54e075846a823cab09e75eb07a551f8255a42c036b515cf21c98f689ef7a",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0019-00003-letter-dr-brink-arbroath-medical-centre-mr-eljamel-consultant-neurosurgeon"
   },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0019-00004_0021%20-%20Patient%20GP%20records%20extract%20-%20Disgraced%20Neurosurgeon%20comment%20-%2022-04-2022.pdf": {
     "bytes": 171615,
@@ -2788,6 +2815,42 @@
     "path": "documents/evidence-library/Z0011-00013 - Witness Statement of Mr A - 16_04_2026.pdf",
     "sha256": "f1c70ce24010a614ed2a155314dfb6cb323fd7a707a613fa935ded74e2915abb",
     "source_page": "https://www.eljamelinquiry.scot/evidence/z0011-00013-witness-statement-mr-16042026"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/Z0017-00002_0203%20-%20Letter%20from%20Mr%20Eljamel%20to%20patient%20GP%20%E2%80%93%20patient%20reviewed%20in%20clinic%20where%20conservative%20measures%20and%20surgery%20at%20L4_5%20and%20L5_S1%20discussed%20with%20patient.%20Patient%20opting%20for%20surgery%20%E2%80%93%2022_12_2008.pdf": {
+    "bytes": 129455,
+    "first_seen": "2026-12-10T18:58:25+00:00",
+    "last_modified": "Thu, 10 Dec 2026 14:50:39 GMT",
+    "link_text": "Z0017-00002_0203 - Letter from Mr Eljamel to patient GP – patient reviewed in clinic where conservative measures and surgery at L4_5 and L5_S1 discussed with patient",
+    "path": "documents/evidence-library/Z0017-00002_0203 - Letter from Mr Eljamel to patient GP - patient reviewed in clinic where conservative measures and surgery at L4_5 and L5_S1 discussed with patient. Patient opting for surgery - 22_12_2008.pdf",
+    "sha256": "a03880e2cfb458a9151d7919735808ad6dafc069ad0ecfad6041fb6f0fdf5243",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/z0017-000020203-letter-mr-eljamel-consultant-neurosurgeon-nhs-tayside-dr-ian-arthur-gp"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/Z0017-00002_0204%20-%20Letter%20from%20Mr%20Eljamel%20to%20patient%20GP%20-%20patient%20on%20waiting%20list%20for%20surgery%20and%20will%20ask%20anaesthetist%20to%20review%20him%20-%2009_01_2009.pdf": {
+    "bytes": 82215,
+    "first_seen": "2026-12-10T18:58:26+00:00",
+    "last_modified": "Thu, 10 Dec 2026 14:44:34 GMT",
+    "link_text": "Z0017-00002_0204 - Letter from Mr Eljamel to patient GP - patient on waiting list for surgery and will ask anaesthetist to review him - 09_01_2009",
+    "path": "documents/evidence-library/Z0017-00002_0204 - Letter from Mr Eljamel to patient GP - patient on waiting list for surgery and will ask anaesthetist to review him - 09_01_2009.pdf",
+    "sha256": "ebfe9758e9f006d16f4626bd2168a36db8850fcd90f004ce1d47a50eb8ceaa5d",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/z0017-000020204-letter-mr-eljamel-consultant-neurosurgeon-nhs-tayside-dr-j-donald-gp"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/Z0017-00002_0211%20-%20Letter%20from%20Mr%20Nelson%2C%20Neurosurgery%20to%20patient%20GP%20%E2%80%93%20patient%20reviewed%20in%20clinic%20and%20discharging%20back%20to%20care%20of%20GP%20%E2%80%93%2029_07_2009.pdf": {
+    "bytes": 113916,
+    "first_seen": "2026-12-10T18:58:27+00:00",
+    "last_modified": "Thu, 10 Dec 2026 15:02:15 GMT",
+    "link_text": "Z0017-00002_0211 - Letter from Mr Nelson, Neurosurgery to patient GP – patient reviewed in clinic and discharging back to care of GP – 29_07_2009",
+    "path": "documents/evidence-library/Z0017-00002_0211 - Letter from Mr Nelson, Neurosurgery to patient GP - patient reviewed in clinic and discharging back to care of GP - 29_07_2009.pdf",
+    "sha256": "d38463b3d898825f4c55fed6e6d15581d4b39908accb29200d85e39dd2bc3554",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/z0017-000020211-letter-mr-nelson-neurosurgery-nhs-tayside-dr-ian-arthur-gp-ancrum-medical"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/Z0017-00003%20-%20Applicant%20Statement%20of%20Kevin%20McKay%20-%2017_06_2026.pdf": {
+    "bytes": 791867,
+    "first_seen": "2026-12-10T18:58:28+00:00",
+    "last_modified": "Thu, 10 Dec 2026 14:40:49 GMT",
+    "link_text": "Z0017-00003 - Applicant Statement of Kevin McKay - 17_06_2026",
+    "path": "documents/evidence-library/Z0017-00003 - Applicant Statement of Kevin McKay - 17_06_2026.pdf",
+    "sha256": "d86b438f01d0aaa71a1c7b858d7bba5091f120bad88da7d250183b045b121606",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/z0017-00003-applicant-statement-kevin-mckay-17062026"
   },
   "https://www.eljamelinquiry.scot/sites/default/files/my_files/RCSE-00011%20-%20RCSE%20-%20Email%20chain%20from%20Aoife%20O%27Sullivan%20%28RCSEd%29%20to%20Fiona%20Sinclair%20%28RCSEd%29%20-%20discussing%20timeline%20of%20Eljamel%27s%20involvement%20-%2020_05_2014%20to%2027_05_2014.pdf": {
     "bytes": 686005,
