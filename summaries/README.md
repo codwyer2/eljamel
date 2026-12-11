@@ -31,6 +31,8 @@ One file per hearing day. Section 1 summaries (8 September – 2 October 2026) a
 | [Wed 2 Dec](2026-12-02.md) | 2 | Ms B (former patient, anonymous); Mr A (former patient, anonymous, by video link) |
 | [Thu 3 Dec](2026-12-03.md) | 3 | Tracey Whyte (former patient); Gillian Davidson (former patient) |
 | [Fri 4 Dec](2026-12-04.md) | 4 | Alan Ogilvie (former patient; campaigner; core participant) |
+| [Wed 9 Dec](2026-12-09.md) | 6 | Mark Street (former patient); William Murray (former patient) |
+| [Thu 10 Dec](2026-12-10.md) | 7 | Mrs D (wife of an anonymous former patient, by video link); Kevin McKay (former patient) |
 
 ## Section 1 — principal themes
 
