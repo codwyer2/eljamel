@@ -1781,6 +1781,24 @@
     "sha256": "da8e630ad1ee6cc9b12a8bc1d07a508b1f14f5f5647fd0624bd87a0824844c29",
     "source_page": "https://www.eljamelinquiry.scot/hearings/section-2-evidential-hearings-04122026"
   },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/ELJT-00026-%20Eljamel%20Inquiry%20-%20Transcript%20of%20Section%202%20Hearing%20%20Day%206%2009-12-2026.pdf": {
+    "bytes": 1336388,
+    "first_seen": "2026-12-11T18:57:16+00:00",
+    "last_modified": "Fri, 11 Dec 2026 09:27:16 GMT",
+    "link_text": "ELJT-00026 - Eljamel Inquiry - Transcript of Section 2 Hearing Day 6 - 09.12.2026 |",
+    "path": "transcripts/ELJT-00026- Eljamel Inquiry - Transcript of Section 2 Hearing Day 6 09-12-2026.pdf",
+    "sha256": "62a774aeada7c1cb40a10ffe7ed3dee5292729e7f9538dce17c91b7b7a8bf0fb",
+    "source_page": "https://www.eljamelinquiry.scot/hearings/section-2-evidential-hearings-09122026"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/ELJT-00027-Eljamel%20Inquiry%20-%20Transcript%20of%20Section%202%20Hearing%20Day%207%2010-12-2026.pdf": {
+    "bytes": 1547197,
+    "first_seen": "2026-12-11T18:57:17+00:00",
+    "last_modified": "Fri, 11 Dec 2026 16:23:28 GMT",
+    "link_text": "ELJT-00027 - Eljamel Inquiry - Transcript of Section 2 Hearing Day 7 - 10.12.2026 |",
+    "path": "transcripts/ELJT-00027-Eljamel Inquiry - Transcript of Section 2 Hearing Day 7 10-12-2026.pdf",
+    "sha256": "a59f5f3aefd95cd7135d151113472fb662bbfa58a73284b0b552de7117a2b7a1",
+    "source_page": "https://www.eljamelinquiry.scot/hearings/section-2-evidential-hearings-10122026"
+  },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-000085_0046%20-%20Patient%20handwritten%20hospital%20neurosurgical%20notes%20-%20%2003_09_1999%20-%2004_09_1999.pdf": {
     "bytes": 285980,
     "first_seen": "2026-12-04T16:01:44+00:00",
@@ -2023,6 +2041,15 @@
     "path": "documents/evidence-library/NHST-00950_0249- Intraoperative summary sheet - C4_5 anterior cervical disectomy and fusion and solis cage - undated_0.pdf",
     "sha256": "5df125d2af39e664d41c9609ac23ea7fee9a309101fb47735c006652b780e39c",
     "source_page": "https://www.eljamelinquiry.scot/evidence/nhs-0095000249-intraoperative-summary-sheet-c45-anterior-cervical-disectomy-and-fusion-and"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-01365_0001-0004%20-%20Patient%20Operation%20Notes%20-%2017_10_2008%20-%2027_08_2009%C2%A0.pdf": {
+    "bytes": 337745,
+    "first_seen": "2026-12-11T18:57:18+00:00",
+    "last_modified": "Fri, 11 Dec 2026 15:24:44 GMT",
+    "link_text": "NHST-01365_0001-0004 - Patient Operation Notes - 17_10_2008 - 27_08_2009",
+    "path": "documents/evidence-library/NHST-01365_0001-0004 - Patient Operation Notes - 17_10_2008 - 27_08_2009_.pdf",
+    "sha256": "5fa560790eee0a2b87fece305964865b4664494f0fe726f8d4c1b14f07aa1e11",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-01365-0001-0004-patient-operation-notes-17102008-27082009"
   },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-02363%20-%20NHST%20-%20Patient%20Surgery%20Record%20-%20syringo-pleural%20shunt%20insertion%20-%2002_08_1996.pdf": {
     "bytes": 172171,
@@ -2464,6 +2491,132 @@
     "path": "documents/evidence-library/R0255-00058_0218 - Letter from A Alijani, Neurosurgery to Patient GP - Patient reviewed in clinic and doing well. To be seen in six months' time - 17_02_1997_.pdf",
     "sha256": "394a49904b31c133905736ce975937f601e3155ca9db356fc78af501e3397551",
     "source_page": "https://www.eljamelinquiry.scot/evidence/r0255-000580218-letter-alijani-neurosurgery-nhs-tayside-dr-d-vincent-gp-downfield-surgery"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0334-00001_0227-%20Letter%20from%20Miss%20Athwal%2C%20Neurosurgery%20to%20Patient%20GP%20%E2%80%93%20regarding%20Patient%20MRI%20scan%20reviewed%20and%20Patient%20to%20proceed%20with%20microdisectomy%20%E2%80%93%2004_07_2008%C2%A0.pdf": {
+    "bytes": 106146,
+    "first_seen": "2026-12-11T18:57:18+00:00",
+    "last_modified": "Thu, 10 Dec 2026 13:09:46 GMT",
+    "link_text": "R0334-00001_0227- Letter from Miss Athwal, Neurosurgery to Patient GP – regarding Patient MRI scan reviewed and Patient to proceed with microdisectomy – 04_07_2008",
+    "path": "documents/evidence-library/R0334-00001_0227- Letter from Miss Athwal, Neurosurgery to Patient GP - regarding Patient MRI scan reviewed and Patient to proceed with microdisectomy - 04_07_2008_.pdf",
+    "sha256": "c1d287fffedea0cf9d58374db233696301ded934f6ce94f55ad2f394e10e6975",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0334-000010227-letter-miss-athwal-neurosurgery-patient-gp-regarding-patient-mri-scan"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0334-00001_0235-%20%20Letter%20from%20Mr%20Eljamel%20to%20Patient%20GP%20%E2%80%93%20Patient%20reviewed%20post%20surgery%20and%20is%20making%20good%20progress%20%E2%80%93%2021_08_2009%C2%A0.pdf": {
+    "bytes": 93226,
+    "first_seen": "2026-12-11T18:57:19+00:00",
+    "last_modified": "Thu, 10 Dec 2026 13:24:01 GMT",
+    "link_text": "R0334-00001_0235-  Letter from Mr Eljamel to Patient GP – Patient reviewed post surgery and is making good progress – 21_08_2009",
+    "path": "documents/evidence-library/R0334-00001_0235- Letter from Mr Eljamel to Patient GP - Patient reviewed post surgery and is making good progress - 21_08_2009_.pdf",
+    "sha256": "8daadd915d857a1c8301bdba52fc63476fb055c7f5057a152e08897a4b95f0fd",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0334-000010235-letter-mr-eljamel-patient-gp-patient-reviewed-post-surgery-and-making-good"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0334-00001_0238-%20Patient%20surgery%20discharge%20letter%20from%20Mr%20Phang%2C%20Neurosurgery%20to%C2%A0%20Patient%20GP%20%E2%80%93%20Post%20operative%20would%20infection%20and%20wound%20re-exploration%20-%2008_09_2009%C2%A0.pdf": {
+    "bytes": 119342,
+    "first_seen": "2026-12-11T18:57:19+00:00",
+    "last_modified": "Thu, 10 Dec 2026 13:14:43 GMT",
+    "link_text": "R0334-00001_0238- Patient surgery discharge letter from Mr Phang, Neurosurgery to  Patient GP – Post operative would infection and wound re-exploration - 08_09_2009",
+    "path": "documents/evidence-library/R0334-00001_0238- Patient surgery discharge letter from Mr Phang, Neurosurgery to_ Patient GP - Post operative would infection and wound re-exploration - 08_09_2009_.pdf",
+    "sha256": "eafb06939e763ed45491a1176994e458850115dadef1af69497dd457d26b0f10",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0334-000010238-patient-surgery-discharge-letter-mr-phang-neurosurgery-patient-gp-post"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0334-00002%20-%20Applicant%20Statement%20of%20%5BR0334%5D%20-%2027_08_2026.pdf": {
+    "bytes": 746591,
+    "first_seen": "2026-12-11T18:57:20+00:00",
+    "last_modified": "Thu, 10 Dec 2026 13:17:26 GMT",
+    "link_text": "R0334-00002 - Applicant Statement of [R0334] - 27_08_2026",
+    "path": "documents/evidence-library/R0334-00002 - Applicant Statement of _R0334_ - 27_08_2026.pdf",
+    "sha256": "3cb91797f5d6b5499fb6ba48107177d50c2efb32d52a2e389b7fcbd5d1de927d",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0334-00002-applicant-statement-r0334-27082026"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0334-00005%20-%20Letter%20from%20%5BZ0084%5D%20GP%20to%20Mr%20Eljamel%20%28NHS%20Tayside%29%20-%20regarding%20follow-up%20request%20for%20referral%20-%2003_01_2008.pdf": {
+    "bytes": 594871,
+    "first_seen": "2026-12-11T18:57:21+00:00",
+    "last_modified": "Thu, 10 Dec 2026 13:21:28 GMT",
+    "link_text": "R0334-00005 - Letter from [Z0084] GP to Mr Eljamel (NHS Tayside) - regarding follow-up request for referral - 03_01_2008",
+    "path": "documents/evidence-library/R0334-00005 - Letter from _Z0084_ GP to Mr Eljamel (NHS Tayside) - regarding follow-up request for referral - 03_01_2008.pdf",
+    "sha256": "5e6c463858aea79e920ea83183debabcbaaa2228a5a42e76384ba0fb24d61f05",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0334-00005-letter-z0084-gp-mr-eljamel-nhs-tayside-regarding-follow-request-referral"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0334-00006%20-%20Letter%20from%20%5BZ0084%5D%20GP%20to%20Mr%20Eljamel%20%28NHS%20Tayside%29%20-%20regarding%20MRI%20concerns%20and%20further%20changes%20-%2006_05_2009.pdf": {
+    "bytes": 642088,
+    "first_seen": "2026-12-11T18:57:22+00:00",
+    "last_modified": "Thu, 10 Dec 2026 13:26:36 GMT",
+    "link_text": "R0334-00006 - Letter from [Z0084] GP to Mr Eljamel (NHS Tayside) - regarding MRI concerns and further changes - 06_05_2009",
+    "path": "documents/evidence-library/R0334-00006 - Letter from _Z0084_ GP to Mr Eljamel (NHS Tayside) - regarding MRI concerns and further changes - 06_05_2009.pdf",
+    "sha256": "09588917c824cc9db6008e5a1f581b0970dd9ea56972450d1fe685016759adbe",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0334-00006-letter-z0084-gp-mr-eljamel-nhs-tayside-regarding-mri-concerns-and-further"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0334-00007%20-%20Letter%20from%20%5BZ0084%5D%20GP%20to%20Mr%20Eljamel%20%28NHS%20Tayside%29%20-%20regarding%20post-operative%20swelling%20concerns%20-%2030_07_2009.pdf": {
+    "bytes": 610272,
+    "first_seen": "2026-12-11T18:57:22+00:00",
+    "last_modified": "Thu, 10 Dec 2026 13:29:15 GMT",
+    "link_text": "R0334-00007 - Letter from [Z0084] GP to Mr Eljamel (NHS Tayside) - regarding post-operative swelling concerns - 30_07_2009",
+    "path": "documents/evidence-library/R0334-00007 - Letter from _Z0084_ GP to Mr Eljamel (NHS Tayside) - regarding post-operative swelling concerns - 30_07_2009.pdf",
+    "sha256": "c5ae72a6fa6cb7c020eeed0c7c79f58ec891669ecb989266f9df86990cae51c0",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0334-00007-letter-z0084-gp-mr-eljamel-nhs-tayside-regarding-post-operative-swelling"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0334-00008%20-%20Letter%20from%20Mr%20Aziz%20%28NHS%20Tayside%29%20to%20%5BZ0084%5D%20GP%20-%20regarding%20flare-up%20of%20symptoms%20and%20upcoming%20MRI%20scan%20-%2015_01_2008.pdf": {
+    "bytes": 106714,
+    "first_seen": "2026-12-11T18:57:23+00:00",
+    "last_modified": "Thu, 10 Dec 2026 13:31:25 GMT",
+    "link_text": "R0334-00008 - Letter from Mr Aziz (NHS Tayside) to [Z0084] GP - regarding flare-up of symptoms and upcoming MRI scan - 15_01_2008",
+    "path": "documents/evidence-library/R0334-00008 - Letter from Mr Aziz (NHS Tayside) to _Z0084_ GP - regarding flare-up of symptoms and upcoming MRI scan - 15_01_2008.pdf",
+    "sha256": "ad28851eb4afcdf1d518773f4a6deb4f60771d798b90be4cb54e9ccb2216c3e7",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0334-00008-letter-mr-aziz-nhs-tayside-z0084-gp-regarding-flare-symptoms-and-upcoming-mri"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0334-00009%20-%20Letter%20from%20Mr%20Eljamel%20%28NHS%20Tayside%29%20to%20%5BZ0084%5D%20GP%20-%20regarding%20discharge%20note%20and%20procedural%20information%20-%2015_07_2009.pdf": {
+    "bytes": 627863,
+    "first_seen": "2026-12-11T18:57:24+00:00",
+    "last_modified": "Thu, 10 Dec 2026 13:33:40 GMT",
+    "link_text": "R0334-00009 - Letter from Mr Eljamel (NHS Tayside) to [Z0084] GP - regarding discharge note and procedural information - 15_07_2009",
+    "path": "documents/evidence-library/R0334-00009 - Letter from Mr Eljamel (NHS Tayside) to _Z0084_ GP - regarding discharge note and procedural information - 15_07_2009.pdf",
+    "sha256": "1b181a444e9abf0bedb7ac3ce3eff71089e01620bd17566d233bba62154e69df",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0334-00009-letter-mr-eljamel-nhs-tayside-z0084-gp-regarding-discharge-note-and-procedural"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0334-00010%20-%20Letter%20from%20Mr%20Birudavolu%2C%20Mr%20Eljamel%20%28NHS%20Tayside%29%20to%20%5BZ0084%5D%20GP%20-%20regarding%20follow-up%20to%20clinical%20review%20-%2012_08_2008.pdf": {
+    "bytes": 631959,
+    "first_seen": "2026-12-11T18:57:24+00:00",
+    "last_modified": "Thu, 10 Dec 2026 13:35:35 GMT",
+    "link_text": "R0334-00010 - Letter from Mr Birudavolu, Mr Eljamel (NHS Tayside) to [Z0084] GP - regarding follow-up to clinical review - 12_08_2008",
+    "path": "documents/evidence-library/R0334-00010 - Letter from Mr Birudavolu, Mr Eljamel (NHS Tayside) to _Z0084_ GP - regarding follow-up to clinical review - 12_08_2008.pdf",
+    "sha256": "f312456fbde870dc81dae3b09ff008f5879c0a7da39b27f09ffff0d83eada82d",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0334-00010-letter-mr-birudavolu-mr-eljamel-nhs-tayside-z0084-gp-regarding-follow-clinical"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0334-00011%20-%20Letter%20from%20Mr%20Tao%20%28NHS%20Tayside%29%20to%20%5BZ0084%5D%20GP%20-%20regarding%20discharge%20note%20and%20procedural%20information%20-%2023_10_2008.pdf": {
+    "bytes": 651613,
+    "first_seen": "2026-12-11T18:57:25+00:00",
+    "last_modified": "Thu, 10 Dec 2026 13:38:09 GMT",
+    "link_text": "R0334-00011 - Letter from Mr Tao (NHS Tayside) to [Z0084] GP - regarding discharge note and procedural information - 23_10_2008",
+    "path": "documents/evidence-library/R0334-00011 - Letter from Mr Tao (NHS Tayside) to _Z0084_ GP - regarding discharge note and procedural information - 23_10_2008.pdf",
+    "sha256": "79770b950f1af870531c911bdebd78d1ce018516952a018a7e9826599f0978ce",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0334-00011-letter-mr-tao-nhs-tayside-z0084-gp-regarding-discharge-note-and-procedural"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0334-00012%20-%20Letter%20from%20Mr%20Otonti%2C%20Mr%20Eljamel%20%28NHS%20Tayside%29%20to%20%5BZ0084%5D%20GP%20-%20regarding%20post-surgery%20pain%20and%20further%20MRI%20-%2012_03_2009.pdf": {
+    "bytes": 652024,
+    "first_seen": "2026-12-11T18:57:26+00:00",
+    "last_modified": "Thu, 10 Dec 2026 13:39:58 GMT",
+    "link_text": "R0334-00012 - Letter from Mr Otonti, Mr Eljamel (NHS Tayside) to [Z0084] GP - regarding post-surgery pain and further MRI - 12_03_2009",
+    "path": "documents/evidence-library/R0334-00012 - Letter from Mr Otonti, Mr Eljamel (NHS Tayside) to _Z0084_ GP - regarding post-surgery pain and further MRI - 12_03_2009.pdf",
+    "sha256": "a630e1faafd01f0db156527eab384127a8044c0fdf24d59bb488a8a61a836e79",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0334-00012-letter-mr-otonti-mr-eljamel-nhs-tayside-z0084-gp-regarding-post-surgery-pain"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0334-00013%20-%20Letter%20from%20Mr%20Eljamel%20%28NHS%20Tayside%29%20to%20%5BZ0084%5D%20GP%20-%20regarding%20MRI%20results%20and%20further%20consideration%20of%20surgery%20-%2022_04_2009.pdf": {
+    "bytes": 631293,
+    "first_seen": "2026-12-11T18:57:26+00:00",
+    "last_modified": "Thu, 10 Dec 2026 13:41:37 GMT",
+    "link_text": "R0334-00013 - Letter from Mr Eljamel (NHS Tayside) to [Z0084] GP - regarding MRI results and further consideration of surgery - 22_04_2009",
+    "path": "documents/evidence-library/R0334-00013 - Letter from Mr Eljamel (NHS Tayside) to _Z0084_ GP - regarding MRI results and further consideration of surgery - 22_04_2009.pdf",
+    "sha256": "d12283f54e63afc2f4ebd3ae9a0eef3c77298c2ce7d2dd03f0bf52f5e86e8126",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0334-00013-letter-mr-eljamel-nhs-tayside-z0084-gp-regarding-mri-results-and-further"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0334-00014%20-%20Letter%20from%20%5BZ0084%5D%20to%20Mr%20Eljamel%20%28NHS%20Tayside%29%20-%20raising%20concerns%20about%20operation%2C%20discrepancies%20and%20ongoing%20issues%20-%2029_04_2009.pdf": {
+    "bytes": 1456524,
+    "first_seen": "2026-12-11T18:57:27+00:00",
+    "last_modified": "Thu, 10 Dec 2026 13:43:17 GMT",
+    "link_text": "R0334-00014 - Letter from [Z0084] to Mr Eljamel (NHS Tayside) - raising concerns about operation, discrepancies and ongoing issues - 29_04_2009",
+    "path": "documents/evidence-library/R0334-00014 - Letter from _Z0084_ to Mr Eljamel (NHS Tayside) - raising concerns about operation, discrepancies and ongoing issues - 29_04_2009.pdf",
+    "sha256": "f269108ccdde1c610591fe6210509416da15274d8ed8e0f899e1bdcdfa734adb",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0334-00014-letter-z0084-mr-eljamel-nhs-tayside-raising-concerns-about-operation"
   },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0413-00027%20-%20Applicant%20Statement%20of%20David%20Vile%20%5BR0413%5D%20-%2017_07_2026.pdf": {
     "bytes": 2176108,
