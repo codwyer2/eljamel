@@ -1988,6 +1988,24 @@
     "sha256": "f9a5a2b067c91379a179e37b82b060d1d4a2a1947c1ab3ad245340e83eaee2f5",
     "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-003360020-nhs-tayside-r0413-complaint-file-09032015"
   },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00426_0013%20-%20%5BR0028%5D%20Extract%20from%20Combined%20Complaint%20File%20-%2023-04-2015.pdf": {
+    "bytes": 706862,
+    "first_seen": "2026-12-14T18:57:15+00:00",
+    "last_modified": "Fri, 11 Dec 2026 15:13:14 GMT",
+    "link_text": "NHST-00426_0013 - [R0028] Extract from Combined Complaint File - 23-04-2015",
+    "path": "documents/evidence-library/NHST-00426_0013 - _R0028_ Extract from Combined Complaint File - 23-04-2015.pdf",
+    "sha256": "139db9ca92fe11d9d97e5f24196a623f55382e46cc987bd5b04e3314c3d4a597",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-004260013-r0028-extract-combined-complaint-file-23042015"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00435%20-%20%5BR0334%5D%20-%20Combined%20Complaint%20File%20-%2023-01-2012.pdf": {
+    "bytes": 936049,
+    "first_seen": "2026-12-14T18:57:16+00:00",
+    "last_modified": "Fri, 11 Dec 2026 15:20:23 GMT",
+    "link_text": "NHST-00435 - [R0334] - Combined Complaint File - 23-01-2012",
+    "path": "documents/evidence-library/NHST-00435 - _R0334_ - Combined Complaint File - 23-01-2012.pdf",
+    "sha256": "3e09a0d7fc3da8fa5c136329877557fddd55bdffce1f2e6c4ee3de4ab3fe120a",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-00435-r0334-combined-complaint-file-23-01-2012"
+  },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00445_0370-%20NHST%20-%20%20Letter%20from%20Mr%20Eljamel%20to%20Dr%20Macrae%2C%20Consultant%20Anaesthetist%20-%20regarding%20patient%20%5BR0478%5D%20visit%20-%2023_11_1999.pdf": {
     "bytes": 85135,
     "first_seen": "2026-12-04T16:01:47+00:00",
@@ -1996,6 +2014,51 @@
     "path": "documents/evidence-library/NHST-00445_0370- NHST - Letter from Mr Eljamel to Dr Macrae, Consultant Anaesthetist - regarding patient _R0478_ visit - 23_11_1999.pdf",
     "sha256": "6e555ce8825eb99d830d0052226af4d097702d10085449b867c488ac5a620002",
     "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-004450370-letter-mr-eljamel-consultant-neurosurgeon-nhs-tayside-dr-macrae-consultant"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00646_0013-0014%20-%20Letter%20from%20Mr%20Kameda%2C%20Neurosurgery%20to%20Patient%20GP%20-%20Discharge%20letter%20following%20L%204_5%20Lumbar%20Decompression%20-%2023_08_2012.pdf": {
+    "bytes": 421894,
+    "first_seen": "2026-12-14T18:57:17+00:00",
+    "last_modified": "Fri, 11 Dec 2026 15:21:40 GMT",
+    "link_text": "NHST-00646_0013-0014 - Letter from Mr Kameda, Neurosurgery to Patient GP - Discharge letter following L 4_5 Lumbar Decompression - 23_08_2012",
+    "path": "documents/evidence-library/NHST-00646_0013-0014 - Letter from Mr Kameda, Neurosurgery to Patient GP - Discharge letter following L 4_5 Lumbar Decompression - 23_08_2012.pdf",
+    "sha256": "b8115d470d8478dc6cd17a55151ad54fc205329c625aa42ab34a9716f9420ea6",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-006460013-0014-letter-mr-kameda-consultant-neurosurgery-nhs-tayside-mr-c-ferris-cupar"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00646_0017-0018%20-%20Letter%20from%20Mr%20Kameda%2C%20Neurosurgery%20to%20Patient%20GP%20-%20discharge%20letter%20following%20emergency%20admission%20for%20headaches%20-%2014_09_2012.pdf": {
+    "bytes": 435745,
+    "first_seen": "2026-12-14T18:57:17+00:00",
+    "last_modified": "Fri, 11 Dec 2026 15:28:31 GMT",
+    "link_text": "NHST-00646_0017-0018 - Letter from Mr Kameda, Neurosurgery to Patient GP - discharge letter following emergency admission for headaches - 14_09_2012",
+    "path": "documents/evidence-library/NHST-00646_0017-0018 - Letter from Mr Kameda, Neurosurgery to Patient GP - discharge letter following emergency admission for headaches - 14_09_2012.pdf",
+    "sha256": "83ce4c3ed763c7abb8f8bf61ad38d03bfa82f83ab15658e0e56ee523561efe5e",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-006460017-0018-letter-mr-kameda-consultant-neurosurgery-nhs-tayside-mr-c-ferris-cupar"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00646_0023-0024%20-%20Letter%20from%20Dr%20Kameda-Smith%2C%20Neurosurgery%20to%20Patient%20GP%20-%20discharge%20note%20following%20repaid%20of%20pseudomenigocele%20-%2025_09_2012.pdf": {
+    "bytes": 451124,
+    "first_seen": "2026-12-14T18:57:18+00:00",
+    "last_modified": "Fri, 11 Dec 2026 15:29:46 GMT",
+    "link_text": "NHST-00646_0023-0024 - Letter from Dr Kameda-Smith, Neurosurgery to Patient GP - discharge note following repaid of pseudomenigocele - 25_09_2012",
+    "path": "documents/evidence-library/NHST-00646_0023-0024 - Letter from Dr Kameda-Smith, Neurosurgery to Patient GP - discharge note following repaid of pseudomenigocele - 25_09_2012.pdf",
+    "sha256": "6659f6aec91fb4e4c984c23213079ee06b2f77f29d7113107d0ace36016d9117",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-006460023-0024-letter-dr-kameda-smith-consultant-neurosurgeon-nhs-tayside-mr-c-ferris"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00646_0026-0027%20-%20Letter%20from%20Mr%20Canty%2C%20%28Neurosurgery%2CNHS%20Tayside%29%20%20to%20Mr%20C%20Ferris%20%28Cupar%20Health%20Centre%29%20%20-%20discharge%20note%20following%20repaid%20of%20pseudomeningocele%20-%2031_10_2012.pdf": {
+    "bytes": 437219,
+    "first_seen": "2026-12-14T18:57:19+00:00",
+    "last_modified": "Fri, 11 Dec 2026 13:43:46 GMT",
+    "link_text": "NHST-00646_0026-0027 - Letter from Mr Canty, (Neurosurgery,NHS Tayside)  to Mr C Ferris (Cupar Health Centre)  - discharge note following repaid of pseudomeningocele - 31_10_2012",
+    "path": "documents/evidence-library/NHST-00646_0026-0027 - Letter from Mr Canty, (Neurosurgery,NHS Tayside) to Mr C Ferris (Cupar Health Centre) - discharge note following repaid of pseudomeningocele - 31_10_2012.pdf",
+    "sha256": "579a4863c5506bed71cabfb88565b6ee7a675a5dc74c03156040776a09af2ae9",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-006460026-0027-letter-mr-canty-neurosurgerynhs-tayside-mr-c-ferris-cupar-health"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00646_0030%20-%20Letter%20from%20Mr%20Canty%20%28Neurosurgery%2CNHS%20Tayside%29%20%20to%20Mr%20C%20Ferris%20%28Cupar%20Health%20Centre%29%20-%20arranging%20urgent%20MRI%20-%2018_02_13.pdf": {
+    "bytes": 294884,
+    "first_seen": "2026-12-14T18:57:19+00:00",
+    "last_modified": "Fri, 11 Dec 2026 13:41:52 GMT",
+    "link_text": "NHST-00646_0030 - Letter from Mr Canty (Neurosurgery,NHS Tayside)  to Mr C Ferris (Cupar Health Centre) - arranging urgent MRI - 18_02_13",
+    "path": "documents/evidence-library/NHST-00646_0030 - Letter from Mr Canty (Neurosurgery,NHS Tayside) to Mr C Ferris (Cupar Health Centre) - arranging urgent MRI - 18_02_13.pdf",
+    "sha256": "44c036259ff5142aded68c8cc99df1b53b771c3b6dca08be06d755ca66990e9e",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-006460030-letter-mr-canty-neurosurgerynhs-tayside-mr-c-ferris-cupar-health-centre"
   },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00759_0054%20-%20%20Letter%20from%20Mr%20Mowle%20%28Neurosurgeon%29%20to%20Mr%20Vile%20-%2015_08_2017.pdf": {
     "bytes": 260274,
@@ -2042,6 +2105,69 @@
     "sha256": "5df125d2af39e664d41c9609ac23ea7fee9a309101fb47735c006652b780e39c",
     "source_page": "https://www.eljamelinquiry.scot/evidence/nhs-0095000249-intraoperative-summary-sheet-c45-anterior-cervical-disectomy-and-fusion-and"
   },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00988_0113-%20%20Consent%20form%20for%20lumbar%20decompression%20and%20removal%20of%20distraction%20device%20-%2012_08_2012.pdf": {
+    "bytes": 140354,
+    "first_seen": "2026-12-14T18:57:20+00:00",
+    "last_modified": "Fri, 11 Dec 2026 15:31:47 GMT",
+    "link_text": "NHST-00988_0113-  Consent form for lumbar decompression and removal of distraction device - 12_08_2012",
+    "path": "documents/evidence-library/NHST-00988_0113- Consent form for lumbar decompression and removal of distraction device - 12_08_2012.pdf",
+    "sha256": "c368f329b18da90ae3f7a729b4a72f51fe6caa1b93016f4d2c10e3dbc2902fee",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-009880113-consent-form-lumbar-decompression-and-removal-distraction-device-12082012"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00988_0125-0126%20-%20Consent%20form%20for%20repair%20of%20CSF%20Leak%20at%20L4_5%20%28Lumbar%29%20and%20lumbar%20drain%20-%2011_10_2012.pdf": {
+    "bytes": 311352,
+    "first_seen": "2026-12-14T18:57:21+00:00",
+    "last_modified": "Fri, 11 Dec 2026 13:38:16 GMT",
+    "link_text": "NHST-00988_0125-0126 - Consent form for repair of CSF Leak at L4_5 (Lumbar) and lumbar drain - 11_10_2012",
+    "path": "documents/evidence-library/NHST-00988_0125-0126 - Consent form for repair of CSF Leak at L4_5 (Lumbar) and lumbar drain - 11_10_2012.pdf",
+    "sha256": "b018344fd61bbba9965506bf1e7df100cb77f845030aa77be5ce0b2b274a82e6",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-009880125-0126-consent-form-repair-csf-leak-l45-lumbar-and-lumbar-drain-11102012"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00988_0130%20-Patient%20Operation%20Note%20-%20repair%20of%20CSF%20Fistula%20-%2004_07_2013.pdf": {
+    "bytes": 115973,
+    "first_seen": "2026-12-14T18:57:22+00:00",
+    "last_modified": "Fri, 11 Dec 2026 13:36:05 GMT",
+    "link_text": "NHST-00988_0130 -Patient Operation Note - repair of CSF Fistula - 04_07_2013",
+    "path": "documents/evidence-library/NHST-00988_0130 -Patient Operation Note - repair of CSF Fistula - 04_07_2013.pdf",
+    "sha256": "8e530ef706ecd902d540cf45e853e30ab7d534ee6207963307e911b7d40014c1",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-009880130-patient-operation-note-repair-csf-fistula-04072013"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00988_0139-%20Extract%20from%20medical%20records%20%E2%80%93%20handwritten%20note%20of%20appointment%20-%2012_04_2013.pdf": {
+    "bytes": 225810,
+    "first_seen": "2026-12-14T18:57:22+00:00",
+    "last_modified": "Fri, 11 Dec 2026 13:21:37 GMT",
+    "link_text": "NHST-00988_0139- Extract from medical records – handwritten note of appointment - 12_04_2013",
+    "path": "documents/evidence-library/NHST-00988_0139- Extract from medical records - handwritten note of appointment - 12_04_2013.pdf",
+    "sha256": "2fb967e82f1ed906c8daaa2c47fe8fee642503556534b0bdff133581e2261477",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-009880139-extract-medical-records-handwritten-note-appointment-12042013"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00988_0180-%20Letter%20from%20%20Mr%20C%20Ferris%20%28Cupar%20Health%20Centre%29%20to%20Mr%20Eljamel%20%28Consultant%20Neurosurgeon%20NHS%20Tayside%29%20-%20symptoms%20ongoing%20and%20seeking%20review%20of%20Patient%20-%2019_03_2013.pdf": {
+    "bytes": 94594,
+    "first_seen": "2026-12-14T18:57:23+00:00",
+    "last_modified": "Fri, 11 Dec 2026 13:20:03 GMT",
+    "link_text": "NHST-00988_0180- Letter from  Mr C Ferris (Cupar Health Centre) to Mr Eljamel (Consultant Neurosurgeon NHS Tayside) - symptoms ongoing and seeking review of Patient - 19_03_2013",
+    "path": "documents/evidence-library/NHST-00988_0180- Letter from Mr C Ferris (Cupar Health Centre) to Mr Eljamel (Consultant Neurosurgeon NHS Tayside) - symptoms ongoing and seeking review of Patient - 19_03_2013.pdf",
+    "sha256": "ada30fc8378f156cd4e9a407dbd73c95b4cc6b2086db43eb644bf5b2388746ad",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-009880180-letter-mr-c-ferris-cupar-health-centre-mr-eljamel-consultant-neurosurgeon"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00988_0234-%20MRI%20Radiology%20Report%20-%20MRI%20Spine%20lumbar%20and%20sacral%20-%2025_02_2013.pdf": {
+    "bytes": 122072,
+    "first_seen": "2026-12-14T18:57:24+00:00",
+    "last_modified": "Fri, 11 Dec 2026 13:18:04 GMT",
+    "link_text": "NHST-00988_0234- MRI Radiology Report - MRI Spine lumbar and sacral - 25_02_2013",
+    "path": "documents/evidence-library/NHST-00988_0234- MRI Radiology Report - MRI Spine lumbar and sacral - 25_02_2013.pdf",
+    "sha256": "9c7eafcdb072ce872ccbfd0612eeca33f21b572dd2de517945713c2ebb320c2e",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-009880234-mri-radiology-report-mri-spine-lumbar-and-sacral-25022013"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00988_0235-0236%20-%20Radiology%20Report%20-%20MRI%20Spine%20lumbar%20and%20sacral%20-%2025_02_2013.pdf": {
+    "bytes": 182643,
+    "first_seen": "2026-12-14T18:57:24+00:00",
+    "last_modified": "Fri, 11 Dec 2026 12:33:01 GMT",
+    "link_text": "NHST-00988_0235-0236 - Radiology Report - MRI Spine lumbar and sacral - 25_02_2013",
+    "path": "documents/evidence-library/NHST-00988_0235-0236 - Radiology Report - MRI Spine lumbar and sacral - 25_02_2013.pdf",
+    "sha256": "4cc898dbcb1ce4cc2e4dc570bc1ddbbdafd8dfc497bf759997d20f3f90576c38",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-009880235-0236-radiology-report-mri-spine-lumbar-and-sacral-25022013"
+  },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-01365_0001-0004%20-%20Patient%20Operation%20Notes%20-%2017_10_2008%20-%2027_08_2009%C2%A0.pdf": {
     "bytes": 337745,
     "first_seen": "2026-12-11T18:57:18+00:00",
@@ -2050,6 +2176,15 @@
     "path": "documents/evidence-library/NHST-01365_0001-0004 - Patient Operation Notes - 17_10_2008 - 27_08_2009_.pdf",
     "sha256": "5fa560790eee0a2b87fece305964865b4664494f0fe726f8d4c1b14f07aa1e11",
     "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-01365-0001-0004-patient-operation-notes-17102008-27082009"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-01382_0001-0004-%20%20Patient%20Operation%20Procedure%20Notes%20-%2017_05_2010%20-%2012_10_2012.pdf": {
+    "bytes": 363385,
+    "first_seen": "2026-12-14T18:57:25+00:00",
+    "last_modified": "Fri, 11 Dec 2026 13:14:20 GMT",
+    "link_text": "NHST-01382_0001-0004-  Patient Operation Procedure Notes - 17_05_2010 - 12_10_2012",
+    "path": "documents/evidence-library/NHST-01382_0001-0004- Patient Operation Procedure Notes - 17_05_2010 - 12_10_2012.pdf",
+    "sha256": "2fc3597fd4f05fd9c65f1319d5b9b9c07ae092e191a5209ad67fb07b6b41a542",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-013820001-0004-patient-operation-procedure-notes-17052010-12102012"
   },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-02363%20-%20NHST%20-%20Patient%20Surgery%20Record%20-%20syringo-pleural%20shunt%20insertion%20-%2002_08_1996.pdf": {
     "bytes": 172171,
@@ -2266,6 +2401,42 @@
     "path": "documents/evidence-library/R0019-00004_0305 Letter from Mr Eljamel (Consultant Neurosurgeon) to GP ( Arbroath Medical Centre ) prior to first surgery - 03-04-2003.pdf",
     "sha256": "1b30381f796a9ce7fb6017e08ba933d5f3c12e7299f970b5816d7114736529ff",
     "source_page": "https://www.eljamelinquiry.scot/evidence/r0019-000040305-letter-mr-eljamel-consultant-neurosurgeon-dr-mckay-gp-arbroath-medical"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0028-00001%20-%20Applicant%20Statement%20of%20Judith%20Welch%20-%2004_09_2026.pdf": {
+    "bytes": 625802,
+    "first_seen": "2026-12-14T18:57:26+00:00",
+    "last_modified": "Fri, 11 Dec 2026 12:57:18 GMT",
+    "link_text": "R0028-00001 - Applicant Statement of Judith Welch - 04_09_2026",
+    "path": "documents/evidence-library/R0028-00001 - Applicant Statement of Judith Welch - 04_09_2026.pdf",
+    "sha256": "6852e40fa0508e0360213cc012f162228b1797570dd3e87ae57de5122613c7df",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0028-00001-applicant-statement-judith-welch-04092026"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0028-00003%20-%20Letter%20from%20David%20Mowle%20%28Consultant%20Neurosurgeon%2CNHS%20Tayside%29%20to%20Judith%20Welch%20%28Patient%29%20-%20regarding%20follow-up%20to%20meeting%2C%20ongoing%20concerns%20-%2003_06_2015.pdf": {
+    "bytes": 705802,
+    "first_seen": "2026-12-14T18:57:27+00:00",
+    "last_modified": "Fri, 11 Dec 2026 13:11:55 GMT",
+    "link_text": "R0028-00003 - Letter from David Mowle (Consultant Neurosurgeon,NHS Tayside) to Judith Welch (Patient) - regarding follow-up to meeting, ongoing concerns - 03_06_2015",
+    "path": "documents/evidence-library/R0028-00003 - Letter from David Mowle (Consultant Neurosurgeon,NHS Tayside) to Judith Welch (Patient) - regarding follow-up to meeting, ongoing concerns - 03_06_2015.pdf",
+    "sha256": "cad1301486ae286124272846990d24acb92587e842c8ff60b6073585c6367f0f",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0028-00003-letter-david-mowle-consultant-neurosurgeon-nhs-tayside-judith-welch-patient"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0028-00004%20-%20Letter%20from%20Mr%20Eljamel%20%28Consultant%20Neurosurgeon%2C%20NHS%20Tayside%29%20to%20Judith%20Welch%20%28Patient%29%20-%20regarding%20MRI%20scan%20results%20-%2012_03_2013%20-.pdf": {
+    "bytes": 528403,
+    "first_seen": "2026-12-14T18:57:27+00:00",
+    "last_modified": "Fri, 11 Dec 2026 15:34:28 GMT",
+    "link_text": "R0028-00004 - Letter from Mr Eljamel (Consultant Neurosurgeon, NHS Tayside) to Judith Welch (Patient) - regarding MRI scan results - 12_03_2013 -",
+    "path": "documents/evidence-library/R0028-00004 - Letter from Mr Eljamel (Consultant Neurosurgeon, NHS Tayside) to Judith Welch (Patient) - regarding MRI scan results - 12_03_2013 -.pdf",
+    "sha256": "8f68e6a347aa6c31c437217ee3aaa55771833231e131057f212e5d50e74e2605",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0028-00004-letter-mr-eljamel-consultant-neurosurgeon-nhs-tayside-judith-welch-patient"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0028-00006%20-%20Letter%20from%20Mr%20Eljamel%20%28NHS%20Tayside%29%20to%20Judith%20Welch%20%28Patient%29%20-%20regarding%20assessment%20outcome%20and%20possibility%20of%20further%20surgery%20-%2018_04_2013.pdf": {
+    "bytes": 538411,
+    "first_seen": "2026-12-14T18:57:28+00:00",
+    "last_modified": "Fri, 11 Dec 2026 15:43:35 GMT",
+    "link_text": "R0028-00006 - Letter from Mr Eljamel (NHS Tayside) to Judith Welch (Patient) - regarding assessment outcome and possibility of further surgery - 18_04_2013",
+    "path": "documents/evidence-library/R0028-00006 - Letter from Mr Eljamel (NHS Tayside) to Judith Welch (Patient) - regarding assessment outcome and possibility of further surgery - 18_04_2013.pdf",
+    "sha256": "76d31037da1458746131f599d09c2c5350a276090682a85233df398d7347be42",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0028-00006-letter-mr-eljamel-consultant-neurosurgeon-nhs-tayside-judith-welch-patient"
   },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0216-00012%20-%20Applicant%20Statement%20of%20Alan%20Ogilvie%20-%2027_10_2026.pdf": {
     "bytes": 1208216,
