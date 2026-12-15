@@ -2060,6 +2060,33 @@
     "sha256": "44c036259ff5142aded68c8cc99df1b53b771c3b6dca08be06d755ca66990e9e",
     "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-006460030-letter-mr-canty-neurosurgerynhs-tayside-mr-c-ferris-cupar-health-centre"
   },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00724_0034-0035%20-NHS%20Tayside%20Biopsy%20report%20%E2%80%93%2012_03_2010%C2%A0.pdf": {
+    "bytes": 230213,
+    "first_seen": "2026-12-15T18:57:34+00:00",
+    "last_modified": "Tue, 15 Dec 2026 13:37:28 GMT",
+    "link_text": "NHST-00724_0034-0035 -NHS Tayside Biopsy report – 12_03_2010",
+    "path": "documents/evidence-library/NHST-00724_0034-0035 -NHS Tayside Biopsy report - 12_03_2010_.pdf",
+    "sha256": "27bd97638625702f67bb71fb18f06688c2c0a48177e1d96c92aedaa2b449f2c2",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-007240034-0035-nhs-tayside-biopsy-report-12032010"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00724_0134%20-NHS%20Tayside%20Radiology%20Report%20-%20MRI%20Head%20%E2%80%93%2019_10_2012%C2%A0.pdf": {
+    "bytes": 131304,
+    "first_seen": "2026-12-15T18:57:35+00:00",
+    "last_modified": "Tue, 15 Dec 2026 14:22:23 GMT",
+    "link_text": "NHST-00724_0134 -NHS Tayside Radiology Report - MRI Head – 19_10_2012",
+    "path": "documents/evidence-library/NHST-00724_0134 -NHS Tayside Radiology Report - MRI Head - 19_10_2012_.pdf",
+    "sha256": "fb16dfd8301bd4a0c4fed518232636744127ff8829d9eeedbdeb09a972aaa4c9",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-007240134-nhs-tayside-radiology-report-mri-head-19102012"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00758-0020-0021%20-%20Letter%20from%20Dr%20Kameda-Smith%20%28Neurosurgery%2C%20NHS%20Tayside%29%20to%20Dr%20RA%20Leese%20%28GP%2C%20Muirhead%20Medical%20Centre%29%20-%20regarding%20admission%20dated%2015_08_2012%20-%2022_11_2012%C2%A0.pdf": {
+    "bytes": 668905,
+    "first_seen": "2026-12-15T18:57:35+00:00",
+    "last_modified": "Tue, 15 Dec 2026 14:26:25 GMT",
+    "link_text": "NHST-00758-0020-0021 - Letter from Dr Kameda-Smith (Neurosurgery, NHS Tayside) to Dr RA Leese (GP, Muirhead Medical Centre) - regarding admission dated 15_08_2012 - 22_11_2012",
+    "path": "documents/evidence-library/NHST-00758-0020-0021 - Letter from Dr Kameda-Smith (Neurosurgery, NHS Tayside) to Dr RA Leese (GP, Muirhead Medical Centre) - regarding admission dated 15_08_2012 - 22_11_2012_.pdf",
+    "sha256": "b3384c41424e214648b7563d3dd9d1b94691369a5cb7643d1f9fb988444b58ca",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-007580020-letter-dr-kameda-smith-neurosurgery-nhs-tayside-dr-ra-leese-gp-muirhead"
+  },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00759_0054%20-%20%20Letter%20from%20Mr%20Mowle%20%28Neurosurgeon%29%20to%20Mr%20Vile%20-%2015_08_2017.pdf": {
     "bytes": 260274,
     "first_seen": "2026-12-08T18:53:29+00:00",
@@ -2221,6 +2248,15 @@
     "path": "documents/evidence-library/NHST-05303_1177 - Letter from Patient to Mr Eljamel- confirming would like to proceed with back surgery - 31_10_1997.pdf",
     "sha256": "1400378077a0f3cbe4581cde96ca456bca4736aacc066d8886ac326ba1fb1d12",
     "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-053031177-letter-patient-r0530-mr-eljamel-consultant-neurosurgeon-nhs-tayside"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST_00758_0015%20-%20Letter%20from%20Mr%20Canty%20%28Neurosurgery%2C%20NHS%20Tayside%29%20to%20Dr%20RA%20Leese%20%28GP%2C%20Muirhead%20Medical%20Centre%29%20-%20regarding%20admission%20dated%2023_08_2012%20-%2003_09_2012.pdf": {
+    "bytes": 668474,
+    "first_seen": "2026-12-15T18:57:36+00:00",
+    "last_modified": "Tue, 15 Dec 2026 14:15:03 GMT",
+    "link_text": "NHST_00758_0015 - Letter from Mr Canty (Neurosurgery, NHS Tayside) to Dr RA Leese (GP, Muirhead Medical Centre) - regarding admission dated 23_08_2012 - 03_09_2012",
+    "path": "documents/evidence-library/NHST_00758_0015 - Letter from Mr Canty (Neurosurgery, NHS Tayside) to Dr RA Leese (GP, Muirhead Medical Centre) - regarding admission dated 23_08_2012 - 03_09_2012.pdf",
+    "sha256": "869924f7ebf770e20f05fba8865ca51ef7f5778b168c2b62e213a7a105f5696f",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-007580015-letter-mr-canty-neurosurgery-nhs-tayside-dr-ra-leese-gp-muirhead-medical"
   },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0016-00002_0041%20-%20Letter%20from%20Mr%20Eljamel%20to%20Patient%20GP-%20patient%20reviewed%20in%20clinic%20and%20discharging%20from%20neurosurgery%20perspective%20%E2%80%93%2016_10_2009%C2%A0.pdf": {
     "bytes": 110497,
@@ -2906,6 +2942,141 @@
     "sha256": "49de30970153b11f3fa7cd8cef4e34054625e9bc459e6468a503da3ef625dbc5",
     "source_page": "https://www.eljamelinquiry.scot/evidence/r0413-00054-nhs-tayside-spreadsheet-entry-relating-data-breach-15022024"
   },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0444-00011%20-%20%20%20Applicant%20Statement%20of%20Sine%20Stirling-%2009_10_2026.pdf": {
+    "bytes": 1271660,
+    "first_seen": "2026-12-15T18:57:37+00:00",
+    "last_modified": "Tue, 15 Dec 2026 13:30:08 GMT",
+    "link_text": "R0444-00011 -   Applicant Statement of Sine Stirling- 09_10_2026",
+    "path": "documents/evidence-library/R0444-00011 - Applicant Statement of Sine Stirling- 09_10_2026.pdf",
+    "sha256": "45391819fc02ea879a875aaf03ef2acba2e562da13797c0cfbd6ceaacbe9a239",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0444-00011-applicant-statement-sine-stirling-dated-09102026"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0444-00015%20-%20Handwritten%20hospital%20notes%20written%20by%20Dr%20Eljamel%20%28Consultant%20Neurosurgeon%2C%20Ninewells%20Hospital%29%20-%20regarding%20applicant%20admission%20-%2021_02_2010.pdf": {
+    "bytes": 164367,
+    "first_seen": "2026-12-15T18:57:38+00:00",
+    "last_modified": "Tue, 15 Dec 2026 13:34:23 GMT",
+    "link_text": "R0444-00015 - Handwritten hospital notes written by Dr Eljamel (Consultant Neurosurgeon, Ninewells Hospital) - regarding applicant admission - 21_02_2010",
+    "path": "documents/evidence-library/R0444-00015 - Handwritten hospital notes written by Dr Eljamel (Consultant Neurosurgeon, Ninewells Hospital) - regarding applicant admission - 21_02_2010.pdf",
+    "sha256": "eec5920babd18b5d890001eddcb8801bb4900efc2289bf2822869083b9d9ff1b",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0444-00015-handwritten-hospital-notes-written-dr-eljamel-consultant-neurosurgeon"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0444-00019%20Letter%20from%20Dr%20Wallace%20%28GP%2C%20Muirhead%20Medical%20Centre%29%20to%20Dr%20Eljamel-%20regarding%20deterioration%20in%20Applicant%27s%20condition%20-%2014_04_2010.pdf": {
+    "bytes": 730973,
+    "first_seen": "2026-12-15T18:57:38+00:00",
+    "last_modified": "Tue, 15 Dec 2026 13:43:38 GMT",
+    "link_text": "R0444-00019 Letter from Dr Wallace (GP, Muirhead Medical Centre) to Dr Eljamel- regarding deterioration in Applicant's condition - 14_04_2010",
+    "path": "documents/evidence-library/R0444-00019 Letter from Dr Wallace (GP, Muirhead Medical Centre) to Dr Eljamel- regarding deterioration in Applicant's condition - 14_04_2010.pdf",
+    "sha256": "8a686bc03fe84ad0d71264a0304896d3efe438308f35694f5f8b38f62219ce14",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0444-00019-letter-dr-wallace-gp-muirhead-medical-centre-dr-eljamel-consultant"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0444-00020%20-NHS%20Tayside%20Clinical%20Report%20-%20Examination%20MRI%20Scan%20Head%20-%2026_03_2010.pdf": {
+    "bytes": 161566,
+    "first_seen": "2026-12-15T18:57:39+00:00",
+    "last_modified": "Tue, 15 Dec 2026 13:39:59 GMT",
+    "link_text": "R0444-00020 -NHS Tayside Clinical Report - Examination MRI Scan Head - 26_03_2010",
+    "path": "documents/evidence-library/R0444-00020 -NHS Tayside Clinical Report - Examination MRI Scan Head - 26_03_2010.pdf",
+    "sha256": "61d283eaa989bf5b2e0272650d339e08c4a5cb7b56328e6b14c47542d9ec5048",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0444-000200001-nhs-tayside-clinical-report-examination-mri-scan-head-26032010"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0444-00021-NHS%20Tayside%20Discharge%20Notification%20and%20Prescription%20form%20sent%20to%20Dr%20Harold%20%28GP%2C%20Muirhead%20Medical%20Centre%29%20-%20regarding%20Diagnosis%20-%2023_04_2010.pdf": {
+    "bytes": 136753,
+    "first_seen": "2026-12-15T18:57:40+00:00",
+    "last_modified": "Tue, 15 Dec 2026 13:54:44 GMT",
+    "link_text": "R0444-00021-NHS Tayside Discharge Notification and Prescription form sent to Dr Harold (GP, Muirhead Medical Centre) - regarding Diagnosis - 23_04_2010",
+    "path": "documents/evidence-library/R0444-00021-NHS Tayside Discharge Notification and Prescription form sent to Dr Harold (GP, Muirhead Medical Centre) - regarding Diagnosis - 23_04_2010.pdf",
+    "sha256": "d7f8f4f223713a2c74d0426e95536641daa2f44a5bdf1c50c429d83a768a0353",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0444-00021-nhs-tayside-discharge-notification-and-prescription-form-sent-dr-harold-gp"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0444-00022_00001%20-%20Extract%20from%20Handwritten%20hospital%20notes%20written%20by%20Mr%20Eljamel%20%28Consultant%20Neurosurgeon%2C%20Ninewells%20Hospital%29%20-%2015_4_2010%20to%2001_05_2011_0.pdf": {
+    "bytes": 221510,
+    "first_seen": "2026-12-15T18:57:40+00:00",
+    "last_modified": "Tue, 15 Dec 2026 15:07:17 GMT",
+    "link_text": "R0444-00022_00001 - Extract from Handwritten hospital notes written by Mr Eljamel (Consultant Neurosurgeon, Ninewells Hospital) - 15_4_2010 to 01_05_2011",
+    "path": "documents/evidence-library/R0444-00022_00001 - Extract from Handwritten hospital notes written by Mr Eljamel (Consultant Neurosurgeon, Ninewells Hospital) - 15_4_2010 to 01_05_2011_0.pdf",
+    "sha256": "546bdea1c7c625b2ba05c8cb6e7c4a100f7c4d30338362efb75039d1830cf40c",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0444-0002200001-extract-handwritten-hospital-notes-written-mr-eljamel-consultant"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0444-00022_00004%20-%20Extract%20from%20Handwritten%20hospital%20notes%20written%20by%20Mr%20Eljamel%20%28Consultant%20Neurosurgeon%2C%20Ninewells%20Hospital%29%20-%2015_4_2010%20to%2001_05_2011.pdf": {
+    "bytes": 275155,
+    "first_seen": "2026-12-15T18:57:41+00:00",
+    "last_modified": "Tue, 15 Dec 2026 13:50:46 GMT",
+    "link_text": "R0444-00022_00004 - Extract from Handwritten hospital notes written by Mr Eljamel (Consultant Neurosurgeon, Ninewells Hospital) - 15_4_2010 to 01_05_2011",
+    "path": "documents/evidence-library/R0444-00022_00004 - Extract from Handwritten hospital notes written by Mr Eljamel (Consultant Neurosurgeon, Ninewells Hospital) - 15_4_2010 to 01_05_2011.pdf",
+    "sha256": "dc03cbcbe50fc0c1940ec6f81f00b1aa3e3549b118eabb8624c558d9ebbc52c8",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0444-0002200004-extract-handwritten-hospital-notes-written-mr-eljamel-consultant"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0444-00023%20-%20Letter%20from%20Mr%20Dambatta%20%28%20Neurosurgery%2C%20Ninewells%20Hospital%29%20to%20Dr%20D%20Wallace%20%28GP%2C%20Murihead%20Medical%20Centre%29%20-%20regarding%20clinic%20assessment%20%20-%2014_06_2010.pdf": {
+    "bytes": 681359,
+    "first_seen": "2026-12-15T18:57:42+00:00",
+    "last_modified": "Tue, 15 Dec 2026 14:00:14 GMT",
+    "link_text": "R0444-00023 - Letter from Mr Dambatta ( Neurosurgery, Ninewells Hospital) to Dr D Wallace (GP, Murihead Medical Centre) - regarding clinic assessment  - 14_06_2010",
+    "path": "documents/evidence-library/R0444-00023 - Letter from Mr Dambatta ( Neurosurgery, Ninewells Hospital) to Dr D Wallace (GP, Murihead Medical Centre) - regarding clinic assessment - 14_06_2010.pdf",
+    "sha256": "5dd670df1d7c53551e9734ae2e4f88220b2778c8b0ca0dc4a79b5cb8babd1041",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0444-00023-letter-mr-dambatta-honorary-spr-neurosurgery-ninewells-hospital-dr-d-wallace"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0444-00025%20-Letter%20from%20Dr%20Eljamel%20%28Consultant%20Neurosurgeon%2C%20Ninewells%20Hospital%29%20to%20Dr%20Leese%20%28GP%2C%20Muirhead%20Medical%20Centre%29%20-%20advising%20Applicant%20tumour%20benign%20-%2008_03_2011.pdf": {
+    "bytes": 80383,
+    "first_seen": "2026-12-15T18:57:43+00:00",
+    "last_modified": "Tue, 15 Dec 2026 14:03:12 GMT",
+    "link_text": "R0444-00025 -Letter from Dr Eljamel (Consultant Neurosurgeon, Ninewells Hospital) to Dr Leese (GP, Muirhead Medical Centre) - advising Applicant tumour benign - 08_03_2011",
+    "path": "documents/evidence-library/R0444-00025 -Letter from Dr Eljamel (Consultant Neurosurgeon, Ninewells Hospital) to Dr Leese (GP, Muirhead Medical Centre) - advising Applicant tumour benign - 08_03_2011.pdf",
+    "sha256": "5ad24473725dfbcd8b8d3b7a1b672207ef61f78cc81f559c1a3bdab18882bcf5",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0444-00025-letter-dr-eljamel-consultant-neurosurgeon-ninewells-hospital-dr-leese-gp"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0444-00027_0002-0004%20-%20Extract%20from%20handwritten%20NHS%20Hospital%20records%20-%2023_08_2012%20-%2015_10_2012.pdf": {
+    "bytes": 750605,
+    "first_seen": "2026-12-15T18:57:43+00:00",
+    "last_modified": "Tue, 15 Dec 2026 14:07:51 GMT",
+    "link_text": "R0444-00027_0002-0004 - Extract from handwritten NHS Hospital records - 23_08_2012 - 15_10_2012",
+    "path": "documents/evidence-library/R0444-00027_0002-0004 - Extract from handwritten NHS Hospital records - 23_08_2012 - 15_10_2012.pdf",
+    "sha256": "3f8aa3f9879153ce59b9160d745dbc6222634cae7c7b208f46e8e93bcdfdf769",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0444-000270002-0004-extract-handwritten-nhs-hospital-records-23082012-15102012"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0444-00031-00011%20-%20Extract%20from%20%20handwritten%20NHS%20Hospital%20records%20-%2026_08_2012%20-%2007_11_2012.pdf": {
+    "bytes": 214496,
+    "first_seen": "2026-12-15T18:57:44+00:00",
+    "last_modified": "Tue, 15 Dec 2026 14:19:38 GMT",
+    "link_text": "R0444-00031-00011 - Extract from  handwritten NHS Hospital records - 26_08_2012 - 07_11_2012",
+    "path": "documents/evidence-library/R0444-00031-00011 - Extract from handwritten NHS Hospital records - 26_08_2012 - 07_11_2012.pdf",
+    "sha256": "f095ab7ef40521b444f3031aa339dfba290f4bc5ce23ed525bac58b7dacabbc6",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0444-00031-00011-extract-handwritten-nhs-hospital-records-26082012-07112012"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0444-00031_00002%20-%20Extract%20from%20handwritten%20NHS%20Hospital%20records%20-%2026_08_2012%20-%2007_11_2012.pdf": {
+    "bytes": 224252,
+    "first_seen": "2026-12-15T18:57:45+00:00",
+    "last_modified": "Tue, 15 Dec 2026 14:17:38 GMT",
+    "link_text": "R0444-00031_00002 - Extract from handwritten NHS Hospital records - 26_08_2012 - 07_11_2012",
+    "path": "documents/evidence-library/R0444-00031_00002 - Extract from handwritten NHS Hospital records - 26_08_2012 - 07_11_2012.pdf",
+    "sha256": "99103ff0a22200d94a88f594ff37beb6f2d67c0d2baf69b9270a71fc7c2ea54e",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0444-0003100002-extract-handwritten-nhs-hospital-records-26082012-07112012"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0444-00034%20-%20Letter%20from%20Mr%20Canty%20to%20Dr%20D%20Wallace%20%28GP%2C%20Muirhead%20Medical%20Centre%29%2C%20regarding%20Applicant%20admission%20to%20Ninewells%20Hospital%20as%20emergency%20-%2023_01_2013.pdf": {
+    "bytes": 217083,
+    "first_seen": "2026-12-15T18:57:45+00:00",
+    "last_modified": "Tue, 15 Dec 2026 14:30:16 GMT",
+    "link_text": "R0444-00034 - Letter from Mr Canty to Dr D Wallace (GP, Muirhead Medical Centre), regarding Applicant admission to Ninewells Hospital as emergency - 23_01_2013",
+    "path": "documents/evidence-library/R0444-00034 - Letter from Mr Canty to Dr D Wallace (GP, Muirhead Medical Centre), regarding Applicant admission to Ninewells Hospital as emergency - 23_01_2013.pdf",
+    "sha256": "5118c968425be7f15474f1965cd0134798818994311aa51bc14eafa20e188997",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0444-00034-letter-mr-canty-st3-neurosurgery-ninewells-hospital-dr-d-wallace-gp-muirhead"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0444-00035-%20Letter%20from%20Mr%20Eljamel%20to%20Dr%20D%20Wallace%20%28GP%2C%20Murihead%20Medical%20Centre%29%20-%20regarding%20follow-up%20from%20seeing%20Applicant%20in%20clinic%20-%2008_02_2013.pdf": {
+    "bytes": 148761,
+    "first_seen": "2026-12-15T18:57:46+00:00",
+    "last_modified": "Tue, 15 Dec 2026 14:33:00 GMT",
+    "link_text": "R0444-00035- Letter from Mr Eljamel to Dr D Wallace (GP, Murihead Medical Centre) - regarding follow-up from seeing Applicant in clinic - 08_02_2013",
+    "path": "documents/evidence-library/R0444-00035- Letter from Mr Eljamel to Dr D Wallace (GP, Murihead Medical Centre) - regarding follow-up from seeing Applicant in clinic - 08_02_2013.pdf",
+    "sha256": "90cc6189661b45a946eab84dec65890b4b8606c12d01936c1384d3d17bec8921",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0444-00035-letter-mr-eljamel-consultant-neurosurgeon-ninewells-hospital-dr-d-wallace-gp"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0444-00038%20-%20Letter%20from%20Mr%20Canty%20to%20Dr%20D%20Wallace%20%28GP%2C%20Muirhead%20Medical%20Practice%29%20-%20regarding%20Applicant%27s%20admission%20to%20Ninewells%20Hospital%2C%20to%20be%20assessed%20in%20clinic%20-%2022-14-2013.pdf": {
+    "bytes": 266090,
+    "first_seen": "2026-12-15T18:57:47+00:00",
+    "last_modified": "Tue, 15 Dec 2026 14:35:04 GMT",
+    "link_text": "R0444-00038 - Letter from Mr Canty to Dr D Wallace (GP, Muirhead Medical Practice) - regarding Applicant's admission to Ninewells Hospital, to be assessed in clinic - 22-14-2013",
+    "path": "documents/evidence-library/R0444-00038 - Letter from Mr Canty to Dr D Wallace (GP, Muirhead Medical Practice) - regarding Applicant's admission to Ninewells Hospital, to be assessed in clinic - 22-14-2013.pdf",
+    "sha256": "6b8ed9fd68f92cfc6ec1f29db9edce4e4391a9259ec44514034ce65f4fd3d35e",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0444-00038-letter-mr-canty-st3-neurosurgery-ninewells-hospital-dr-d-wallace-gp-muirhead"
+  },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0478-00002_00029%20-%20Extract%20of%20GP%20Records%20-%20Clinical%20Notes%20-%2027_05_99%20to%2030_09_99.pdf": {
     "bytes": 2421677,
     "first_seen": "2026-12-04T16:01:50+00:00",
@@ -3175,6 +3346,15 @@
     "path": "documents/evidence-library/Z0017-00003 - Applicant Statement of Kevin McKay - 17_06_2026.pdf",
     "sha256": "d86b438f01d0aaa71a1c7b858d7bba5091f120bad88da7d250183b045b121606",
     "source_page": "https://www.eljamelinquiry.scot/evidence/z0017-00003-applicant-statement-kevin-mckay-17062026"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/Z0083-00001-%20Witness%20Statement%20of%20Dr%20Kevin%20Stirling%20-%2022%20_10_2026.pdf": {
+    "bytes": 373510,
+    "first_seen": "2026-12-15T18:57:48+00:00",
+    "last_modified": "Tue, 15 Dec 2026 13:26:26 GMT",
+    "link_text": "Z0083-00001- Witness Statement of Dr Kevin Stirling - 22 _10_2026",
+    "path": "documents/evidence-library/Z0083-00001- Witness Statement of Dr Kevin Stirling - 22 _10_2026.pdf",
+    "sha256": "fddfdf136bf9a671945fd70243ea7ae1e3d02fdc72d4114e06c072a137c0a979",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/z0083-00001-section-2-witness-statement-dr-kevin-stirling-dated-22102026"
   },
   "https://www.eljamelinquiry.scot/sites/default/files/my_files/RCSE-00011%20-%20RCSE%20-%20Email%20chain%20from%20Aoife%20O%27Sullivan%20%28RCSEd%29%20to%20Fiona%20Sinclair%20%28RCSEd%29%20-%20discussing%20timeline%20of%20Eljamel%27s%20involvement%20-%2020_05_2014%20to%2027_05_2014.pdf": {
     "bytes": 686005,
