@@ -1799,6 +1799,15 @@
     "sha256": "a59f5f3aefd95cd7135d151113472fb662bbfa58a73284b0b552de7117a2b7a1",
     "source_page": "https://www.eljamelinquiry.scot/hearings/section-2-evidential-hearings-10122026"
   },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/ELJT-00029-Eljamel%20Inquiry%20-%20Transcript%20of%20Section%202%20Hearing%20Day%209%2015-12-2026.pdf": {
+    "bytes": 1336524,
+    "first_seen": "2026-12-16T18:05:05+00:00",
+    "last_modified": "Wed, 16 Dec 2026 14:24:42 GMT",
+    "link_text": "ELJT-00029 - Eljamel Inquiry - Transcript of Section 2 Hearing Day 9 - 15.12.2026 |",
+    "path": "transcripts/ELJT-00029-Eljamel Inquiry - Transcript of Section 2 Hearing Day 9 15-12-2026.pdf",
+    "sha256": "800fde583b5cf7f38b78be51a9004478e283eba77f519a2fe8aa8548598e1f8a",
+    "source_page": "https://www.eljamelinquiry.scot/hearings/section-2-evidential-hearings-15122026"
+  },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-000085_0046%20-%20Patient%20handwritten%20hospital%20neurosurgical%20notes%20-%20%2003_09_1999%20-%2004_09_1999.pdf": {
     "bytes": 285980,
     "first_seen": "2026-12-04T16:01:44+00:00",
@@ -1807,6 +1816,15 @@
     "path": "documents/evidence-library/NHST-000085_0046 - Patient handwritten hospital neurosurgical notes - 03_09_1999 - 04_09_1999.pdf",
     "sha256": "d0b1d21f921b1bc0069a58be619bb102c9602232ad00f8dc1097c72a79af8ab6",
     "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-000850046-patient-handwritten-hospital-neurosurgical-notes-03091999-04101999"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00079_0069-0070%20-%20NHS%20Tayside%20-%20Signed%20Consent%20Form%20for%20Procedure%20by%20Dr%20Eljamel%20%28Consultant%20Neurosurgeon%2C%20NHS%20Tayside%29%20-%2013_10_2010%C2%A0.pdf": {
+    "bytes": 455995,
+    "first_seen": "2026-12-16T18:05:06+00:00",
+    "last_modified": "Wed, 16 Dec 2026 10:00:49 GMT",
+    "link_text": "NHST-00079_0069-0070 - NHS Tayside - Signed Consent Form for Procedure by Dr Eljamel (Consultant Neurosurgeon, NHS Tayside) - 13_10_2010",
+    "path": "documents/evidence-library/NHST-00079_0069-0070 - NHS Tayside - Signed Consent Form for Procedure by Dr Eljamel (Consultant Neurosurgeon, NHS Tayside) - 13_10_2010_.pdf",
+    "sha256": "b13b0c9d42bc1791943b82a94bfc899d1e422f5c744ff81fb6b790cd3a863d2e",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-000790069-0070-nhs-tayside-signed-consent-form-procedure-dr-eljamel-consultant"
   },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00085_0048%20-%20Extract%20of%20Medical%20Notes%20-%20Patient%20Handwritten%20Hospital%20Neurosurgical%20Notes%20-%2005_09_1999%20to%2022_09_1999.pdf": {
     "bytes": 257751,
@@ -1844,6 +1862,24 @@
     "sha256": "d15268027745558cdfacd634f924d9ba2f9ef54a4173a9cc89a8d88456b019cb",
     "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-001230002-operation-note-revision-spinal-cord-simulator-03091999"
   },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00134_0001%20-%20GP%20Referral%20for%20Neurosurgery%20Review%20by%20Dr%20S%20MacFarlane%20%20%28St%20Andrews%20Community%20Hospital%29%20%E2%80%93%2027_07_2010.pdf": {
+    "bytes": 187217,
+    "first_seen": "2026-12-16T18:05:07+00:00",
+    "last_modified": "Wed, 16 Dec 2026 10:09:13 GMT",
+    "link_text": "NHST-00134_0001 - GP Referral for Neurosurgery Review by Dr S MacFarlane  (St Andrews Community Hospital) – 27_07_2010",
+    "path": "documents/evidence-library/NHST-00134_0001 - GP Referral for Neurosurgery Review by Dr S MacFarlane (St Andrews Community Hospital) - 27_07_2010.pdf",
+    "sha256": "526ccd821a91ea8887fcdf4e138f5b4a28d8aecf7f805823344ae3f4a191dc56",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-001340001-gp-referral-neurosurgery-review-dr-s-macfarlane-st-andrews-community"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00134_0003%20-%20GP%20Referral%20for%20Neurosurgery%20Review%20by%20Dr%20S%20MacFarlane%20%28St%20Andrews%20Community%20Hospital%29%20%E2%80%93%2027_07_2010.pdf": {
+    "bytes": 127402,
+    "first_seen": "2026-12-16T18:05:07+00:00",
+    "last_modified": "Wed, 16 Dec 2026 10:11:10 GMT",
+    "link_text": "NHST-00134_0003 - GP Referral for Neurosurgery Review by Dr S MacFarlane (St Andrews Community Hospital) – 27_07_2010",
+    "path": "documents/evidence-library/NHST-00134_0003 - GP Referral for Neurosurgery Review by Dr S MacFarlane (St Andrews Community Hospital) - 27_07_2010.pdf",
+    "sha256": "af12f124e9ff46366ec0e3248a4a936a986ba910655d71318774fc49ddc5ee36",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-001340003-gp-referral-neurosurgery-review-dr-s-macfarlane-st-andrews-community"
+  },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00258%20-%20Patient%20Surgery%20Records%20-%2026_08_1999.pdf": {
     "bytes": 167805,
     "first_seen": "2026-12-03T09:07:11+00:00",
@@ -1852,6 +1888,42 @@
     "path": "documents/evidence-library/NHST-00258 - Patient Surgery Records - 26_08_1999.pdf",
     "sha256": "58754a88c3b98dd5e52bd8bd84b03a2b0742a0ad0431e01b23fcd6ab51a36311",
     "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-002580001-and-nhst-002580002-mr-patient-surgery-records-26081999"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00296_0077%20-%20Handwritten%20letter%20from%20Mr%20Huldal%20to%20Mr%20Eljamel%20%28Consultant%20Neurosurgeon%2C%20NHS%20Tayside%29%20-%20updating%20regarding%20his%20condition%20-%20undated%C2%A0.pdf": {
+    "bytes": 199065,
+    "first_seen": "2026-12-16T18:05:08+00:00",
+    "last_modified": "Tue, 15 Dec 2026 16:08:30 GMT",
+    "link_text": "NHST-00296_0077 - Handwritten letter from Mr Huldal to Mr Eljamel (Consultant Neurosurgeon, NHS Tayside) - updating regarding his condition - undated",
+    "path": "documents/evidence-library/NHST-00296_0077 - Handwritten letter from Mr Huldal to Mr Eljamel (Consultant Neurosurgeon, NHS Tayside) - updating regarding his condition - undated_.pdf",
+    "sha256": "4d4baedf2a311b52d83a512aeb3f86abf27872b6cbe542978b78e323c5cf22f9",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-002960077-handwritten-letter-mr-huldal-mr-eljamel-consultant-neurosurgeon-nhs-tayside"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00296_0079%20-%20Letter%20from%20Mr%20Eljamel%20%28Consultant%20Neurosurgeon%2C%20NHS%20Tayside%29%20to%20Dr%20J%20Church%20%28GP%2C%20Blackfriars%20Medical%20Practice%29%20-%20regarding%20putting%20Mr%20Huldal%20on%20waiting%20list%20for%20procedure%20%E2%80%93%2013_10_2009.pdf": {
+    "bytes": 187932,
+    "first_seen": "2026-12-16T18:05:09+00:00",
+    "last_modified": "Tue, 15 Dec 2026 16:06:09 GMT",
+    "link_text": "NHST-00296_0079 - Letter from Mr Eljamel (Consultant Neurosurgeon, NHS Tayside) to Dr J Church (GP, Blackfriars Medical Practice) - regarding putting Mr Huldal on waiting list for procedure – 13_10_2009",
+    "path": "documents/evidence-library/NHST-00296_0079 - Letter from Mr Eljamel (Consultant Neurosurgeon, NHS Tayside) to Dr J Church (GP, Blackfriars Medical Practice) - regarding putting Mr Huldal on waiting list for procedure - 13_10_2009.pdf",
+    "sha256": "cc325cb7f089c60315ed983f0393c7c7f80bb92c8ae2421b45cb4d7290702707",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-002960079-letter-mr-eljamel-consultant-neurosurgeon-nhs-tayside-dr-j-church-gp"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00296_0080%20-%20Letter%20from%20Jane%20Church%20%28GP%2C%20Blackfriars%20Medical%20Practice%29%20to%20Mr%20Eljamel%20%28Consultant%20Neurosurgeon%2C%20NHS%20Tayside%29%20-%20regarding%20urgent%20appointment%20with%20Mr%20Eljamel%20-%2016_09_2009%C2%A0.pdf": {
+    "bytes": 166620,
+    "first_seen": "2026-12-16T18:05:09+00:00",
+    "last_modified": "Tue, 15 Dec 2026 16:03:41 GMT",
+    "link_text": "NHST-00296_0080 - Letter from Jane Church (GP, Blackfriars Medical Practice) to Mr Eljamel (Consultant Neurosurgeon, NHS Tayside) - regarding urgent appointment with Mr Eljamel - 16_09_2009",
+    "path": "documents/evidence-library/NHST-00296_0080 - Letter from Jane Church (GP, Blackfriars Medical Practice) to Mr Eljamel (Consultant Neurosurgeon, NHS Tayside) - regarding urgent appointment with Mr Eljamel - 16_09_2009_.pdf",
+    "sha256": "2754593541b70f0e4675ddec14b3d1a2a006321f081f3ec19b60a77fb590645e",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-002960080-letter-jane-church-gp-blackfriars-medical-practice-mr-eljamel-consultant"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00296_0084%20-Email%20from%20Mr%20Huldal%20to%20Ms%20Grady%20%28NHS%29%20-%20regarding%20postponing%20surgery%20and%20appointment%20with%20Dr%20Eljamel%20%28Consultant%20Neurosurgeon%2C%20NHS%20Tayside%29%20-%2009_11_2008.pdf": {
+    "bytes": 286377,
+    "first_seen": "2026-12-16T18:05:10+00:00",
+    "last_modified": "Tue, 15 Dec 2026 15:56:55 GMT",
+    "link_text": "NHST-00296_0084 -Email from Mr Huldal to Ms Grady (NHS) - regarding postponing surgery and appointment with Dr Eljamel (Consultant Neurosurgeon, NHS Tayside) - 09_11_2008",
+    "path": "documents/evidence-library/NHST-00296_0084 -Email from Mr Huldal to Ms Grady (NHS) - regarding postponing surgery and appointment with Dr Eljamel (Consultant Neurosurgeon, NHS Tayside) - 09_11_2008.pdf",
+    "sha256": "10e6f61a36869a2971db3962264efdde808ec184da935638ab70bbcbc5d256dc",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-002960084-email-mr-huldal-ms-grady-nhs-tayside-regarding-postponing-surgery-and"
   },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00309_0188%20-%20Letter%20from%20Mr%20Eljamel%20to%20patient%20GP%20%E2%80%93%20recommending%20intensive%20physiotherapy%20for%20patient%20and%20not%20suitable%20for%20further%20surgery%20as%20his%20surgery%20carried%20out%20under%20local%20anaesthesia%20%E2%80%93%2011_05_2009.pdf": {
     "bytes": 109140,
@@ -2473,6 +2545,204 @@
     "path": "documents/evidence-library/R0028-00006 - Letter from Mr Eljamel (NHS Tayside) to Judith Welch (Patient) - regarding assessment outcome and possibility of further surgery - 18_04_2013.pdf",
     "sha256": "76d31037da1458746131f599d09c2c5350a276090682a85233df398d7347be42",
     "source_page": "https://www.eljamelinquiry.scot/evidence/r0028-00006-letter-mr-eljamel-consultant-neurosurgeon-nhs-tayside-judith-welch-patient"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0138-00002%20-%20%20Final%20Applicant%20Statement%20%20-%2007_05_2026.pdf": {
+    "bytes": 878484,
+    "first_seen": "2026-12-16T18:05:11+00:00",
+    "last_modified": "Tue, 15 Dec 2026 14:56:54 GMT",
+    "link_text": "R0138-00002 -  Final Applicant Statement  - 07_05_2026",
+    "path": "documents/evidence-library/R0138-00002 - Final Applicant Statement - 07_05_2026.pdf",
+    "sha256": "09a5773f047d9b7be92897ce607a154f2f651cd33015f3eeab356fc700d4a2d6",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0138-00002-applicant-statement-charles-huldal-r0138-07052026"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0138-00003_0002%20-%20Extract%20-%20Letter%20from%20J%20A%20Dent%20%28Senior%20Orthopaedic%20Lecturer%2C%20NHS%20Tayside%29%20to%20Dr%20L%20Henderson%20%28GP%2C%20Health%20Centre%29%20-%20regarding%20second%20opinion%20-%2022_05_2000.pdf": {
+    "bytes": 1528213,
+    "first_seen": "2026-12-16T18:05:12+00:00",
+    "last_modified": "Tue, 15 Dec 2026 15:26:26 GMT",
+    "link_text": "R0138-00003_0002 - Extract - Letter from J A Dent (Senior Orthopaedic Lecturer, NHS Tayside) to Dr L Henderson (GP, Health Centre) - regarding second opinion - 22_05_2000",
+    "path": "documents/evidence-library/R0138-00003_0002 - Extract - Letter from J A Dent (Senior Orthopaedic Lecturer, NHS Tayside) to Dr L Henderson (GP, Health Centre) - regarding second opinion - 22_05_2000.pdf",
+    "sha256": "7e28d86141e4f79fb4d9dab71055687fa692a8ce91c22602646ed782f997a6e9",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0138-000030002-extract-letter-j-dent-senior-orthopaedic-lecturer-nhs-tayside-dr-l"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0138-00003_0013%20-%20Extract%20-%20Letter%20from%20Mr%20Eljamel%20%28Consultant%20Neurosurgeon%2C%20NHS%20Tayside%29%20to%20Dr%20Jane%20Church%20%28Blackfriars%20Medical%20Practice%29%20-%20regarding%20C%204_5%20and%20C5_6%20disectomy%20-%2010_08_2010.pdf": {
+    "bytes": 2782782,
+    "first_seen": "2026-12-16T18:05:12+00:00",
+    "last_modified": "Tue, 15 Dec 2026 16:54:16 GMT",
+    "link_text": "R0138-00003_0013 - Extract - Letter from Mr Eljamel (Consultant Neurosurgeon, NHS Tayside) to Dr Jane Church (Blackfriars Medical Practice) - regarding C 4_5 and C5_6 disectomy - 10_08_2010",
+    "path": "documents/evidence-library/R0138-00003_0013 - Extract - Letter from Mr Eljamel (Consultant Neurosurgeon, NHS Tayside) to Dr Jane Church (Blackfriars Medical Practice) - regarding C 4_5 and C5_6 disectomy - 10_08_2010.pdf",
+    "sha256": "7310b0c19a00c9505efc0295db27bb80bf97b458d8c60b2caab8ba5583cb78ed",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0138-000030013-extract-letter-mr-eljamel-consultant-neurosurgeon-nhs-tayside-dr-jane"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0138-00003_0014%20-%20Extract%20-%20Admission%20Note%20Extract%20-%2013_10_2010.pdf": {
+    "bytes": 3096928,
+    "first_seen": "2026-12-16T18:05:13+00:00",
+    "last_modified": "Tue, 15 Dec 2026 16:56:34 GMT",
+    "link_text": "R0138-00003_0014 - Extract - Admission Note Extract - 13_10_2010",
+    "path": "documents/evidence-library/R0138-00003_0014 - Extract - Admission Note Extract - 13_10_2010.pdf",
+    "sha256": "e1af1f4d4ff7f4bde8c4e4ecc158a68df37f0aedd92ce5a11d7024f42a3c8405",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0138-000030014-extract-admission-note-extract-13102010"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0138-00003_0015%20-%20Extract%20-%20Medical%20Note%20Extract%20-%2013_10_2010_0.pdf": {
+    "bytes": 1199513,
+    "first_seen": "2026-12-16T18:05:14+00:00",
+    "last_modified": "Tue, 15 Dec 2026 16:59:39 GMT",
+    "link_text": "R0138-00003_0015 - Extract - Medical Note Extract - 13_10_2010",
+    "path": "documents/evidence-library/R0138-00003_0015 - Extract - Medical Note Extract - 13_10_2010_0.pdf",
+    "sha256": "d5e55e1721001d7ee30f72ddd578002f610489d3b43cec13f095dc57fe81f6d7",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0138-000030015-extract-medical-note-extract-13102010"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0138-00003_0016%20-%20Extract%20-%20Intraoperative%20Summary%20Sheet%20-%2014_10_2010.pdf": {
+    "bytes": 2406316,
+    "first_seen": "2026-12-16T18:05:15+00:00",
+    "last_modified": "Tue, 15 Dec 2026 17:00:52 GMT",
+    "link_text": "R0138-00003_0016 - Extract - Intraoperative Summary Sheet - 14_10_2010",
+    "path": "documents/evidence-library/R0138-00003_0016 - Extract - Intraoperative Summary Sheet - 14_10_2010.pdf",
+    "sha256": "8f3d17b3878eb14b081b6eb347912f466893b48e57668e049810c1ee46bd52e3",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0138-000030016-extract-intraoperative-summary-sheet-14102010"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0138-00003_0017%20-%20Extract%20-%20Medical%20Record%20Extract%20-%2014_10_2010.pdf": {
+    "bytes": 3071554,
+    "first_seen": "2026-12-16T18:05:15+00:00",
+    "last_modified": "Tue, 15 Dec 2026 17:02:48 GMT",
+    "link_text": "R0138-00003_0017 - Extract - Medical Record Extract - 14_10_2010",
+    "path": "documents/evidence-library/R0138-00003_0017 - Extract - Medical Record Extract - 14_10_2010.pdf",
+    "sha256": "4f08da1ff5ac1d1b69868f28d0ec15fb41f9adaf488c341bd224307cf201a2b1",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0138-000030017-extract-medical-record-extract-14102010"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0138-00003_0018%20-%20Extract%20-%20Discharge%20Notificiation%20and%20Prescription%20Form%20-%2013_10_2010.pdf": {
+    "bytes": 3247478,
+    "first_seen": "2026-12-16T18:05:16+00:00",
+    "last_modified": "Wed, 16 Dec 2026 09:25:55 GMT",
+    "link_text": "R0138-00003_0018 - Extract - Discharge Notificiation and Prescription Form - 13_10_2010",
+    "path": "documents/evidence-library/R0138-00003_0018 - Extract - Discharge Notificiation and Prescription Form - 13_10_2010.pdf",
+    "sha256": "1d5f8e9d71e53742844605baf5ca0e1f45e2833f17fa3dea163b5238424d8781",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0138-000030018-extract-discharge-notificiation-and-prescription-form-13102010"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0138-00003_0019%20-%20Extract%20-%20Letter%20from%20Mr%20Eljamel%20%28Consultant%20Neurosurgeon%2C%20NHS%20Tayside%29%20to%20Dr%20Henderson%20%28GP%2C%20Blackfriars%20Medical%20Practice%29%20-%20regarding%20C5_5%20and%20C5_6%20disc%20replacement%20-%2014_10_2010.pdf": {
+    "bytes": 1954083,
+    "first_seen": "2026-12-16T18:05:17+00:00",
+    "last_modified": "Wed, 16 Dec 2026 09:28:18 GMT",
+    "link_text": "R0138-00003_0019 - Extract - Letter from Mr Eljamel (Consultant Neurosurgeon, NHS Tayside) to Dr Henderson (GP, Blackfriars Medical Practice) - regarding C5_5 and C5_6 disc replacement - 14_10_2010",
+    "path": "documents/evidence-library/R0138-00003_0019 - Extract - Letter from Mr Eljamel (Consultant Neurosurgeon, NHS Tayside) to Dr Henderson (GP, Blackfriars Medical Practice) - regarding C5_5 and C5_6 disc replacement - 14_10_2010.pdf",
+    "sha256": "8a8f5e9022a1243ccb56f1fb76a80c30b60b892a7fbb62f16779f78b817e31aa",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0138-000030019-extract-letter-mr-eljamel-consultant-neurosurgeon-nhs-tayside-dr-henderson"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0138-00003_0021%20-%20Extract%20-%20Letter%20from%20Dr%20Kind%20%28Neurosurgery%2C%20NHS%20Tayside%29%20to%20Dr%20Church%20%28St%20Andrews%20Community%20Hospital%29%20-%20regarding%20Mr%20Huldal%27s%20out%20patient%20clinic%20appointment%20-%2021_03_2011.pdf": {
+    "bytes": 2836715,
+    "first_seen": "2026-12-16T18:05:17+00:00",
+    "last_modified": "Wed, 16 Dec 2026 09:31:03 GMT",
+    "link_text": "R0138-00003_0021 - Extract - Letter from Dr Kind (Neurosurgery, NHS Tayside) to Dr Church (St Andrews Community Hospital) - regarding Mr Huldal's out patient clinic appointment - 21_03_2011",
+    "path": "documents/evidence-library/R0138-00003_0021 - Extract - Letter from Dr Kind (Neurosurgery, NHS Tayside) to Dr Church (St Andrews Community Hospital) - regarding Mr Huldal's out patient clinic appointment - 21_03_2011.pdf",
+    "sha256": "89c2f601c4e0b8d97d438fef328b9638b236b6ad0d67dec7db61157ef4c67c71",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0138-000030021-extract-letter-dr-kind-neurosurgery-nhs-tayside-dr-church-st-andrews"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0138-00003_0022%20-%20Extract%20-%20Letter%20from%20Dr%20S%20MacFarlane%20%28Blackfriars%20Medical%20Practice%29%20to%20Mr%20Huldal%20%5BR0138%5D%20-%20regarding%20Mr%20Eljamel%20long-term%20sickness%20and%20options%20-%2011_11_2013.pdf": {
+    "bytes": 2793338,
+    "first_seen": "2026-12-16T18:05:18+00:00",
+    "last_modified": "Wed, 16 Dec 2026 10:32:12 GMT",
+    "link_text": "R0138-00003_0022 - Extract - Letter from Dr S MacFarlane (Blackfriars Medical Practice) to Mr Huldal [R0138] - regarding Mr Eljamel long-term sickness and options - 11_11_2013",
+    "path": "documents/evidence-library/R0138-00003_0022 - Extract - Letter from Dr S MacFarlane (Blackfriars Medical Practice) to Mr Huldal _R0138_ - regarding Mr Eljamel long-term sickness and options - 11_11_2013.pdf",
+    "sha256": "85b0b7322b65b19cd72feef9c0ee335a33c5da0b315cd85faf0d645208973afc",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0138-000030022-extract-letter-dr-s-macfarlane-blackfriars-medical-practice-mr-huldal"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0138-00003_0024%20-%20Extract%20-%20Letter%20from%20Ms%20Lynn%20Myles%20%28Consultant%20Neurosurgeon%29%20to%20Dr%20MacFarlane%20%28Blackfriars%20Medical%20Practice%29%20-%20regarding%20review%20in%20Spire%20Shawfair%20Clinic%20-%2023_01_2014.pdf": {
+    "bytes": 2742948,
+    "first_seen": "2026-12-16T18:05:19+00:00",
+    "last_modified": "Wed, 16 Dec 2026 09:51:40 GMT",
+    "link_text": "R0138-00003_0024 - Extract - Letter from Ms Lynn Myles (Consultant Neurosurgeon) to Dr MacFarlane (Blackfriars Medical Practice) - regarding review in Spire Shawfair Clinic - 23_01_2014",
+    "path": "documents/evidence-library/R0138-00003_0024 - Extract - Letter from Ms Lynn Myles (Consultant Neurosurgeon) to Dr MacFarlane (Blackfriars Medical Practice) - regarding review in Spire Shawfair Clinic - 23_01_2014.pdf",
+    "sha256": "a174bcc16e76474af9fbac5fcc16255091f9f7511a16705fffbd7000168d1e56",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0138-000030024-extract-letter-ms-lynn-myles-consultant-neurosurgeon-dr-macfarlane"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0138-00003_0029%20-%20Extract%20-%20Letter%20from%20David%20Mowle%20%28Consultant%20Neurosurgeon%2C%20NHS%20Tayside%29%20to%20Dr%20Church%20%28GP%2C%20Blackfriars%20Medical%20Practice%29%20-%20regarding%20review%20of%20Mr%20Huldal%20-%2026_10_2016.pdf": {
+    "bytes": 2536052,
+    "first_seen": "2026-12-16T18:05:20+00:00",
+    "last_modified": "Wed, 16 Dec 2026 09:54:55 GMT",
+    "link_text": "R0138-00003_0029 - Extract - Letter from David Mowle (Consultant Neurosurgeon, NHS Tayside) to Dr Church (GP, Blackfriars Medical Practice) - regarding review of Mr Huldal - 26_10_2016",
+    "path": "documents/evidence-library/R0138-00003_0029 - Extract - Letter from David Mowle (Consultant Neurosurgeon, NHS Tayside) to Dr Church (GP, Blackfriars Medical Practice) - regarding review of Mr Huldal - 26_10_2016.pdf",
+    "sha256": "aa9bb8b8bb33f31e9053099d8499bcbeefd16065de739ce65f1d4c942b1ebbf1",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0138-000030029-extract-letter-david-mowle-consultant-neurosurgeon-nhs-tayside-dr-church"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0138-00003_0047%20-%20Extract%20-%20Letter%20from%20A%20Demetriades%20%28Consultant%20Neurosurgeon%2C%20NHS%20Tayside%29%20to%20Dr%20S%20McFarlane%20%28Blackfriars%20Medical%20Practice%29%20-%20regarding%20multiple%20diagnoses%20-%2018_10_2018.pdf": {
+    "bytes": 2292733,
+    "first_seen": "2026-12-16T18:05:20+00:00",
+    "last_modified": "Wed, 16 Dec 2026 09:57:45 GMT",
+    "link_text": "R0138-00003_0047 - Extract - Letter from A Demetriades (Consultant Neurosurgeon, NHS Tayside) to Dr S McFarlane (Blackfriars Medical Practice) - regarding multiple diagnoses - 18_10_2018",
+    "path": "documents/evidence-library/R0138-00003_0047 - Extract - Letter from A Demetriades (Consultant Neurosurgeon, NHS Tayside) to Dr S McFarlane (Blackfriars Medical Practice) - regarding multiple diagnoses - 18_10_2018.pdf",
+    "sha256": "91f7e31572fe5a05f0180e19ea9d58a4dcdc83709a8fad00f97ced53bce4ada5",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0138-000030047-extract-letter-demetriades-consultant-neurosurgeon-nhs-tayside-dr-s"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0138-0003_0003%20-%20Extract%20-%20Letter%20from%20Mr%20Eljamel%20%28Consultant%20Neurosurgeon%2C%20NHS%20Tayside%29%20to%20Dr%20Lamont%20%28GP%2C%20St%20Andrews%20Health%20Centre%29%20-%20regarding%20referral%20for%20neurosurgical%20opinion%20-%2020_11_2002.pdf": {
+    "bytes": 2773832,
+    "first_seen": "2026-12-16T18:05:21+00:00",
+    "last_modified": "Tue, 15 Dec 2026 15:27:33 GMT",
+    "link_text": "R0138-0003_0003 - Extract - Letter from Mr Eljamel (Consultant Neurosurgeon, NHS Tayside) to Dr Lamont (GP, St Andrews Health Centre) - regarding referral for neurosurgical opinion - 20_11_2002",
+    "path": "documents/evidence-library/R0138-0003_0003 - Extract - Letter from Mr Eljamel (Consultant Neurosurgeon, NHS Tayside) to Dr Lamont (GP, St Andrews Health Centre) - regarding referral for neurosurgical opinion - 20_11_2002.pdf",
+    "sha256": "01a20fd7d128f48f1c395f0bc78ac043810396ef40c797dfd22653766e001a58",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0138-00030003-extract-letter-mr-eljamel-consultant-neurosurgeon-nhs-tayside-dr-lamont-gp"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0138-0003_0006%20-%20Extract%20-%20Letter%20from%20Paul%20French%20%28Neurosurgery%2C%20NHS%20Tayside%29%20to%20Dr%20S%20Wills%20%28GP%2C%20Blackfriars%20Medical%20Practice%29%20-%20regarding%20Right%20C8%20Radiculopathy%20diagnosis%20-%2016_06_2005.pdf": {
+    "bytes": 3005498,
+    "first_seen": "2026-12-16T18:05:22+00:00",
+    "last_modified": "Tue, 15 Dec 2026 15:29:42 GMT",
+    "link_text": "R0138-0003_0006 - Extract - Letter from Paul French (Neurosurgery, NHS Tayside) to Dr S Wills (GP, Blackfriars Medical Practice) - regarding Right C8 Radiculopathy diagnosis - 16_06_2005",
+    "path": "documents/evidence-library/R0138-0003_0006 - Extract - Letter from Paul French (Neurosurgery, NHS Tayside) to Dr S Wills (GP, Blackfriars Medical Practice) - regarding Right C8 Radiculopathy diagnosis - 16_06_2005.pdf",
+    "sha256": "2db6d89acefb2fb48cc6f2f50dc2aa4c7a2156027c476adf79f734ef973ed1b5",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0138-00030006-extract-letter-paul-french-neurosurgery-nhs-tayside-dr-s-wills-gp"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0138-0003_0007%20-%20Extract%20-%20Letter%20from%20Mr%20F%20Aziz%20%28Neurosurgery%2C%20NHS%20Tayside%29%20to%20Dr%20S%20Wills%20%28GP%2C%20Blackfriars%20Medical%20Practice%29%20-%20regarding%20referral%20to%20emergency%20clinic%20-%2005_02_2008.pdf": {
+    "bytes": 2982751,
+    "first_seen": "2026-12-16T18:05:22+00:00",
+    "last_modified": "Tue, 15 Dec 2026 15:35:41 GMT",
+    "link_text": "R0138-0003_0007 - Extract - Letter from Mr F Aziz (Neurosurgery, NHS Tayside) to Dr S Wills (GP, Blackfriars Medical Practice) - regarding referral to emergency clinic - 05_02_2008",
+    "path": "documents/evidence-library/R0138-0003_0007 - Extract - Letter from Mr F Aziz (Neurosurgery, NHS Tayside) to Dr S Wills (GP, Blackfriars Medical Practice) - regarding referral to emergency clinic - 05_02_2008.pdf",
+    "sha256": "d67f73129227cafa71c705213114174fb44f6baa2ddaadc629483d96b0d36852",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0138-00030007-extract-letter-mr-f-aziz-neurosurgery-nhs-tayside-dr-s-wills-gp-blackfriars"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0138-0003_0008%20-%20Extract%20-%20Letter%20from%20Mr%20Eljamel%20%28Consultant%20Neurosurgeon%2C%20NHS%20Tayside%29%20to%20Dr%20S%20Wills%20%28GP%2C%20Blackfriars%20Medical%20Practice%29%20-%20regarding%20neck%20and%20back%20pain%20-12_08_2008.pdf": {
+    "bytes": 1461347,
+    "first_seen": "2026-12-16T18:05:23+00:00",
+    "last_modified": "Tue, 15 Dec 2026 15:39:16 GMT",
+    "link_text": "R0138-0003_0008 - Extract - Letter from Mr Eljamel (Consultant Neurosurgeon, NHS Tayside) to Dr S Wills (GP, Blackfriars Medical Practice) - regarding neck and back pain -12_08_2008",
+    "path": "documents/evidence-library/R0138-0003_0008 - Extract - Letter from Mr Eljamel (Consultant Neurosurgeon, NHS Tayside) to Dr S Wills (GP, Blackfriars Medical Practice) - regarding neck and back pain -12_08_2008.pdf",
+    "sha256": "236279933fb2d11f653948aab3cc36e10bdef5cd8b36a6b346427f2e0b7b220e",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0138-00030008-extract-letter-mr-eljamel-consultant-neurosurgeon-nhs-tayside-dr-s-wills-gp"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0138-0003_0009%20-%20Extract%20-%20Letter%20from%20Mr%20Eljamel%20%28Consultant%20Neurosurgeon%2C%20NHS%20Tayside%29%20to%20Dr%20S%20Wills%20%28GP%2C%20Blackfriars%20Medical%20Practice%29%20-%20regarding%20review%20of%20MRI%20scan%20-%2002_09_2008.pdf": {
+    "bytes": 1619611,
+    "first_seen": "2026-12-16T18:05:24+00:00",
+    "last_modified": "Tue, 15 Dec 2026 15:42:41 GMT",
+    "link_text": "R0138-0003_0009 - Extract - Letter from Mr Eljamel (Consultant Neurosurgeon, NHS Tayside) to Dr S Wills (GP, Blackfriars Medical Practice) - regarding review of MRI scan - 02_09_2008",
+    "path": "documents/evidence-library/R0138-0003_0009 - Extract - Letter from Mr Eljamel (Consultant Neurosurgeon, NHS Tayside) to Dr S Wills (GP, Blackfriars Medical Practice) - regarding review of MRI scan - 02_09_2008.pdf",
+    "sha256": "358a51bc190087a0ee976833359c79d0a93ae5febb5a2e655a3fcd318b96f26c",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0138-00030009-extract-letter-mr-eljamel-consultant-neurosurgeon-nhs-tayside-dr-s-wills-gp"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0138-0003_0010%20-%20Extract%20-%20Letter%20from%20Mr%20Eljamel%20%28Consultant%20Neurosurgeon%2C%20NHS%20Tayside%29%20to%20Dr%20Henderson%20%28GP%2C%20Blackfriars%20Medical%20Practice%29%20-%20regarding%20Mr%20Huldal%20being%20removed%20from%20surgery%20waiting%20list%20-%2024_11_2008.pdf": {
+    "bytes": 1885853,
+    "first_seen": "2026-12-16T18:05:25+00:00",
+    "last_modified": "Wed, 16 Dec 2026 10:17:28 GMT",
+    "link_text": "R0138-0003_0010 - Extract - Letter from Mr Eljamel (Consultant Neurosurgeon, NHS Tayside) to Dr Henderson (GP, Blackfriars Medical Practice) - regarding Mr Huldal being removed from surgery waiting list - 24_11_2008",
+    "path": "documents/evidence-library/R0138-0003_0010 - Extract - Letter from Mr Eljamel (Consultant Neurosurgeon, NHS Tayside) to Dr Henderson (GP, Blackfriars Medical Practice) - regarding Mr Huldal being removed from surgery waiting list - 24_11_2008.pdf",
+    "sha256": "966dc9da6dc9b467ddbed88ff8395f39893dadabe20c00544b0642b3928904b2",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0138-00030010-extract-letter-mr-eljamel-consultant-neurosurgeon-nhs-tayside-dr-henderson"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0138-0003_0011%20-%20Extract%20-%20Letter%20from%20Mr%20Eljamel%20%28Consultant%20Neurosurgeon%2C%20NHS%20Tayside%29%20to%20Mr%20Huldal%20%5BR0138%5D%20-%20regarding%20MRI%20scan%20and%20discharge%20to%20GP%20-%2022_09_09.pdf": {
+    "bytes": 2461530,
+    "first_seen": "2026-12-16T18:05:25+00:00",
+    "last_modified": "Tue, 15 Dec 2026 15:47:47 GMT",
+    "link_text": "R0138-0003_0011 - Extract - Letter from Mr Eljamel (Consultant Neurosurgeon, NHS Tayside) to Mr Huldal [R0138] - regarding MRI scan and discharge to GP - 22_09_09",
+    "path": "documents/evidence-library/R0138-0003_0011 - Extract - Letter from Mr Eljamel (Consultant Neurosurgeon, NHS Tayside) to Mr Huldal _R0138_ - regarding MRI scan and discharge to GP - 22_09_09.pdf",
+    "sha256": "1132f385ff67b274f24fc4067235a4e0d30a264c41e71b8c45961cf8e4b12c21",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0138-00030011-extract-letter-mr-eljamel-consultant-neurosurgeon-nhs-tayside-mr-huldal"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0138-0003_0012%20-%20Extract%20-%20Letter%20from%20Dr%20Eljamel%20%28Consultant%20Neurosurgeon%2C%20NHS%20Tayside%29%20to%20Dr%20J%20Church%20%28GP%2C%20Blackfriars%20Medical%20Practice%29%20-%20regarding%20waiting%20list%20for%20C5_6%20and%20C6_7%20-%2019_10_2009.pdf": {
+    "bytes": 2369731,
+    "first_seen": "2026-12-16T18:05:26+00:00",
+    "last_modified": "Tue, 15 Dec 2026 15:54:19 GMT",
+    "link_text": "R0138-0003_0012 - Extract - Letter from Dr Eljamel (Consultant Neurosurgeon, NHS Tayside) to Dr J Church (GP, Blackfriars Medical Practice) - regarding waiting list for C5_6 and C6_7 - 19_10_2009",
+    "path": "documents/evidence-library/R0138-0003_0012 - Extract - Letter from Dr Eljamel (Consultant Neurosurgeon, NHS Tayside) to Dr J Church (GP, Blackfriars Medical Practice) - regarding waiting list for C5_6 and C6_7 - 19_10_2009.pdf",
+    "sha256": "68fac8bfa63eb96941885f5d41884bcba215dcecd6cf341e6b3fd910e68cd00d",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0138-00030012-extract-letter-dr-eljamel-consultant-neurosurgeon-nhs-tayside-dr-j-church"
   },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0216-00012%20-%20Applicant%20Statement%20of%20Alan%20Ogilvie%20-%2027_10_2026.pdf": {
     "bytes": 1208216,
