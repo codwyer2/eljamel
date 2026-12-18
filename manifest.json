@@ -1862,6 +1862,15 @@
     "sha256": "d15268027745558cdfacd634f924d9ba2f9ef54a4173a9cc89a8d88456b019cb",
     "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-001230002-operation-note-revision-spinal-cord-simulator-03091999"
   },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00126_0001%20-%20Operation%20Note%20by%20Dr%20Eljamel%20%28Consultant%20Neurosurgeon%2C%20NHS%20Tayside%29%20%E2%80%93%20regarding%20C6_7%20Anterior%20Cervical%20Microdiscectomy%20%26%20Disc%20Replacement%20-%2017_11_2011.pdf": {
+    "bytes": 109756,
+    "first_seen": "2026-12-18T17:54:23+00:00",
+    "last_modified": "Fri, 18 Dec 2026 11:20:29 GMT",
+    "link_text": "NHST-00126_0001 - Operation Note by Dr Eljamel (Consultant Neurosurgeon, NHS Tayside) – regarding C6_7 Anterior Cervical Microdiscectomy & Disc Replacement - 17_11_2011",
+    "path": "documents/evidence-library/NHST-00126_0001 - Operation Note by Dr Eljamel (Consultant Neurosurgeon, NHS Tayside) - regarding C6_7 Anterior Cervical Microdiscectomy & Disc Replacement - 17_11_2011.pdf",
+    "sha256": "829e0feed542fd93c4ce808fc18bb32870b0a0a7d90aaf8f9140b7a732d367d5",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-001260001-operation-note-dr-eljamel-consultant-neurosurgeon-nhs-tayside-regarding-c67"
+  },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00134_0001%20-%20GP%20Referral%20for%20Neurosurgery%20Review%20by%20Dr%20S%20MacFarlane%20%20%28St%20Andrews%20Community%20Hospital%29%20%E2%80%93%2027_07_2010.pdf": {
     "bytes": 187217,
     "first_seen": "2026-12-16T18:05:07+00:00",
@@ -1879,6 +1888,15 @@
     "path": "documents/evidence-library/NHST-00134_0003 - GP Referral for Neurosurgery Review by Dr S MacFarlane (St Andrews Community Hospital) - 27_07_2010.pdf",
     "sha256": "af12f124e9ff46366ec0e3248a4a936a986ba910655d71318774fc49ddc5ee36",
     "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-001340003-gp-referral-neurosurgery-review-dr-s-macfarlane-st-andrews-community"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00181_0006-0007%20-%20Letter%20from%20Dr%20Falcone%20%28Research%20Fellow%20in%20Neurosurgery%2C%20NHS%20Tayside%29%20to%20Mr%20Alipour%20%28Consultant%20Orthopaedic%20Surgeon%2C%20NHS%20Tayside%29%20-%20regarding%2016%20November%202011%20admission%20-%2022_11_2011.pdf": {
+    "bytes": 354474,
+    "first_seen": "2026-12-18T17:54:24+00:00",
+    "last_modified": "Fri, 18 Dec 2026 11:40:20 GMT",
+    "link_text": "NHST-00181_0006-0007 - Letter from Dr Falcone (Research Fellow in Neurosurgery, NHS Tayside) to Mr Alipour (Consultant Orthopaedic Surgeon, NHS Tayside) - regarding 16 November 2011 admission - 22_11_2011",
+    "path": "documents/evidence-library/NHST-00181_0006-0007 - Letter from Dr Falcone (Research Fellow in Neurosurgery, NHS Tayside) to Mr Alipour (Consultant Orthopaedic Surgeon, NHS Tayside) - regarding 16 November 2011 admission - 22_11_2011.pdf",
+    "sha256": "801402ed82332288f27fdb840523a62b29acdf3650af2bf778fcc51a5b33cbc5",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-001810006-0007-letter-dr-falcone-research-fellow-neurosurgery-nhs-tayside-mr-alipour"
   },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00258%20-%20Patient%20Surgery%20Records%20-%2026_08_1999.pdf": {
     "bytes": 167805,
@@ -2104,6 +2122,78 @@
     "path": "documents/evidence-library/NHST-00426_0013 - _R0028_ Extract from Combined Complaint File - 23-04-2015.pdf",
     "sha256": "139db9ca92fe11d9d97e5f24196a623f55382e46cc987bd5b04e3314c3d4a597",
     "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-004260013-r0028-extract-combined-complaint-file-23042015"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00428_0001%20-%20NHS%20Tayside%20-%20R0390%20-%20Complaint%20file%20-%2026_08_2014.pdf": {
+    "bytes": 186641,
+    "first_seen": "2026-12-18T17:54:24+00:00",
+    "last_modified": "Fri, 18 Dec 2026 15:39:17 GMT",
+    "link_text": "NHST-00428_0001 - NHS Tayside - R0390 - Complaint file - 26_08_2014",
+    "path": "documents/evidence-library/NHST-00428_0001 - NHS Tayside - R0390 - Complaint file - 26_08_2014.pdf",
+    "sha256": "f9a250d33bd9d35e2e57bb0440a3fed6f674a2c9f0b4a51c27e293b757e126f1",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-004280001-nhs-tayside-r0390-complaint-file-26082014"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00428_0007%20-%20NHS%20Tayside%20-%20R0390%20-%20Complaint%20file%20-%2026_08_2014.pdf": {
+    "bytes": 437762,
+    "first_seen": "2026-12-18T17:54:25+00:00",
+    "last_modified": "Fri, 18 Dec 2026 14:51:09 GMT",
+    "link_text": "NHST-00428_0007 - NHS Tayside - R0390 - Complaint file - 26_08_2014",
+    "path": "documents/evidence-library/NHST-00428_0007 - NHS Tayside - R0390 - Complaint file - 26_08_2014.pdf",
+    "sha256": "79cd60eb5f771a2bbbf53905cc206e33fcc7a1a6b5b181738c8a57bcc7fe2731",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-004280007-nhs-tayside-r0390-complaint-file-26082014"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00428_0013%20-%20NHS%20Tayside%20-%20R0390%20-%20Complaint%20file%20-%2026_08_2014.pdf": {
+    "bytes": 306149,
+    "first_seen": "2026-12-18T17:54:26+00:00",
+    "last_modified": "Fri, 18 Dec 2026 14:59:48 GMT",
+    "link_text": "NHST-00428_0013 - NHS Tayside - R0390 - Complaint file - 26_08_2014",
+    "path": "documents/evidence-library/NHST-00428_0013 - NHS Tayside - R0390 - Complaint file - 26_08_2014.pdf",
+    "sha256": "bd3909d31e4b5c91391a040377ab1bbb454c4ae6e103ddcda48650a3d3ca2e2b",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-004280013-nhs-tayside-r0390-complaint-file-26082014"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00428_0029%20-%20NHS%20Tayside%20-%20R0390%20-%20Complaint%20file%20-%2026_08_2014.pdf": {
+    "bytes": 758987,
+    "first_seen": "2026-12-18T17:54:26+00:00",
+    "last_modified": "Fri, 18 Dec 2026 15:03:47 GMT",
+    "link_text": "NHST-00428_0029 - NHS Tayside - R0390 - Complaint file - 26_08_2014",
+    "path": "documents/evidence-library/NHST-00428_0029 - NHS Tayside - R0390 - Complaint file - 26_08_2014.pdf",
+    "sha256": "37124b8cff30afa9b593407b615bb351f75f8e51fb824a101ef86809d706cbf9",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-004280029-nhs-tayside-r0390-complaint-file-26082014"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00428_0047%20-%20NHS%20Tayside%20-%20R0390%20-%20Complaint%20file%20-%2026_08_2014.pdf": {
+    "bytes": 99381,
+    "first_seen": "2026-12-18T17:54:27+00:00",
+    "last_modified": "Fri, 18 Dec 2026 15:02:28 GMT",
+    "link_text": "NHST-00428_0047 - NHS Tayside - R0390 - Complaint file - 26_08_2014",
+    "path": "documents/evidence-library/NHST-00428_0047 - NHS Tayside - R0390 - Complaint file - 26_08_2014.pdf",
+    "sha256": "3b378b2ec695f9be92759f0bf5d02b936a6fbd96b15c880440a985bb1ee3c80a",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-004280047-nhs-tayside-r0390-complaint-file-26082014"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00428_0053%20-%20NHS%20Tayside%20-%20R0390%20-%20Complaint%20file%20-%2026_08_2014.pdf": {
+    "bytes": 525186,
+    "first_seen": "2026-12-18T17:54:28+00:00",
+    "last_modified": "Fri, 18 Dec 2026 15:05:14 GMT",
+    "link_text": "NHST-00428_0053 - NHS Tayside - R0390 - Complaint file - 26_08_2014",
+    "path": "documents/evidence-library/NHST-00428_0053 - NHS Tayside - R0390 - Complaint file - 26_08_2014.pdf",
+    "sha256": "1a937dbddb71e5a685a07c27eafe7cf7e3c76b883d49226f012c3a53a504bfee",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-004280053-nhs-tayside-r0390-complaint-file-26082014"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00428_0054%20-%20NHS%20Tayside%20-%20R0390%20-%20Complaint%20file%20-%2026_08_2014.pdf": {
+    "bytes": 450479,
+    "first_seen": "2026-12-18T17:54:29+00:00",
+    "last_modified": "Fri, 18 Dec 2026 15:10:32 GMT",
+    "link_text": "NHST-00428_0054 - NHS Tayside - R0390 - Complaint file - 26_08_2014",
+    "path": "documents/evidence-library/NHST-00428_0054 - NHS Tayside - R0390 - Complaint file - 26_08_2014.pdf",
+    "sha256": "72a669481bc4fdf2b3641c28cb7f9bc7779f30af9740694e2b144204ad40c5a2",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-004280054-nhs-tayside-r0390-complaint-file-26082014"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00428_0057%20-%20NHS%20Tayside%20-%20R0390%20-%20Complaint%20file%20-%2026_08_2014.pdf": {
+    "bytes": 476768,
+    "first_seen": "2026-12-18T17:54:30+00:00",
+    "last_modified": "Fri, 18 Dec 2026 15:12:25 GMT",
+    "link_text": "NHST-00428_0057 - NHS Tayside - R0390 - Complaint file - 26_08_2014",
+    "path": "documents/evidence-library/NHST-00428_0057 - NHS Tayside - R0390 - Complaint file - 26_08_2014.pdf",
+    "sha256": "dd3c2d12d74ac9ffd13a091559fd594132c018d9b1c587954a08af6d9f77c724",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-004280057-nhs-tayside-r0390-complaint-file-26082014"
   },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00435%20-%20%5BR0334%5D%20-%20Combined%20Complaint%20File%20-%2023-01-2012.pdf": {
     "bytes": 936049,
@@ -3283,6 +3373,186 @@
     "path": "documents/evidence-library/R0334-00014 - Letter from _Z0084_ to Mr Eljamel (NHS Tayside) - raising concerns about operation, discrepancies and ongoing issues - 29_04_2009.pdf",
     "sha256": "f269108ccdde1c610591fe6210509416da15274d8ed8e0f899e1bdcdfa734adb",
     "source_page": "https://www.eljamelinquiry.scot/evidence/r0334-00014-letter-z0084-mr-eljamel-nhs-tayside-raising-concerns-about-operation"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0390-00017_0018%20-%20Letter%20from%20Dr%20Eljamel%20%28Consultant%20Neurosurgeon%2C%20NHS%20Tayside%29%20to%20Dr%20Susan%20Rowell%20%28GP%2C%20The%20Lomond%20Practice%29%20-%20clear%20to%20go%20back%20to%20work%20-%2018_01_2012.pdf": {
+    "bytes": 715168,
+    "first_seen": "2026-12-18T17:54:30+00:00",
+    "last_modified": "Fri, 18 Dec 2026 14:10:47 GMT",
+    "link_text": "R0390-00017_0018 - Letter from Dr Eljamel (Consultant Neurosurgeon, NHS Tayside) to Dr Susan Rowell (GP, The Lomond Practice) - clear to go back to work - 18_01_2012",
+    "path": "documents/evidence-library/R0390-00017_0018 - Letter from Dr Eljamel (Consultant Neurosurgeon, NHS Tayside) to Dr Susan Rowell (GP, The Lomond Practice) - clear to go back to work - 18_01_2012.pdf",
+    "sha256": "da5c14613f08b5baae20f9c4635de4e7a76c5f5717d4101c59cdd6f29de9fe4c",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0390-000170018-letter-dr-eljamel-consultant-neurosurgeon-nhs-tayside-dr-susan-rowell-gp"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0390-00021%20-%20Applicant%20Statement%20of%20Sharon%20Kirk%20-%2003_04_2026.pdf": {
+    "bytes": 720345,
+    "first_seen": "2026-12-18T17:54:31+00:00",
+    "last_modified": "Fri, 18 Dec 2026 10:08:34 GMT",
+    "link_text": "R0390-00021 - Applicant Statement of Sharon Kirk - 03_04_2026",
+    "path": "documents/evidence-library/R0390-00021 - Applicant Statement of Sharon Kirk - 03_04_2026.pdf",
+    "sha256": "bcc6b1c8c9ca3e650ba17b43f15478a93c0b8da53d5eaec18f9dac9469f028a8",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0390-00021-applicant-statement-sharon-kirk-03042026"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0390-00024%20-%20%20Letter%20from%20Audrey%20Warden%20%28NHS%20Tayside%29%20to%20Sharon%20Kirk%20in%20response%20to%20complaint%20-%20regarding%20neurosurgeon%20advice%20that%20disc%20replacement%20implant%20was%20malpositioned%20-%2008_10_2024.pdf": {
+    "bytes": 490226,
+    "first_seen": "2026-12-18T17:54:32+00:00",
+    "last_modified": "Fri, 18 Dec 2026 15:14:54 GMT",
+    "link_text": "R0390-00024 -  Letter from Audrey Warden (NHS Tayside) to Sharon Kirk in response to complaint - regarding neurosurgeon advice that disc replacement implant was malpositioned - 08_10_2024",
+    "path": "documents/evidence-library/R0390-00024 - Letter from Audrey Warden (NHS Tayside) to Sharon Kirk in response to complaint - regarding neurosurgeon advice that disc replacement implant was malpositioned - 08_10_2024.pdf",
+    "sha256": "4d3464ffb0267aa35693b7768d096be1532d00e9eb1993a57adc769516154373",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0390-00024-letter-audrey-warden-nhs-tayside-sharon-kirk-response-complaint-regarding"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0390-00026%20-%20Letter%20from%20Mr%20Hossain-Ibrahimi%20%28Consultant%20Neurosurgeon%2C%20NHS%20Tayside%29%20to%20Dr%20SY%20Iskander%20%28GP%2C%20The%20Lomond%20Practice%29%20-%20review%20in%20six%20month%20intervals%20%20-%2016_10_2014.pdf": {
+    "bytes": 298711,
+    "first_seen": "2026-12-18T17:54:32+00:00",
+    "last_modified": "Fri, 18 Dec 2026 14:38:56 GMT",
+    "link_text": "R0390-00026 - Letter from Mr Hossain-Ibrahimi (Consultant Neurosurgeon, NHS Tayside) to Dr SY Iskander (GP, The Lomond Practice) - review in six month intervals  - 16_10_2014",
+    "path": "documents/evidence-library/R0390-00026 - Letter from Mr Hossain-Ibrahimi (Consultant Neurosurgeon, NHS Tayside) to Dr SY Iskander (GP, The Lomond Practice) - review in six month intervals - 16_10_2014.pdf",
+    "sha256": "7a8340b8792c1fa902e3ddfef3d8796af752df3c870270d79c39465ac2ad2d44",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0390-00026-letter-mr-hossain-ibrahimi-consultant-neurosurgeon-nhs-tayside-dr-sy-iskander"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0390-00030%20-%20Rule%208%20Witness%20Statement%20of%20Sharon%20Kirk%20-%2008_10_2026.pdf": {
+    "bytes": 363500,
+    "first_seen": "2026-12-18T17:54:33+00:00",
+    "last_modified": "Fri, 18 Dec 2026 10:09:59 GMT",
+    "link_text": "R0390-00030 - Rule 8 Witness Statement of Sharon Kirk - 08_10_2026",
+    "path": "documents/evidence-library/R0390-00030 - Rule 8 Witness Statement of Sharon Kirk - 08_10_2026.pdf",
+    "sha256": "d1704f2b673df0948c78d5536580afdd9a40ab5918b35f9954a4234c7b3e1740",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0390-00030-rule-8-witness-statement-sharon-kirk-08102026"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0390-00032%20-%20Letter%20from%20Mr%20Lim%20%28Consultant%20Neurosurgeon%2C%20NHS%20Tayside%29%20to%20Dr%20Asamoah%20%28GP%2C%20The%20Lomond%20Practice%29%20-%20regarding%20deterioration%20in%20symptoms%20following%20surgery%20by%20Eljamel%20-%2005_06_2014_0.pdf": {
+    "bytes": 551442,
+    "first_seen": "2026-12-18T17:54:34+00:00",
+    "last_modified": "Fri, 18 Dec 2026 14:37:29 GMT",
+    "link_text": "R0390-00032 - Letter from Mr Lim (Consultant Neurosurgeon, NHS Tayside) to Dr Asamoah (GP, The Lomond Practice) - regarding deterioration in symptoms following surgery by Eljamel - 05_06_2014",
+    "path": "documents/evidence-library/R0390-00032 - Letter from Mr Lim (Consultant Neurosurgeon, NHS Tayside) to Dr Asamoah (GP, The Lomond Practice) - regarding deterioration in symptoms following surgery by Eljamel - 05_06_2014_0.pdf",
+    "sha256": "85591ae2cc8d7b618158526a0795014248a03091382c2599a9e13e6803d1d540",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0390-00032-letter-mr-lim-consultant-neurosurgeon-nhs-tayside-dr-asamoah-gp-lomond"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0390-00034%20-%20Email%20from%20Sharon%20Kirk%20to%20Shona%20Robison%20%28MSP%29%20-%20regarding%20demand%20for%20public%20inquiry%20-%2026_03_2015.pdf": {
+    "bytes": 202056,
+    "first_seen": "2026-12-18T17:54:34+00:00",
+    "last_modified": "Fri, 18 Dec 2026 15:20:03 GMT",
+    "link_text": "R0390-00034 - Email from Sharon Kirk to Shona Robison (MSP) - regarding demand for public inquiry - 26_03_2015",
+    "path": "documents/evidence-library/R0390-00034 - Email from Sharon Kirk to Shona Robison (MSP) - regarding demand for public inquiry - 26_03_2015.pdf",
+    "sha256": "93f86f41b8c7d0bf9f49f56a3d53b2de4f5016e9fc4f9ca7a912197b6b87ff2b",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0390-00034-email-sharon-kirk-shona-robison-msp-regarding-demand-public-inquiry-26032015"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0390-00035%20-%20Letter%20from%20David%20Bishop%20%28Scottish%20Government%29%20to%20Sharon%20Kirk%20-%20regarding%20complaint%20-%2021_04_2015.pdf": {
+    "bytes": 51677254,
+    "first_seen": "2026-12-18T17:54:37+00:00",
+    "last_modified": "Fri, 18 Dec 2026 15:23:04 GMT",
+    "link_text": "R0390-00035 - Letter from David Bishop (Scottish Government) to Sharon Kirk - regarding complaint - 21_04_2015",
+    "path": "documents/evidence-library/R0390-00035 - Letter from David Bishop (Scottish Government) to Sharon Kirk - regarding complaint - 21_04_2015.pdf",
+    "sha256": "52a043bd45d4a6dde7bc4ee9fde9c28129aab27a1dd21b1716abd0988608fafd",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0390-00035-letter-david-bishop-scottish-government-sharon-kirk-regarding-complaint"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0390-00036%20-%20Email%20from%20Sharon%20Kirk%20to%20David%20Torrance%20%28MSP%29%20-%20regarding%20support%20for%20public%20inquiry%20-29_11_2022.pdf": {
+    "bytes": 656250,
+    "first_seen": "2026-12-18T17:54:37+00:00",
+    "last_modified": "Fri, 18 Dec 2026 15:26:43 GMT",
+    "link_text": "R0390-00036 - Email from Sharon Kirk to David Torrance (MSP) - regarding support for public inquiry -29_11_2022",
+    "path": "documents/evidence-library/R0390-00036 - Email from Sharon Kirk to David Torrance (MSP) - regarding support for public inquiry -29_11_2022.pdf",
+    "sha256": "24f6ba1599f4944869fb070899a9869189eab0a3ec4223a27419f06a00dcdf3b",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0390-00036-email-sharon-kirk-david-torrance-msp-regarding-support-public-inquiry-29112022"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0390-00037%20-%20Letter%20from%20David%20Torrance%20%28MSP%29%20to%20Sharon%20Kirk%20-%20regarding%20inability%20to%20intervene%20further%20-%2005_12_2012_0.pdf": {
+    "bytes": 88120,
+    "first_seen": "2026-12-18T17:54:38+00:00",
+    "last_modified": "Fri, 18 Dec 2026 15:29:51 GMT",
+    "link_text": "R0390-00037 - Letter from David Torrance (MSP) to Sharon Kirk - regarding inability to intervene further - 05_12_2012",
+    "path": "documents/evidence-library/R0390-00037 - Letter from David Torrance (MSP) to Sharon Kirk - regarding inability to intervene further - 05_12_2012_0.pdf",
+    "sha256": "ec86ec35d86255290a75f39c78693b8309f069e0ccfe5dffb4e305699b4eff7c",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0390-00037-letter-david-torrance-msp-sharon-kirk-regarding-inability-intervene-further"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0390-00039%20-%20Letter%20from%20Dr%20Falcone%20%28Neurosurgery%2C%20NHS%20Tayside%29%20to%20Mr%20Alipour%20%28Orthopaedic%20Surgeon%2C%20NHS%20Tayside%29%20-%20%20arranging%20C67%20anterior%20cervical%20disc%20replacement%20-%2013_09_2011.pdf": {
+    "bytes": 1357544,
+    "first_seen": "2026-12-18T17:54:39+00:00",
+    "last_modified": "Fri, 18 Dec 2026 10:41:16 GMT",
+    "link_text": "R0390-00039 - Letter from Dr Falcone (Neurosurgery, NHS Tayside) to Mr Alipour (Orthopaedic Surgeon, NHS Tayside) -  arranging C67 anterior cervical disc replacement - 13_09_2011",
+    "path": "documents/evidence-library/R0390-00039 - Letter from Dr Falcone (Neurosurgery, NHS Tayside) to Mr Alipour (Orthopaedic Surgeon, NHS Tayside) - arranging C67 anterior cervical disc replacement - 13_09_2011.pdf",
+    "sha256": "a1e638f907aa525ee72c308e265a3f6bae2a777538e39f2e6a5bdb6465467b91",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0390-00039-letter-dr-falcone-neurosurgery-nhs-tayside-mr-alipour-orthopaedic-surgeon-nhs"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0390-00040%20-%20Discharge%20Notification%20and%20Prescription%20Form%20-%20Anterior%20Cervical%20Disc%20Replacement%20-%2018_11_2011.pdf": {
+    "bytes": 343389,
+    "first_seen": "2026-12-18T17:54:39+00:00",
+    "last_modified": "Fri, 18 Dec 2026 16:03:13 GMT",
+    "link_text": "R0390-00040 - Discharge Notification and Prescription Form - Anterior Cervical Disc Replacement - 18_11_2011",
+    "path": "documents/evidence-library/R0390-00040 - Discharge Notification and Prescription Form - Anterior Cervical Disc Replacement - 18_11_2011.pdf",
+    "sha256": "3fb0752446bd5733e4499d4b5aface14e226acd29043da4bdbe072d28b62c5bc",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0390-00040-discharge-notification-and-prescription-form-anterior-cervical-disc"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0390-00042%20-%20Letter%20from%20Dr%20Sammler%20%28Neurology%2C%20NHS%20Tayside%29%20to%20Dr%20Asamoah%20%28GP%2C%20The%20Lomond%20Practice%29%20-%20regarding%20MRI%20results%20and%20referral%20to%20Neurosurgery%20-%2014_05_2014.pdf": {
+    "bytes": 793282,
+    "first_seen": "2026-12-18T17:54:40+00:00",
+    "last_modified": "Fri, 18 Dec 2026 14:34:54 GMT",
+    "link_text": "R0390-00042 - Letter from Dr Sammler (Neurology, NHS Tayside) to Dr Asamoah (GP, The Lomond Practice) - regarding MRI results and referral to Neurosurgery - 14_05_2014",
+    "path": "documents/evidence-library/R0390-00042 - Letter from Dr Sammler (Neurology, NHS Tayside) to Dr Asamoah (GP, The Lomond Practice) - regarding MRI results and referral to Neurosurgery - 14_05_2014.pdf",
+    "sha256": "388b25bc476a4cd65ab25e941a8ed92b7198f573fee320c79d7dba94b8ea4d85",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0390-00042-letter-dr-sammler-neurology-nhs-tayside-dr-asamoah-gp-lomond-practice"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0390-00043%20-%20Letter%20from%20Dr%20Sammler%20%28Neurology%2C%20NHS%20Tayside%29%20to%20Dr%20Sy%20Iskander%20%28GP%2C%20The%20Lomond%20Practice%29%20-%20enclosing%20a%20report%20of%20an%20MRI%20scan%20on%20cervical%20spine%20-%2020_04_2014.pdf": {
+    "bytes": 1131835,
+    "first_seen": "2026-12-18T17:54:41+00:00",
+    "last_modified": "Fri, 18 Dec 2026 14:32:22 GMT",
+    "link_text": "R0390-00043 - Letter from Dr Sammler (Neurology, NHS Tayside) to Dr Sy Iskander (GP, The Lomond Practice) - enclosing a report of an MRI scan on cervical spine - 20_04_2014",
+    "path": "documents/evidence-library/R0390-00043 - Letter from Dr Sammler (Neurology, NHS Tayside) to Dr Sy Iskander (GP, The Lomond Practice) - enclosing a report of an MRI scan on cervical spine - 20_04_2014.pdf",
+    "sha256": "36dcfc846bd9337c47f9daf9fa27e19eb156936e33f265bdef91b811a74bbe49",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0390-00043-letter-dr-sammler-neurology-nhs-tayside-dr-sy-iskander-gp-lomond-practice"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0390-00044%20-%20Letter%20from%20Dr%20Dey%20%28Neurosurgery%2C%20NHS%20Tayside%29%20to%20Dr%20S%20Rowell%20%28GP%2C%20The%20Lomond%20Practice%29%20-%20arranging%20cervical%20spine%20x-ray%20and%20discharging%20back%20to%20GP%20-%2025_05_2012.pdf": {
+    "bytes": 653565,
+    "first_seen": "2026-12-18T17:54:41+00:00",
+    "last_modified": "Fri, 18 Dec 2026 14:23:47 GMT",
+    "link_text": "R0390-00044 - Letter from Dr Dey (Neurosurgery, NHS Tayside) to Dr S Rowell (GP, The Lomond Practice) - arranging cervical spine x-ray and discharging back to GP - 25_05_2012",
+    "path": "documents/evidence-library/R0390-00044 - Letter from Dr Dey (Neurosurgery, NHS Tayside) to Dr S Rowell (GP, The Lomond Practice) - arranging cervical spine x-ray and discharging back to GP - 25_05_2012.pdf",
+    "sha256": "05f0b7ab984bb619d9479597e657d9bfc88ddb2a04b5a8df18c838428b2e5022",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0390-00044-letter-dr-dey-neurosurgery-nhs-tayside-dr-s-rowell-gp-lomond-practice"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0390-00046%20-%20Ninewells%20Neurosurgical%20Department%20-%20Foundation%20Doctor%20Admission%20Document%20-%2016_11_2011.pdf": {
+    "bytes": 586373,
+    "first_seen": "2026-12-18T17:54:42+00:00",
+    "last_modified": "Fri, 18 Dec 2026 10:49:16 GMT",
+    "link_text": "R0390-00046 - Ninewells Neurosurgical Department - Foundation Doctor Admission Document - 16_11_2011",
+    "path": "documents/evidence-library/R0390-00046 - Ninewells Neurosurgical Department - Foundation Doctor Admission Document - 16_11_2011.pdf",
+    "sha256": "528221d2a25eee038c95154d2328bfc7ec7cfb955dc47b5255f653e8b2aea9e1",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0390-00046-ninewells-neurosurgical-department-foundation-doctor-admission-document"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0390-00047%20-%20Letter%20from%20Dr%20Samler%20%28Neurology%2C%20NHS%20Tayside%29%20to%20Dr%20Sy%20Iskander%20%28GP%2C%20The%20Lomond%20Practice%29%20-%20regarding%20new%20sensory%20disturbances%20to%20be%20reviewed%20again%20in%20clinic%20-%2013_02_2014_0.pdf": {
+    "bytes": 253728,
+    "first_seen": "2026-12-18T17:54:43+00:00",
+    "last_modified": "Fri, 18 Dec 2026 14:30:58 GMT",
+    "link_text": "R0390-00047 - Letter from Dr Samler (Neurology, NHS Tayside) to Dr Sy Iskander (GP, The Lomond Practice) - regarding new sensory disturbances to be reviewed again in clinic - 13_02_2014",
+    "path": "documents/evidence-library/R0390-00047 - Letter from Dr Samler (Neurology, NHS Tayside) to Dr Sy Iskander (GP, The Lomond Practice) - regarding new sensory disturbances to be reviewed again in clinic - 13_02_2014_0.pdf",
+    "sha256": "422affddfe51b2fd87f59d924834f93b8814b5d379bbc1d783d25a6c0422d7e1",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0390-00047-letter-dr-samler-neurology-nhs-tayside-dr-sy-iskander-gp-lomond-practice"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0390-00048%20-%20Letter%20from%20Dr%20Susan%20Rowell%20%28GP%2C%20Glenwood%20Health%20Centre%29%20to%20Mr%20Eljamel%20%28Consultant%20Neurosurgeon%2C%20NHS%20Tayside%29%20-%20regarding%20patient%20experiencing%20swelling%20and%20pain%20-11_01_2012.pdf": {
+    "bytes": 766263,
+    "first_seen": "2026-12-18T17:54:43+00:00",
+    "last_modified": "Fri, 18 Dec 2026 14:06:52 GMT",
+    "link_text": "R0390-00048 - Letter from Dr Susan Rowell (GP, Glenwood Health Centre) to Mr Eljamel (Consultant Neurosurgeon, NHS Tayside) - regarding patient experiencing swelling and pain -11_01_2012",
+    "path": "documents/evidence-library/R0390-00048 - Letter from Dr Susan Rowell (GP, Glenwood Health Centre) to Mr Eljamel (Consultant Neurosurgeon, NHS Tayside) - regarding patient experiencing swelling and pain -11_01_2012.pdf",
+    "sha256": "cd4438f425ee24d1e36659ab81c75f8b2b9e295f268e4d44b3bdbc29c443392b",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0390-00048-letter-dr-susan-rowell-gp-glenwood-health-centre-mr-eljamel-consultant"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0390-00049%20-%20Letter%20from%20Mr%20Alipour%20%28Orthopaedic%20Surgeon%2C%20NHS%20Tayside%29%20to%20Dr%20SY%20Iskander%20%28GP%2C%20The%20Lomond%20Practice%29%20-%20MRI%20scan%20shows%20multi-level%20degenerative%20disease%20and%20referring%20patient%20to%20Neurosurgery%20-%2015_07_2011.pdf": {
+    "bytes": 115133,
+    "first_seen": "2026-12-18T17:54:44+00:00",
+    "last_modified": "Fri, 18 Dec 2026 10:28:50 GMT",
+    "link_text": "R0390-00049 - Letter from Mr Alipour (Orthopaedic Surgeon, NHS Tayside) to Dr SY Iskander (GP, The Lomond Practice) - MRI scan shows multi-level degenerative disease and referring patient to Neurosurgery - 15_07_2011",
+    "path": "documents/evidence-library/R0390-00049 - Letter from Mr Alipour (Orthopaedic Surgeon, NHS Tayside) to Dr SY Iskander (GP, The Lomond Practice) - MRI scan shows multi-level degenerative disease and referring patient to Neurosurgery - 15_07_2011.pdf",
+    "sha256": "b44e9bbfe5bb3031e10537e0b0594b5839b152bf1a009629ceb44ff8b6078ba8",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0390-00049-letter-mr-alipour-orthopaedic-surgeon-nhs-tayside-dr-sy-iskander-gp-lomond"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0390-00050%20-%20Letter%20from%20Mr%20Alipour%20%28Orthopaedic%20Surgeon%2C%20NHS%20Tayside%29%20to%20Mr%20Eljamel%20%28Consultant%20Neurosurgeon%2C%20NHS%20Tayside%29%20-%20review%20of%20patient%20-%20multiple%20level%20degenerative%20change%20in%20cervical%20spine%20-%2015_07_2011.pdf": {
+    "bytes": 94757,
+    "first_seen": "2026-12-18T17:54:45+00:00",
+    "last_modified": "Fri, 18 Dec 2026 10:35:50 GMT",
+    "link_text": "R0390-00050 - Letter from Mr Alipour (Orthopaedic Surgeon, NHS Tayside) to Mr Eljamel (Consultant Neurosurgeon, NHS Tayside) - review of patient - multiple level degenerative change in cervical spine - 15_07_2011",
+    "path": "documents/evidence-library/R0390-00050 - Letter from Mr Alipour (Orthopaedic Surgeon, NHS Tayside) to Mr Eljamel (Consultant Neurosurgeon, NHS Tayside) - review of patient - multiple level degenerative change in cervical spine - 15_07_2011.pdf",
+    "sha256": "c0900638e1264ad30f7ecccdb2a270710da7224b82ff757617d054e4ea37e939",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0390-00050-letter-mr-alipour-orthopaedic-surgeon-nhs-tayside-mr-eljamel-consultant"
   },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0413-00027%20-%20Applicant%20Statement%20of%20David%20Vile%20%5BR0413%5D%20-%2017_07_2026.pdf": {
     "bytes": 2176108,
