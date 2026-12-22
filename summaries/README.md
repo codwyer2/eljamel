@@ -34,6 +34,8 @@ One file per hearing day. Section 1 summaries (8 September – 2 October 2026) a
 | [Wed 9 Dec](2026-12-09.md) | 6 | Mark Street (former patient); William Murray (former patient) |
 | [Thu 10 Dec](2026-12-10.md) | 7 | Mrs D (wife of an anonymous former patient, by video link); Kevin McKay (former patient) |
 | [Tue 15 Dec](2026-12-15.md) | 9 | Dr Kevin Stirling (husband of former patient Sine Stirling; nurse and University of Dundee academic); Charles Huldal (former patient) |
+| [Thu 17 Dec](2026-12-17.md) | 11 | Margaret Matthew (daughter of the late George Matthew, former patient); Ms F (former patient, anonymous) |
+| [Fri 18 Dec](2026-12-18.md) | 12 | Sharon Kirk (former patient; campaigner). Jules Rose's evidence deferred to the New Year |
 
 ## Section 1 — principal themes
 
