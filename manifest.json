@@ -1799,6 +1799,15 @@
     "sha256": "a59f5f3aefd95cd7135d151113472fb662bbfa58a73284b0b552de7117a2b7a1",
     "source_page": "https://www.eljamelinquiry.scot/hearings/section-2-evidential-hearings-10122026"
   },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/ELJT-00028%20-%20Eljamel%20Inquiry%20-%20Transcript%20of%20Section%202%20Hearing%20Day%208%2011-12-2026.pdf": {
+    "bytes": 1311918,
+    "first_seen": "2026-12-23T15:02:28+00:00",
+    "last_modified": "Wed, 23 Dec 2026 10:13:28 GMT",
+    "link_text": "ELJT-00028 - Eljamel Inquiry - Transcript of Section 2 Hearing Day 8 - 11.12.2026 |",
+    "path": "transcripts/ELJT-00028 - Eljamel Inquiry - Transcript of Section 2 Hearing Day 8 11-12-2026.pdf",
+    "sha256": "ae2199e3a432ebd47823b13bed3209b9ca324de77dbeda797d2b8b3dba971d79",
+    "source_page": "https://www.eljamelinquiry.scot/hearings/section-2-evidential-hearings-11122026"
+  },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/ELJT-00029-Eljamel%20Inquiry%20-%20Transcript%20of%20Section%202%20Hearing%20Day%209%2015-12-2026.pdf": {
     "bytes": 1336524,
     "first_seen": "2026-12-16T18:05:05+00:00",
@@ -2132,6 +2141,51 @@
     "sha256": "f9a5a2b067c91379a179e37b82b060d1d4a2a1947c1ab3ad245340e83eaee2f5",
     "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-003360020-nhs-tayside-r0413-complaint-file-09032015"
   },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00351_0007%20-%20%5BZ0086%5D%20Extract%20of%20Complaint%20File.pdf": {
+    "bytes": 222370,
+    "first_seen": "2026-12-23T15:02:29+00:00",
+    "last_modified": "Tue, 15 Dec 2026 12:03:28 GMT",
+    "link_text": "NHST-00351_0007 - [Z0086] Extract of Complaint File",
+    "path": "documents/evidence-library/NHST-00351_0007 - _Z0086_ Extract of Complaint File.pdf",
+    "sha256": "edae666f360751914fdee9c03080fdb486f3252562bce282d2186411584041ae",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-003510007-z0086-extract-complaint-file-24062015"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00351_0009%20-%20%5BZ0086%5D%20Extract%20of%20Complaint%20File.pdf": {
+    "bytes": 273922,
+    "first_seen": "2026-12-23T15:02:29+00:00",
+    "last_modified": "Tue, 15 Dec 2026 12:04:41 GMT",
+    "link_text": "NHST-00351_0009 - [Z0086] Extract of Complaint File",
+    "path": "documents/evidence-library/NHST-00351_0009 - _Z0086_ Extract of Complaint File.pdf",
+    "sha256": "87b3ba21eb9414b554d372b8dce2d7fc4c1a8bb7d8797659ef1e8f1b39b0db56",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-003510009-z0086-extract-complaint-file-24062015"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00351_0015%20-%20%5BZ0086%5D%20Extract%20of%20Complaint%20File.pdf": {
+    "bytes": 117515,
+    "first_seen": "2026-12-23T15:02:30+00:00",
+    "last_modified": "Tue, 15 Dec 2026 12:07:35 GMT",
+    "link_text": "NHST-00351_0015 - [Z0086] Extract of Complaint File",
+    "path": "documents/evidence-library/NHST-00351_0015 - _Z0086_ Extract of Complaint File.pdf",
+    "sha256": "a929140d10385fd4b2a4558763daa1c1916867299ec81f9ee979f97e93483049",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-003510015-z0086-extract-complaint-file-20052015"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00351_0017%20-%20%5BZ0086%5D%20Extract%20of%20Complaint%20File.pdf": {
+    "bytes": 167580,
+    "first_seen": "2026-12-23T15:02:30+00:00",
+    "last_modified": "Tue, 15 Dec 2026 12:10:55 GMT",
+    "link_text": "NHST-00351_0017 - [Z0086] Extract of Complaint File",
+    "path": "documents/evidence-library/NHST-00351_0017 - _Z0086_ Extract of Complaint File.pdf",
+    "sha256": "aa3654c1a550a9668594dd510a81ac71004ac10fd4f02fc84e9f00200792bd74",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-003510017-z0086-extract-complaint-file-20052015"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00351_0019%20-%20%5BZ0086%5D%20Extract%20of%20Complaint%20File.pdf": {
+    "bytes": 238076,
+    "first_seen": "2026-12-23T15:02:31+00:00",
+    "last_modified": "Tue, 15 Dec 2026 12:13:14 GMT",
+    "link_text": "NHST-00351_0019 - [Z0086] Extract of Complaint File",
+    "path": "documents/evidence-library/NHST-00351_0019 - _Z0086_ Extract of Complaint File.pdf",
+    "sha256": "33d195495e3dcf52417f50da8e6a5c818cc105ec8d4635ee34b9883cef9626a9",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-003510019-z0086-extract-complaint-file-27042010"
+  },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00426_0013%20-%20%5BR0028%5D%20Extract%20from%20Combined%20Complaint%20File%20-%2023-04-2015.pdf": {
     "bytes": 706862,
     "first_seen": "2026-12-14T18:57:15+00:00",
@@ -2302,6 +2356,15 @@
     "path": "documents/evidence-library/NHST-00496_0056 - Extract of NHS Tayside Complaint File of _Z0003_ - 17_07_2014.pdf",
     "sha256": "a1c37eb30382469b9e8eef3ef72b84d417b3007a3662b0cba84b6fc958704a51",
     "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-004960056-extract-nhs-tayside-complaint-file-z0003-17072014"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00589_0008%20-%20Letter%20from%20Mr%20Bannister%20%28NHS%20Tayside%29%20to%20Dr%20Christmas%20%28NHS%20Tayside%29%20%E2%80%93%20seeking%20advice%20on%20increasing%20patients%27%20mirtazepine%20dose%20-%2017_10_2011.pdf": {
+    "bytes": 118663,
+    "first_seen": "2026-12-23T15:02:32+00:00",
+    "last_modified": "Tue, 15 Dec 2026 11:32:51 GMT",
+    "link_text": "NHST-00589_0008 - Letter from Mr Bannister (NHS Tayside) to Dr Christmas (NHS Tayside) – seeking advice on increasing patients' mirtazepine dose - 17_10_2011",
+    "path": "documents/evidence-library/NHST-00589_0008 - Letter from Mr Bannister (NHS Tayside) to Dr Christmas (NHS Tayside) - seeking advice on increasing patients' mirtazepine dose - 17_10_2011.pdf",
+    "sha256": "d2071ec24555db9d292eae458ddb6edb8e2d8c7f38f0fe031f9b52f443907a9d",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-005890008-letter-mr-bannister-consultant-anaesthesia-and-pain-medicine-nhs-tayside-dr"
   },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00623_0015-0016%20-%20Letter%20from%20Mr%20Canty%20%28Neurosurgery%2C%20NHS%20Tayside%29%20to%20Patient%20GP%20-%20regarding%20admission%20on%2013_09_2012%20-%2025_09_2012.pdf": {
     "bytes": 385442,
@@ -2564,6 +2627,15 @@
     "sha256": "4cc898dbcb1ce4cc2e4dc570bc1ddbbdafd8dfc497bf759997d20f3f90576c38",
     "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-009880235-0236-radiology-report-mri-spine-lumbar-and-sacral-25022013"
   },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-01346_0001%20-%20Patient%20Surgery%20Note%20-%20L3-L5%20Decompression%20Laminectomy%20-03_04_2012.pdf": {
+    "bytes": 113623,
+    "first_seen": "2026-12-23T15:02:32+00:00",
+    "last_modified": "Tue, 15 Dec 2026 11:38:53 GMT",
+    "link_text": "NHST-01346_0001 - Patient Surgery Note - L3-L5 Decompression Laminectomy -03_04_2012",
+    "path": "documents/evidence-library/NHST-01346_0001 - Patient Surgery Note - L3-L5 Decompression Laminectomy -03_04_2012.pdf",
+    "sha256": "4162fc7e8f5bdb098cd3eca3083649ed91bfbd4ff6bfb8753d87dfdaa3b19ece",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-013460001-z0086-patient-surgery-note-l3-l5-decompression-laminectomy-03042012"
+  },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-01365_0001-0004%20-%20Patient%20Operation%20Notes%20-%2017_10_2008%20-%2027_08_2009%C2%A0.pdf": {
     "bytes": 337745,
     "first_seen": "2026-12-11T18:57:18+00:00",
@@ -2806,6 +2878,132 @@
     "path": "documents/evidence-library/R0019-00004_0305 Letter from Mr Eljamel (Consultant Neurosurgeon) to GP ( Arbroath Medical Centre ) prior to first surgery - 03-04-2003.pdf",
     "sha256": "1b30381f796a9ce7fb6017e08ba933d5f3c12e7299f970b5816d7114736529ff",
     "source_page": "https://www.eljamelinquiry.scot/evidence/r0019-000040305-letter-mr-eljamel-consultant-neurosurgeon-dr-mckay-gp-arbroath-medical"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0026-00002_%201431%20-%20Letter%20from%20Mr%20Marchionni%20%28Neurosurgery%2C%20NHS%20Tayside%29%20to%20Z0086%E2%80%99s%20GP%20%E2%80%93%20regarding%20patient%20being%20reviewed%20for%20surgical%20intervention%20and%20fitness%20for%20surgery%20%E2%80%93%2019_04_2011.pdf": {
+    "bytes": 178856,
+    "first_seen": "2026-12-23T15:02:33+00:00",
+    "last_modified": "Tue, 15 Dec 2026 10:47:01 GMT",
+    "link_text": "R0026-00002_ 1431 - Letter from Mr Marchionni (Neurosurgery, NHS Tayside) to Z0086’s GP – regarding patient being reviewed for surgical intervention and fitness for surgery – 19_04_2011",
+    "path": "documents/evidence-library/R0026-00002_ 1431 - Letter from Mr Marchionni (Neurosurgery, NHS Tayside) to Z0086_s GP - regarding patient being reviewed for surgical intervention and fitness for surgery - 19_04_2011.pdf",
+    "sha256": "eae7f52c3d9cdaceaf0be575032a92791bee253d206fdd439b13291091c82865",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0026-000021431-letter-mr-marchionni-neurosurgery-nhs-tayside-z0086s-gp-regarding-patient"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0026-00002_0530-0531%20-%20%20Letter%20from%20Dr%20Malcolm%20%28Staff%20Grade%20Physician%2C%20NHS%20Tayside%29%20to%20Dr%20Bannister%20%28Consultant%20in%20Anaesthesia%2C%20NHS%20Tayside%29%20-%20regarding%20referral%20of%20patient%20to%20DEXA%20scanning%20-%2031_10_2007.pdf": {
+    "bytes": 293086,
+    "first_seen": "2026-12-23T15:02:34+00:00",
+    "last_modified": "Tue, 15 Dec 2026 10:53:37 GMT",
+    "link_text": "R0026-00002_0530-0531 -  Letter from Dr Malcolm (Staff Grade Physician, NHS Tayside) to Dr Bannister (Consultant in Anaesthesia, NHS Tayside) - regarding referral of patient to DEXA scanning - 31_10_2007",
+    "path": "documents/evidence-library/R0026-00002_0530-0531 - Letter from Dr Malcolm (Staff Grade Physician, NHS Tayside) to Dr Bannister (Consultant in Anaesthesia, NHS Tayside) - regarding referral of patient to DEXA scanning - 31_10_2007.pdf",
+    "sha256": "903e707d12191e5c2260836aeee6a2b51666b9f907dc9e66c079dac603e4dd0f",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0026-000020530-0531-letter-dr-malcolm-staff-grade-physician-nhs-tayside-dr-bannister"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0026-00002_1425%20-1426%20-%20Letter%20from%20Mr%20Sheikh%20%28Specialist%20Trainee%20in%20Neurosurgery%2C%20NHS%20Tayside%29%20to%20Dr%20Bannister%20%28Anaesthesia.%20NHS%20Tayside%29%20-%20regarding%20patient%27s%20treatment%20options%20-%2003_06_2010.pdf": {
+    "bytes": 237494,
+    "first_seen": "2026-12-23T15:02:35+00:00",
+    "last_modified": "Tue, 15 Dec 2026 10:41:50 GMT",
+    "link_text": "R0026-00002_1425 -1426 - Letter from Mr Sheikh (Specialist Trainee in Neurosurgery, NHS Tayside) to Dr Bannister (Anaesthesia",
+    "path": "documents/evidence-library/R0026-00002_1425 -1426 - Letter from Mr Sheikh (Specialist Trainee in Neurosurgery, NHS Tayside) to Dr Bannister (Anaesthesia. NHS Tayside) - regarding patient's treatment options - 03_06_2010.pdf",
+    "sha256": "4a753e8a00a693588db8c5eea04b1765438347695884908fa470cec9285f95b0",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0026-000021425-1426-letter-mr-sheikh-specialist-trainee-neurosurgery-nhs-tayside-dr"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0026-00002_1434%20-%20Letter%20from%20Dr%20Falcone%20%28Neurosurgery%2C%20NHS%20Tayside%29%20to%20Z0086%E2%80%99s%20GP%20-%20regarding%20patient%20discharge%20following%20insertion%20of%20L%203_4%20and%20L%204_5%20interspinous%20distraction%20devices%20-%2017_08_2011.pdf": {
+    "bytes": 135748,
+    "first_seen": "2026-12-23T15:02:35+00:00",
+    "last_modified": "Tue, 15 Dec 2026 11:25:19 GMT",
+    "link_text": "R0026-00002_1434 - Letter from Dr Falcone (Neurosurgery, NHS Tayside) to Z0086’s GP - regarding patient discharge following insertion of L 3_4 and L 4_5 interspinous distraction devices - 17_08_2011",
+    "path": "documents/evidence-library/R0026-00002_1434 - Letter from Dr Falcone (Neurosurgery, NHS Tayside) to Z0086_s GP - regarding patient discharge following insertion of L 3_4 and L 4_5 interspinous distraction devices - 17_08_2011.pdf",
+    "sha256": "14c41ed944af79aacd089ef7a8da99cef6c71994e00b3424db1cb92bccd6ad56",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0026-000021434-letter-dr-falcone-neurosurgery-nhs-tayside-z0086s-gp-regarding-patient"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0026-00002_1442%20-%20Letter%20from%20Mr%20Dambatta%20%28Neurosurgery%2C%20NHS%20Tayside%29%20to%20Z0086%E2%80%99s%20GP%20regarding%20patient%20reviewed%20in%20clinic%2C%20pain%20is%20worsening%20post%20operation%20and%20repeat%20CT%20scan%20required%20%E2%80%93%2014_12_2011.pdf": {
+    "bytes": 161463,
+    "first_seen": "2026-12-23T15:02:36+00:00",
+    "last_modified": "Tue, 15 Dec 2026 11:06:12 GMT",
+    "link_text": "R0026-00002_1442 - Letter from Mr Dambatta (Neurosurgery, NHS Tayside) to Z0086’s GP regarding patient reviewed in clinic, pain is worsening post operation and repeat CT scan required – 14_12_2011",
+    "path": "documents/evidence-library/R0026-00002_1442 - Letter from Mr Dambatta (Neurosurgery, NHS Tayside) to Z0086_s GP regarding patient reviewed in clinic, pain is worsening post operation and repeat CT scan required - 14_12_2011.pdf",
+    "sha256": "adbf27bf2863115716643141fa72e3d307408364267133ea77a48c41b95ee87d",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0026-000021442-letter-mr-dambatta-neurosurgery-nhs-tayside-z0086s-gp-regarding-patient"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0026-00002_1444%20-%20Letter%20from%20Mr%20Eljamel%20%28Consultant%20Neurologist%2C%20NHS%20Tayside%29%20to%20patient%20%E2%80%93%20regarding%20update%20following%20surgery%20and%20next%20steps%20%E2%80%93%2019_01_2012.pdf": {
+    "bytes": 117989,
+    "first_seen": "2026-12-23T15:02:37+00:00",
+    "last_modified": "Tue, 15 Dec 2026 11:36:13 GMT",
+    "link_text": "R0026-00002_1444 - Letter from Mr Eljamel (Consultant Neurologist, NHS Tayside) to patient – regarding update following surgery and next steps – 19_01_2012",
+    "path": "documents/evidence-library/R0026-00002_1444 - Letter from Mr Eljamel (Consultant Neurologist, NHS Tayside) to patient - regarding update following surgery and next steps - 19_01_2012.pdf",
+    "sha256": "a7c275d3ea7c0bbf73bc0249d17d1280743ca9b3bba07929cf906832c8c86ed6",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0026-000021444-letter-mr-eljamel-consultant-neurologist-nhs-tayside-z0086-regarding"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0026-00002_1449%20-%20Letter%20from%20Mr%20Eljamel%20%28Consultant%20Neurologist%2C%20NHS%20Tayside%29%20to%20Mr%20Bannister%20%28Consultant%20in%20Anaesthesia%2C%20NHS%20Tayside%29%20-%20seeking%20review%20of%20patient%20regarding%20chronic%20pain%20management%20-%2008_08_2012.pdf": {
+    "bytes": 131964,
+    "first_seen": "2026-12-23T15:02:37+00:00",
+    "last_modified": "Tue, 15 Dec 2026 11:44:21 GMT",
+    "link_text": "R0026-00002_1449 - Letter from Mr Eljamel (Consultant Neurologist, NHS Tayside) to Mr Bannister (Consultant in Anaesthesia, NHS Tayside) - seeking review of patient regarding chronic pain management - 08_08_2012",
+    "path": "documents/evidence-library/R0026-00002_1449 - Letter from Mr Eljamel (Consultant Neurologist, NHS Tayside) to Mr Bannister (Consultant in Anaesthesia, NHS Tayside) - seeking review of patient regarding chronic pain management - 08_08_2012.pdf",
+    "sha256": "511a15a7bd5e830d8ade96530d9e0ee5454425960fcf0c62b8afc71ba296005a",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0026-000021449-letter-mr-eljamel-consultant-neurologist-nhs-tayside-mr-bannister"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0026-00002_1453-1454%20-Letter%20from%20%28Consultant%20in%20Anaesthesia%20%26%20Pain%20Medicine%2C%20NHS%20Tayside%29%20to%20Z0086%E2%80%99s%20GP%20-%20regarding%20discharge%20of%20patient%20from%20admission%20-%2005_10_2013.pdf": {
+    "bytes": 222142,
+    "first_seen": "2026-12-23T15:02:38+00:00",
+    "last_modified": "Tue, 15 Dec 2026 11:58:50 GMT",
+    "link_text": "R0026-00002_1453-1454 -Letter from (Consultant in Anaesthesia & Pain Medicine, NHS Tayside) to Z0086’s GP - regarding discharge of patient from admission - 05_10_2013",
+    "path": "documents/evidence-library/R0026-00002_1453-1454 -Letter from (Consultant in Anaesthesia & Pain Medicine, NHS Tayside) to Z0086_s GP - regarding discharge of patient from admission - 05_10_2013.pdf",
+    "sha256": "f1ea4d294f857819275cef2f1f484b59022c5e510eb89608e7741f56134c2aef",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0026-000021453-1454-letter-mr-bannister-consultant-anaesthesia-pain-medicine-nhs-tayside"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0026-00002_1512%20-Letter%20from%20Dr%20Bannister%20%28Consultant%20in%20Anaesthesia%20%26%20Pain%20Medicine%2C%20NHS%20Tayside%29%20to%20Z0086%E2%80%99s%20GP%20-%20regarding%20admission%20as%20outpatient%2C%20and%20discharge%20notes%20-%2001_11_2013.pdf": {
+    "bytes": 120590,
+    "first_seen": "2026-12-23T15:02:39+00:00",
+    "last_modified": "Tue, 15 Dec 2026 12:01:17 GMT",
+    "link_text": "R0026-00002_1512 -Letter from Dr Bannister (Consultant in Anaesthesia & Pain Medicine, NHS Tayside) to Z0086’s GP - regarding admission as outpatient, and discharge notes - 01_11_2013",
+    "path": "documents/evidence-library/R0026-00002_1512 -Letter from Dr Bannister (Consultant in Anaesthesia & Pain Medicine, NHS Tayside) to Z0086_s GP - regarding admission as outpatient, and discharge notes - 01_11_2013.pdf",
+    "sha256": "da676f0ad80f9faf6bcba1afe89fbb00e08af3f0efd11a90dd6ffd3ed577f791",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0026-000021512-letter-dr-bannister-consultant-anaesthesia-pain-medicine-nhs-tayside"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0026-00002_1519-1521%20-%20Letter%20from%20Dr%20Bannister%20%28Anaesthesia%2C%20NHS%20Tayside%29%20to%20Dr%20Lesley%20Colvin%20%28Consultant%20in%20Anaesthesia.%20Western%20General%20Hospital%20Edinburgh%29%20-%20regarding%20further%20opinion%20-%2003_02_2015.pdf": {
+    "bytes": 467817,
+    "first_seen": "2026-12-23T15:02:40+00:00",
+    "last_modified": "Tue, 15 Dec 2026 11:52:48 GMT",
+    "link_text": "R0026-00002_1519-1521 - Letter from Dr Bannister (Anaesthesia, NHS Tayside) to Dr Lesley Colvin (Consultant in Anaesthesia",
+    "path": "documents/evidence-library/R0026-00002_1519-1521 - Letter from Dr Bannister (Anaesthesia, NHS Tayside) to Dr Lesley Colvin (Consultant in Anaesthesia. Western General Hospital Edinburgh) - regarding further opinion - 03_02_2015.pdf",
+    "sha256": "2017a598df9b2cae6dab269a78d4b602812b810dd961f4cf3b13cc4a7c4562b8",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0026-000021519-1521-letter-dr-bannister-consultant-anaesthesia-pain-medicine-nhs-tayside"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0026-00003%20-%20Applicant%20Statement%20of%20%5BR0026%5D%20-%2007_05_2026.pdf": {
+    "bytes": 745799,
+    "first_seen": "2026-12-23T15:02:40+00:00",
+    "last_modified": "Tue, 15 Dec 2026 10:36:06 GMT",
+    "link_text": "R0026-00003 - Applicant Statement of [R0026] - 07_05_2026",
+    "path": "documents/evidence-library/R0026-00003 - Applicant Statement of _R0026_ - 07_05_2026.pdf",
+    "sha256": "08ed828c0774d0756c51f38fd41d9cfee042c649f18d6fae9b7df77dda736f56",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0026-00003-applicant-statement-r0026-07052026"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0026-00006%20-%20Rule%208%20Statement%20of%20%5BR0026%5D%20-%2007_10_2026.pdf": {
+    "bytes": 342219,
+    "first_seen": "2026-12-23T15:02:41+00:00",
+    "last_modified": "Tue, 15 Dec 2026 10:37:45 GMT",
+    "link_text": "R0026-00006 - Rule 8 Statement of [R0026] - 07_10_2026",
+    "path": "documents/evidence-library/R0026-00006 - Rule 8 Statement of _R0026_ - 07_10_2026.pdf",
+    "sha256": "d5e2910037968a96c13f0ba061e8528b5e5a22a9ddc87526bb14dbf930927686",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0026-00006-rule-8-statement-r0026-07102026"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0026-00010%20-%20Letter%20from%20the%20Scottish%20Government%20to%20%5BZ0086%5D%20-%20regarding%20response%20to%20concerns%20about%20treatment%20under%20Mr%20Eljamel%20-%2020_04_2015.pdf": {
+    "bytes": 6421341,
+    "first_seen": "2026-12-23T15:02:42+00:00",
+    "last_modified": "Tue, 15 Dec 2026 12:19:03 GMT",
+    "link_text": "R0026-00010 - Letter from the Scottish Government to [Z0086] - regarding response to concerns about treatment under Mr Eljamel - 20_04_2015",
+    "path": "documents/evidence-library/R0026-00010 - Letter from the Scottish Government to _Z0086_ - regarding response to concerns about treatment under Mr Eljamel - 20_04_2015.pdf",
+    "sha256": "8654517b5ae52e6eaeb6a4e2a8e335a467283909b621684c43c75298a81b7096",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0026-00010-letter-scottish-government-z0086-regarding-response-concerns-about-treatment"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0026-00011%20-%20Letter%20from%20%5BZ0086%5D%20to%20Shona%20Robison%20MSP%20-%20regarding%20coverage%20of%20complaints%20against%20Mr%20Eljamel%2C%20issues%20with%20treatment%20and%20request%20for%20response%20-%2017_03_2015.pdf": {
+    "bytes": 2387672,
+    "first_seen": "2026-12-23T15:02:43+00:00",
+    "last_modified": "Tue, 15 Dec 2026 12:16:03 GMT",
+    "link_text": "R0026-00011 - Letter from [Z0086] to Shona Robison MSP - regarding coverage of complaints against Mr Eljamel, issues with treatment and request for response - 17_03_2015",
+    "path": "documents/evidence-library/R0026-00011 - Letter from _Z0086_ to Shona Robison MSP - regarding coverage of complaints against Mr Eljamel, issues with treatment and request for response - 17_03_2015.pdf",
+    "sha256": "28c1f5c88ac8c90e5bc209c3b1f75e5ed1ca7f3250581c434c741b57f4940e81",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0026-00011-letter-z0086-shona-robison-msp-regarding-coverage-complaints-against-mr"
   },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0028-00001%20-%20Applicant%20Statement%20of%20Judith%20Welch%20-%2004_09_2026.pdf": {
     "bytes": 625802,
