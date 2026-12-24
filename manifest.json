@@ -1781,6 +1781,15 @@
     "sha256": "da8e630ad1ee6cc9b12a8bc1d07a508b1f14f5f5647fd0624bd87a0824844c29",
     "source_page": "https://www.eljamelinquiry.scot/hearings/section-2-evidential-hearings-04122026"
   },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/ELJT-00025%20-%20Eljamel%20Inquiry%20-%20Transcript%20of%20Section%202%20Hearing%20Day%205%20-%2008122026.pdf": {
+    "bytes": 1389373,
+    "first_seen": "2026-12-24T15:00:01+00:00",
+    "last_modified": "Thu, 24 Dec 2026 13:59:20 GMT",
+    "link_text": "ELJT-00025 - Eljamel Inquiry - Transcript of Section 2 Hearing Day 5 - 08122026",
+    "path": "transcripts/ELJT-00025 - Eljamel Inquiry - Transcript of Section 2 Hearing Day 5 - 08122026.pdf",
+    "sha256": "14c80ee225199721d3dfd19a28305a84e50ee03016de6c5c1d0a24765a84bf0e",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/eljt-00025-eljamel-inquiry-transcript-section-2-hearing-day-5-08122026"
+  },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/ELJT-00026-%20Eljamel%20Inquiry%20-%20Transcript%20of%20Section%202%20Hearing%20%20Day%206%2009-12-2026.pdf": {
     "bytes": 1336388,
     "first_seen": "2026-12-11T18:57:16+00:00",
@@ -2140,6 +2149,33 @@
     "path": "documents/evidence-library/NHST-00336_0020 - NHS Tayside - _R0413_ Complaint file - 09_03_2015.pdf",
     "sha256": "f9a5a2b067c91379a179e37b82b060d1d4a2a1947c1ab3ad245340e83eaee2f5",
     "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-003360020-nhs-tayside-r0413-complaint-file-09032015"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00343_0001%20-%20%5BR0174%5D%20Complaint%20file%20-%2015_04_2015%C2%A0_0.pdf": {
+    "bytes": 493396,
+    "first_seen": "2026-12-24T15:00:01+00:00",
+    "last_modified": "Wed, 09 Dec 2026 10:01:53 GMT",
+    "link_text": "NHST-00343_0001 - [R0174] Complaint file - 15_04_2015",
+    "path": "documents/evidence-library/NHST-00343_0001 - _R0174_ Complaint file - 15_04_2015__0.pdf",
+    "sha256": "f8c91f304d696eb5df94006fd8348d15d08bf15233e6f7e923a71ac6cf67619a",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-003430001-r0174-complaint-file-15042015"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00343_0013%20-%20%5BR0174%5D%20Complaint%20file%20-%2015_04_2015%C2%A0.pdf": {
+    "bytes": 565940,
+    "first_seen": "2026-12-24T15:00:02+00:00",
+    "last_modified": "Wed, 09 Dec 2026 10:03:28 GMT",
+    "link_text": "NHST-00343_0013 - [R0174] Complaint file - 15_04_2015",
+    "path": "documents/evidence-library/NHST-00343_0013 - _R0174_ Complaint file - 15_04_2015_.pdf",
+    "sha256": "c347bbbe9cac713759aaf15f401afe9e05c10b3ece2df6977cb81f8e31becb7e",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-003430013-r0174-complaint-file-15042015"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00343_0014%20-%20%5BR0174%5D%20Complaint%20file%20-%2015_04_2015%C2%A0.pdf": {
+    "bytes": 532999,
+    "first_seen": "2026-12-24T15:00:03+00:00",
+    "last_modified": "Wed, 09 Dec 2026 10:04:47 GMT",
+    "link_text": "NHST-00343_0014 - [R0174] Complaint file - 15_04_2015",
+    "path": "documents/evidence-library/NHST-00343_0014 - _R0174_ Complaint file - 15_04_2015_.pdf",
+    "sha256": "96abfc04d4a70ed53c2fd5beb09cc6b7e85543d5852f1e62e338a13ec207a7f8",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-003430014-r0174-complaint-file-15042015"
   },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-00351_0007%20-%20%5BZ0086%5D%20Extract%20of%20Complaint%20File.pdf": {
     "bytes": 222370,
@@ -2626,6 +2662,15 @@
     "path": "documents/evidence-library/NHST-00988_0235-0236 - Radiology Report - MRI Spine lumbar and sacral - 25_02_2013.pdf",
     "sha256": "4cc898dbcb1ce4cc2e4dc570bc1ddbbdafd8dfc497bf759997d20f3f90576c38",
     "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-009880235-0236-radiology-report-mri-spine-lumbar-and-sacral-25022013"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-01316_0001%20-%20Patient%20Operation%20Note%20%E2%80%93%20Left%20sided%20L5_S1%20microdiscectomy%20%E2%80%9319_07_2024.pdf": {
+    "bytes": 84375,
+    "first_seen": "2026-12-24T15:00:03+00:00",
+    "last_modified": "Tue, 08 Dec 2026 15:49:15 GMT",
+    "link_text": "NHST-01316_0001 - Patient Operation Note – Left sided L5_S1 microdiscectomy –19_07_2024",
+    "path": "documents/evidence-library/NHST-01316_0001 - Patient Operation Note - Left sided L5_S1 microdiscectomy -19_07_2024.pdf",
+    "sha256": "2df8eb8743d0dc6be169afb9bec4be6b8f9b5202212ec75fc00e0c0c7ffd13e6",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/nhst-013160001-r0174-patient-operation-note-left-sided-l5s1-microdiscectomy-19072024"
   },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/NHST-01346_0001%20-%20Patient%20Surgery%20Note%20-%20L3-L5%20Decompression%20Laminectomy%20-03_04_2012.pdf": {
     "bytes": 113623,
@@ -3238,6 +3283,123 @@
     "path": "documents/evidence-library/R0138-0003_0012 - Extract - Letter from Dr Eljamel (Consultant Neurosurgeon, NHS Tayside) to Dr J Church (GP, Blackfriars Medical Practice) - regarding waiting list for C5_6 and C6_7 - 19_10_2009.pdf",
     "sha256": "68fac8bfa63eb96941885f5d41884bcba215dcecd6cf341e6b3fd910e68cd00d",
     "source_page": "https://www.eljamelinquiry.scot/evidence/r0138-00030012-extract-letter-dr-eljamel-consultant-neurosurgeon-nhs-tayside-dr-j-church"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0174-00001%20-%20Section%202%20Witness%20Statement%20of%20%5BR0174%5D%20-%2022_10_2026.pdf": {
+    "bytes": 917881,
+    "first_seen": "2026-12-24T15:00:04+00:00",
+    "last_modified": "Tue, 08 Dec 2026 15:32:17 GMT",
+    "link_text": "R0174-00001 - Section 2 Witness Statement of [R0174] - 22_10_2026",
+    "path": "documents/evidence-library/R0174-00001 - Section 2 Witness Statement of _R0174_ - 22_10_2026.pdf",
+    "sha256": "642269d52f4b850f9672b19584277c5013716aa0899b725675d7fdcea0df86c5",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0174-00001-witness-statement-r0174-22102026"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0174-00003%20-%20Letter%20from%20Mr%20Rao%20%28NHS%20Fife%29%20to%20Station%20Medical%20Officer%20-%20regarding%20neurosurgical%20referral%20and%20associated%20notes%20-%2009_02_2004.pdf": {
+    "bytes": 108230,
+    "first_seen": "2026-12-24T15:00:05+00:00",
+    "last_modified": "Tue, 08 Dec 2026 15:40:22 GMT",
+    "link_text": "R0174-00003 - Letter from Mr Rao (NHS Fife) to Station Medical Officer - regarding neurosurgical referral and associated notes - 09_02_2004",
+    "path": "documents/evidence-library/R0174-00003 - Letter from Mr Rao (NHS Fife) to Station Medical Officer - regarding neurosurgical referral and associated notes - 09_02_2004.pdf",
+    "sha256": "c8579ea6942737253a0265808ce915114429d3a26d63c0777b2b60c8f315175f",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0174-00003-letter-mr-rao-neurosurgery-nhs-fife-raf-station-medical-officer-regarding"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0174-00004%20-%20Letter%20from%20Mr%20Eljamel%20%28NHS%20Tayside%29%20to%20%5BR0174%5D%20-%20regarding%20follow-up%20of%20MRI%20assessment%20results%20-%2010_05_2004.pdf": {
+    "bytes": 103643,
+    "first_seen": "2026-12-24T15:00:06+00:00",
+    "last_modified": "Tue, 08 Dec 2026 15:42:26 GMT",
+    "link_text": "R0174-00004 - Letter from Mr Eljamel (NHS Tayside) to [R0174] - regarding follow-up of MRI assessment results - 10_05_2004",
+    "path": "documents/evidence-library/R0174-00004 - Letter from Mr Eljamel (NHS Tayside) to _R0174_ - regarding follow-up of MRI assessment results - 10_05_2004.pdf",
+    "sha256": "607724f345d722a76508959b023e559282f7820c3337026f1c0fd1eb8c758004",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0174-00004-letter-mr-eljamel-nhs-tayside-mr-c-r0174-regarding-follow-mri-assessment"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0174-00005%20-%20Letter%20from%20Mr%20Calan%20Mathieson%20%28NHS%20Tayside%29%20to%20Station%20Medical%20Officer%20-%20regarding%20operation%20notes%20and%20discharge%20-%2011_08_2004.pdf": {
+    "bytes": 252032,
+    "first_seen": "2026-12-24T15:00:06+00:00",
+    "last_modified": "Tue, 08 Dec 2026 17:16:03 GMT",
+    "link_text": "R0174-00005 - Letter from Mr Calan Mathieson (NHS Tayside) to Station Medical Officer - regarding operation notes and discharge - 11_08_2004",
+    "path": "documents/evidence-library/R0174-00005 - Letter from Mr Calan Mathieson (NHS Tayside) to Station Medical Officer - regarding operation notes and discharge - 11_08_2004.pdf",
+    "sha256": "ae5b458e82c9f7205ce657b991385ff05c39a506a79cbd4ff68a2e0c303962f1",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0174-00005-letter-mr-calan-mathieson-neurosurgery-nhs-tayside-raf-station-medical-officer"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0174-00005%20-%20Letter%20from%20Mr%20Calan%20Mathieson%20%28NHS%20Tayside%29%20to%20Station%20Medical%20Officer%20-%20regarding%20operation%20notes%20and%20discharge%20-%2011_08_2004_0.pdf": {
+    "bytes": 252032,
+    "first_seen": "2026-12-24T15:00:07+00:00",
+    "last_modified": "Wed, 09 Dec 2026 11:01:47 GMT",
+    "link_text": "R0174-00005 - Letter from Mr Calan Mathieson (NHS Tayside) to Station Medical Officer - regarding operation notes and discharge - 11_08_2004",
+    "path": "documents/evidence-library/R0174-00005 - Letter from Mr Calan Mathieson (NHS Tayside) to Station Medical Officer - regarding operation notes and discharge - 11_08_2004_0.pdf",
+    "sha256": "ae5b458e82c9f7205ce657b991385ff05c39a506a79cbd4ff68a2e0c303962f1",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0174-00005-letter-mr-calan-mathieson-neurosurgery-nhs-tayside-raf-station-medical-0"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0174-00006%20-%20Letter%20from%20David%20Mowle%20%28NHS%20Tayside%29%20to%20%5BR0174%5D%20-%20regarding%20review%20of%20medical%20records%2C%20operations%20and%20ongoing%20issues%20-%2026_05_2015_0.pdf": {
+    "bytes": 367386,
+    "first_seen": "2026-12-24T15:00:08+00:00",
+    "last_modified": "Wed, 09 Dec 2026 14:54:51 GMT",
+    "link_text": "R0174-00006 - Letter from David Mowle (NHS Tayside) to [R0174] - regarding review of medical records, operations and ongoing issues - 26_05_2015",
+    "path": "documents/evidence-library/R0174-00006 - Letter from David Mowle (NHS Tayside) to _R0174_ - regarding review of medical records, operations and ongoing issues - 26_05_2015_0.pdf",
+    "sha256": "9b62f75b9d63694a77848e84e758da61340c4de719b8d0e81e4a6096b0c3bf23",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0174-00006-letter-david-mowle-neurosurgery-nhs-tayside-r0174-regarding-review-medical"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0174-00008%20-%20Letter%20from%20Mr%20Eljamel%20%28NHS%20Tayside%29%20to%20Station%20Medical%20Officer%20-%20regarding%20follow-up%20post-assessment%20and%20further%20rehabilitation%20and%20pain%20mitigation%20-%2003_03_2005.pdf": {
+    "bytes": 86604,
+    "first_seen": "2026-12-24T15:00:09+00:00",
+    "last_modified": "Tue, 08 Dec 2026 15:52:08 GMT",
+    "link_text": "R0174-00008 - Letter from Mr Eljamel (NHS Tayside) to Station Medical Officer - regarding follow-up post-assessment and further rehabilitation and pain mitigation - 03_03_2005",
+    "path": "documents/evidence-library/R0174-00008 - Letter from Mr Eljamel (NHS Tayside) to Station Medical Officer - regarding follow-up post-assessment and further rehabilitation and pain mitigation - 03_03_2005.pdf",
+    "sha256": "606c60dd22ed44c9f8bd6346152f883004d1d3a356cdfb728e28cac1185aaf32",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0174-00008-letter-mr-eljamel-consultant-neurosurgeon-nhs-tayside-raf-station-medical"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0174-00013%20-%20Letter%20from%20Mr%20Eljamel%20to%20Station%20Medical%20Officer%20-%20regarding%20MRI%20scan%20notes%20-%2024_05_2005.pdf": {
+    "bytes": 68781,
+    "first_seen": "2026-12-24T15:00:09+00:00",
+    "last_modified": "Tue, 08 Dec 2026 15:54:20 GMT",
+    "link_text": "R0174-00013 - Letter from Mr Eljamel to Station Medical Officer - regarding MRI scan notes - 24_05_2005",
+    "path": "documents/evidence-library/R0174-00013 - Letter from Mr Eljamel to Station Medical Officer - regarding MRI scan notes - 24_05_2005.pdf",
+    "sha256": "72bf538e9120b0581a27ad37516e37bbc4c677ec943e1f9a31a5b1abeca39ab5",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0174-00013-letter-mr-eljamel-consultant-neurosurgeon-nhs-tayside-raf-station-medical"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0174-00015%20-%20Letter%20from%20Mr%20Mowle%20to%20%5BR0174%5D%20-%20regarding%20follow-up%20of%20MRI%20scan%20-%2022_07_2015.pdf": {
+    "bytes": 117863,
+    "first_seen": "2026-12-24T15:00:10+00:00",
+    "last_modified": "Tue, 08 Dec 2026 15:56:14 GMT",
+    "link_text": "R0174-00015 - Letter from Mr Mowle to [R0174] - regarding follow-up of MRI scan - 22_07_2015",
+    "path": "documents/evidence-library/R0174-00015 - Letter from Mr Mowle to _R0174_ - regarding follow-up of MRI scan - 22_07_2015.pdf",
+    "sha256": "82f4160253172f641b3357d36792d71c11d43302c09c1c70f8a8f90830fd82e2",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0174-00015-letter-mr-mowle-neurosurgery-nhs-tayside-mr-c-r0174-regarding-follow-mri-scan"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0174-00016%20-%20Email%20from%20%5BR0174%5D%20to%20NHS%20Tayside%20-%20regarding%20complaint%20following%20suspension%20of%20Mr%20Eljamel%20-%2015_04_2015.pdf": {
+    "bytes": 506100,
+    "first_seen": "2026-12-24T15:00:11+00:00",
+    "last_modified": "Tue, 08 Dec 2026 16:02:42 GMT",
+    "link_text": "R0174-00016 - Email from [R0174] to NHS Tayside - regarding complaint following suspension of Mr Eljamel - 15_04_2015",
+    "path": "documents/evidence-library/R0174-00016 - Email from _R0174_ to NHS Tayside - regarding complaint following suspension of Mr Eljamel - 15_04_2015.pdf",
+    "sha256": "da2a15522cbe0fa29094854273bdb66e64fe57dfeb3908f15137ca9792214958",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0174-00016-email-r0174-nhs-tayside-regarding-complaint-following-suspension-mr-eljamel"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0174-00017%20-%20Letter%20from%20David%20Mowle%20%28NHS%20Tayside%29%20to%20%5BR0174%5D%20-%20regarding%20complaint%20and%20destruction%20of%20records%20-%2029_04_2015.pdf": {
+    "bytes": 124270,
+    "first_seen": "2026-12-24T15:00:12+00:00",
+    "last_modified": "Tue, 08 Dec 2026 16:05:28 GMT",
+    "link_text": "R0174-00017 - Letter from David Mowle (NHS Tayside) to [R0174] - regarding complaint and destruction of records - 29_04_2015",
+    "path": "documents/evidence-library/R0174-00017 - Letter from David Mowle (NHS Tayside) to _R0174_ - regarding complaint and destruction of records - 29_04_2015.pdf",
+    "sha256": "0132fda55054dfd9334c83da31e09aab710c2f54fc8bac80d96eaccbe1a74053",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0174-00017-letter-david-mowle-neurosurgery-nhs-tayside-r0174-regarding-complaint-and"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0174-00018%20-%20Letter%20from%20Philip%20McLoughlin%20%28NHS%20Tayside%29%20to%20%5BR0174%5D%20-%20regarding%20escalation%20of%20concerns%20about%20Eljamel%20to%20GMC%20and%20destruction%20of%20health%20record%20-%2007_05_2015.pdf": {
+    "bytes": 300234,
+    "first_seen": "2026-12-24T15:00:12+00:00",
+    "last_modified": "Tue, 08 Dec 2026 16:07:40 GMT",
+    "link_text": "R0174-00018 - Letter from Philip McLoughlin (NHS Tayside) to [R0174] - regarding escalation of concerns about Eljamel to GMC and destruction of health record - 07_05_2015",
+    "path": "documents/evidence-library/R0174-00018 - Letter from Philip McLoughlin (NHS Tayside) to _R0174_ - regarding escalation of concerns about Eljamel to GMC and destruction of health record - 07_05_2015.pdf",
+    "sha256": "3bd7234a93938e3659f51748144228f7919ba10cb2cf83668d31ee60ef2bd4c9",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0174-00018-letter-philip-mcloughlin-nhs-tayside-r0174-regarding-escalation-concerns-about"
+  },
+  "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0174-00020_0024%20-%20%20GP%20referral%20to%20NHS%20Lothian%20Neurosurgery%20%E2%80%93%20regarding%20lower%20back%20pain%20with%20perianal%20loss%20of%20sensation-%2007_02_2012.pdf": {
+    "bytes": 206716,
+    "first_seen": "2026-12-24T15:00:13+00:00",
+    "last_modified": "Tue, 08 Dec 2026 16:01:19 GMT",
+    "link_text": "R0174-00020_0024 -  GP referral to NHS Lothian Neurosurgery – regarding lower back pain with perianal loss of sensation- 07_02_2012",
+    "path": "documents/evidence-library/R0174-00020_0024 - GP referral to NHS Lothian Neurosurgery - regarding lower back pain with perianal loss of sensation- 07_02_2012.pdf",
+    "sha256": "ba5df8b66ee94c129d146315297237939da91144eb04f4526817046d792516bd",
+    "source_page": "https://www.eljamelinquiry.scot/evidence/r0174-000200024-gp-referral-nhs-lothian-neurosurgery-regarding-lower-back-pain-perianal"
   },
   "https://www.eljamelinquiry.scot/sites/default/files/2026-12/R0216-00012%20-%20Applicant%20Statement%20of%20Alan%20Ogilvie%20-%2027_10_2026.pdf": {
     "bytes": 1208216,
